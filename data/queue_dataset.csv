@@ -1,0 +1,1801 @@
+location_type,queue_length,active_counters,average_service_time,day_of_week,time_slot,priority_customers,actual_waiting_time,created_at,is_simulated
+Canteen,19,6,11.1,Sunday,Morning,1,34.9,2026-11-29T10:48:00+05:30,True
+Hospital,36,4,7.9,Sunday,Morning,0,82.4,2026-11-29T10:42:00+05:30,True
+Hospital,18,5,7.8,Saturday,Morning,2,29.8,2026-11-21T09:41:00+05:30,True
+Bank,38,2,11.9,Tuesday,Morning,3,265.3,2026-11-17T10:24:00+05:30,True
+Bank,31,5,4.5,Tuesday,Morning,1,30.5,2026-12-01T10:01:00+05:30,True
+Hospital,31,6,14.6,Monday,Midday,3,88.9,2026-10-26T12:18:00+05:30,True
+Canteen,36,2,3.7,Thursday,Midday,3,89.1,2026-09-17T13:23:00+05:30,True
+Bank,20,1,11.1,Monday,Midday,4,286.3,2026-10-26T11:47:00+05:30,True
+Bank,38,3,5.7,Tuesday,Midday,1,88.3,2026-09-29T11:01:00+05:30,True
+Bank,0,5,10.6,Wednesday,Midday,0,0.0,2026-10-07T11:16:00+05:30,True
+Hospital,21,4,3.8,Monday,Midday,2,25.7,2026-09-28T13:41:00+05:30,True
+Canteen,39,4,11.9,Thursday,Morning,2,148.0,2026-10-29T10:48:00+05:30,True
+Bank,13,4,7.7,Sunday,Afternoon,0,23.6,2026-10-11T14:54:00+05:30,True
+Bank,1,2,2.8,Friday,Midday,1,1.1,2026-11-13T12:28:00+05:30,True
+College Office,25,4,10.6,Thursday,Midday,3,75.6,2026-11-12T12:48:00+05:30,True
+College Office,15,1,3.2,Saturday,Midday,3,57.1,2026-10-31T11:08:00+05:30,True
+Bank,23,6,11.1,Saturday,Midday,0,46.3,2026-10-03T11:18:00+05:30,True
+Canteen,31,4,6.7,Monday,Midday,4,61.5,2026-11-23T13:13:00+05:30,True
+Canteen,41,3,5.5,Monday,Midday,3,109.2,2026-11-30T12:30:00+05:30,True
+Hospital,36,3,5.5,Saturday,Midday,0,81.1,2026-11-14T11:12:00+05:30,True
+Hospital,9,5,9.5,Sunday,Afternoon,1,15.7,2026-11-29T15:00:00+05:30,True
+Bank,22,5,7.6,Tuesday,Morning,1,37.6,2026-10-27T10:26:00+05:30,True
+Hospital,3,5,2.5,Monday,Afternoon,1,2.6,2026-10-12T14:49:00+05:30,True
+College Office,31,1,9.6,Saturday,Midday,3,403.5,2026-11-21T13:48:00+05:30,True
+Canteen,15,4,2.3,Sunday,Morning,2,7.7,2026-11-22T09:53:00+05:30,True
+Bank,2,1,8.3,Saturday,Midday,2,11.6,2026-10-31T12:59:00+05:30,True
+Hospital,21,5,6.3,Saturday,Afternoon,1,26.6,2026-10-24T14:53:00+05:30,True
+College Office,16,5,13.7,Tuesday,Midday,2,46.3,2026-09-22T13:10:00+05:30,True
+Hospital,30,1,10.6,Wednesday,Afternoon,1,471.7,2026-11-25T14:21:00+05:30,True
+College Office,28,6,5.0,Monday,Midday,1,27.3,2026-09-14T11:08:00+05:30,True
+Canteen,38,3,6.1,Friday,Midday,4,107.3,2026-12-04T12:05:00+05:30,True
+Hospital,41,2,14.2,Sunday,Midday,0,374.9,2026-10-11T13:50:00+05:30,True
+Bank,45,1,11.7,Monday,Afternoon,4,794.7,2026-11-23T14:01:00+05:30,True
+Hospital,21,2,12.0,Tuesday,Morning,1,159.9,2026-11-17T10:21:00+05:30,True
+Hospital,34,3,14.2,Friday,Morning,1,191.6,2026-10-09T10:22:00+05:30,True
+Bank,41,1,4.3,Saturday,Afternoon,1,228.3,2026-12-05T15:23:00+05:30,True
+Bank,35,2,8.5,Thursday,Afternoon,4,166.3,2026-10-15T14:09:00+05:30,True
+College Office,12,1,10.8,Monday,Afternoon,4,137.1,2026-09-14T15:17:00+05:30,True
+Bank,26,3,12.5,Friday,Morning,0,130.9,2026-11-27T09:46:00+05:30,True
+College Office,19,1,14.1,Monday,Morning,0,362.9,2026-11-30T10:38:00+05:30,True
+Hospital,30,2,5.7,Monday,Afternoon,4,100.4,2026-11-02T14:58:00+05:30,True
+Hospital,6,4,3.4,Saturday,Afternoon,3,4.5,2026-10-24T14:52:00+05:30,True
+College Office,27,2,12.5,Wednesday,Afternoon,4,172.6,2026-11-25T14:30:00+05:30,True
+College Office,30,1,12.8,Sunday,Morning,1,461.5,2026-10-11T10:37:00+05:30,True
+Bank,27,6,9.8,Sunday,Midday,4,41.7,2026-09-27T12:56:00+05:30,True
+Canteen,5,4,13.3,Friday,Midday,1,21.1,2026-11-27T12:32:00+05:30,True
+Bank,34,6,3.4,Wednesday,Afternoon,4,17.5,2026-10-28T14:13:00+05:30,True
+College Office,8,5,6.0,Monday,Midday,4,10.1,2026-10-26T12:06:00+05:30,True
+College Office,13,4,3.5,Wednesday,Midday,0,12.7,2026-11-25T12:18:00+05:30,True
+College Office,38,1,9.7,Monday,Afternoon,2,565.7,2026-10-05T15:16:00+05:30,True
+Bank,23,5,13.1,Wednesday,Midday,4,62.6,2026-10-07T11:08:00+05:30,True
+College Office,10,2,9.4,Saturday,Midday,4,43.9,2026-10-24T13:34:00+05:30,True
+Bank,24,6,12.8,Saturday,Afternoon,0,49.6,2026-10-31T15:05:00+05:30,True
+College Office,38,6,13.7,Sunday,Morning,1,89.2,2026-11-01T09:46:00+05:30,True
+Hospital,29,4,3.7,Thursday,Midday,3,31.8,2026-09-10T11:41:00+05:30,True
+Bank,38,3,7.0,Sunday,Midday,3,97.8,2026-11-08T11:29:00+05:30,True
+Canteen,21,1,5.0,Sunday,Afternoon,2,116.4,2026-10-11T15:19:00+05:30,True
+Canteen,19,3,10.9,Friday,Midday,1,92.9,2026-10-23T12:43:00+05:30,True
+Bank,22,5,9.0,Wednesday,Morning,1,43.8,2026-11-11T10:33:00+05:30,True
+Bank,25,4,10.2,Saturday,Midday,0,72.4,2026-10-24T12:15:00+05:30,True
+Hospital,31,4,3.7,Thursday,Afternoon,4,33.0,2026-11-12T15:15:00+05:30,True
+Hospital,26,1,14.2,Sunday,Afternoon,3,418.3,2026-10-11T14:50:00+05:30,True
+Canteen,27,3,12.3,Wednesday,Midday,3,128.7,2026-11-25T13:39:00+05:30,True
+Hospital,2,1,10.0,Sunday,Midday,0,22.9,2026-11-29T13:44:00+05:30,True
+Canteen,21,5,11.9,Sunday,Afternoon,2,50.8,2026-11-22T14:53:00+05:30,True
+Hospital,6,6,3.6,Thursday,Midday,3,4.7,2026-10-22T13:13:00+05:30,True
+Hospital,19,6,10.7,Friday,Midday,3,40.7,2026-11-27T12:48:00+05:30,True
+Bank,29,2,6.7,Friday,Morning,2,116.0,2026-10-02T09:38:00+05:30,True
+College Office,43,4,7.0,Monday,Morning,2,99.3,2026-11-09T10:19:00+05:30,True
+Bank,16,5,8.2,Sunday,Midday,0,28.1,2026-11-22T11:31:00+05:30,True
+Bank,43,3,13.1,Wednesday,Afternoon,0,205.7,2026-11-04T14:44:00+05:30,True
+Hospital,1,5,2.2,Thursday,Afternoon,0,0.0,2026-11-26T14:59:00+05:30,True
+Bank,21,2,5.9,Wednesday,Midday,2,71.4,2026-10-28T13:10:00+05:30,True
+College Office,17,6,13.4,Friday,Morning,3,41.7,2026-10-02T10:55:00+05:30,True
+Hospital,45,1,10.5,Thursday,Afternoon,3,773.5,2026-11-12T15:21:00+05:30,True
+College Office,11,2,3.9,Wednesday,Morning,4,21.5,2026-10-07T09:36:00+05:30,True
+Canteen,30,6,2.1,Tuesday,Afternoon,0,12.6,2026-09-29T14:33:00+05:30,True
+Bank,44,2,13.0,Friday,Midday,1,407.5,2026-09-25T11:29:00+05:30,True
+College Office,35,6,12.9,Wednesday,Morning,3,81.6,2026-12-02T09:32:00+05:30,True
+Hospital,24,5,10.2,Friday,Afternoon,0,54.2,2026-11-27T14:46:00+05:30,True
+College Office,8,1,11.2,Tuesday,Morning,1,108.2,2026-09-22T10:43:00+05:30,True
+College Office,3,4,2.6,Thursday,Midday,0,0.8,2026-10-01T11:57:00+05:30,True
+Canteen,4,5,14.7,Saturday,Midday,0,13.1,2026-09-19T13:17:00+05:30,True
+Hospital,40,4,3.9,Tuesday,Midday,1,48.5,2026-10-20T11:12:00+05:30,True
+Hospital,32,2,14.2,Sunday,Midday,3,279.3,2026-09-13T12:53:00+05:30,True
+Canteen,42,3,3.5,Tuesday,Midday,4,65.0,2026-10-27T11:46:00+05:30,True
+Hospital,19,5,10.3,Wednesday,Afternoon,3,39.8,2026-11-25T15:09:00+05:30,True
+College Office,43,4,6.1,Tuesday,Midday,4,78.8,2026-11-24T12:37:00+05:30,True
+College Office,10,1,9.4,Friday,Midday,2,110.2,2026-12-04T12:59:00+05:30,True
+Hospital,28,2,12.2,Monday,Midday,1,220.6,2026-10-19T11:52:00+05:30,True
+Hospital,16,6,11.6,Monday,Midday,2,36.2,2026-10-19T11:50:00+05:30,True
+Hospital,33,4,12.4,Thursday,Morning,1,117.8,2026-11-26T09:36:00+05:30,True
+College Office,5,1,12.9,Monday,Midday,0,80.6,2026-11-09T12:58:00+05:30,True
+Canteen,22,2,6.1,Tuesday,Midday,0,87.6,2026-12-01T13:54:00+05:30,True
+Hospital,39,3,4.0,Friday,Midday,1,67.7,2026-10-02T12:38:00+05:30,True
+Canteen,23,6,14.9,Thursday,Afternoon,2,61.0,2026-10-08T14:57:00+05:30,True
+College Office,32,5,10.3,Tuesday,Morning,1,75.0,2026-09-29T10:46:00+05:30,True
+Hospital,21,1,4.2,Thursday,Midday,2,131.1,2026-10-08T13:42:00+05:30,True
+College Office,38,5,3.8,Wednesday,Morning,4,33.8,2026-09-23T09:54:00+05:30,True
+College Office,38,5,7.6,Wednesday,Midday,2,66.6,2026-09-23T13:08:00+05:30,True
+College Office,41,6,5.0,Monday,Afternoon,0,40.4,2026-10-26T14:17:00+05:30,True
+Hospital,33,3,3.1,Friday,Midday,1,43.1,2026-11-20T12:28:00+05:30,True
+Hospital,29,3,11.9,Monday,Morning,3,141.2,2026-11-16T09:49:00+05:30,True
+Hospital,40,3,13.0,Saturday,Midday,1,220.2,2026-10-03T12:43:00+05:30,True
+Canteen,23,3,9.6,Sunday,Morning,4,74.3,2026-10-25T10:36:00+05:30,True
+Canteen,39,4,3.4,Tuesday,Midday,0,44.0,2026-11-03T12:53:00+05:30,True
+Canteen,8,1,4.5,Monday,Midday,1,45.2,2026-11-02T11:50:00+05:30,True
+Canteen,19,2,9.8,Wednesday,Morning,2,111.1,2026-10-14T09:46:00+05:30,True
+Hospital,29,5,10.1,Monday,Midday,4,74.0,2026-12-07T13:45:00+05:30,True
+Bank,23,5,14.5,Thursday,Morning,3,65.3,2026-09-10T10:48:00+05:30,True
+Hospital,33,5,9.2,Monday,Afternoon,2,70.1,2026-09-28T15:21:00+05:30,True
+Bank,7,2,11.5,Saturday,Morning,4,31.6,2026-10-31T10:21:00+05:30,True
+Canteen,1,4,8.4,Thursday,Afternoon,1,2.2,2026-10-01T15:20:00+05:30,True
+Bank,11,3,12.3,Monday,Midday,3,45.4,2026-09-21T13:08:00+05:30,True
+Canteen,42,3,2.5,Monday,Midday,4,44.1,2026-11-30T11:39:00+05:30,True
+College Office,42,5,11.3,Sunday,Afternoon,3,91.6,2026-09-13T15:05:00+05:30,True
+Canteen,36,3,5.0,Tuesday,Morning,0,82.4,2026-09-29T10:43:00+05:30,True
+College Office,43,4,10.8,Monday,Morning,2,140.2,2026-11-16T10:01:00+05:30,True
+Hospital,30,2,13.1,Saturday,Morning,1,256.9,2026-12-05T10:34:00+05:30,True
+Canteen,32,4,7.2,Monday,Morning,0,73.0,2026-09-28T09:33:00+05:30,True
+Hospital,3,5,11.3,Friday,Morning,1,7.5,2026-11-13T10:16:00+05:30,True
+Canteen,35,3,3.8,Tuesday,Morning,0,52.5,2026-10-20T09:49:00+05:30,True
+Canteen,42,2,3.7,Saturday,Afternoon,2,105.5,2026-10-17T15:04:00+05:30,True
+College Office,25,1,7.9,Monday,Afternoon,4,269.7,2026-11-30T15:06:00+05:30,True
+Bank,44,6,9.0,Sunday,Midday,3,67.0,2026-10-11T13:02:00+05:30,True
+College Office,25,2,13.8,Friday,Morning,1,191.8,2026-11-06T10:04:00+05:30,True
+Hospital,30,1,5.1,Wednesday,Midday,1,238.8,2026-10-21T13:52:00+05:30,True
+Bank,0,2,9.3,Sunday,Afternoon,0,0.3,2026-11-22T15:07:00+05:30,True
+Canteen,39,3,14.9,Friday,Morning,2,250.0,2026-10-16T10:49:00+05:30,True
+College Office,25,2,10.5,Thursday,Midday,0,167.3,2026-10-08T13:16:00+05:30,True
+Canteen,6,1,14.5,Monday,Midday,3,88.8,2026-09-28T11:31:00+05:30,True
+Hospital,3,6,8.7,Saturday,Afternoon,1,4.8,2026-11-28T15:13:00+05:30,True
+College Office,29,3,2.8,Thursday,Afternoon,4,28.3,2026-12-03T14:36:00+05:30,True
+Canteen,18,2,2.0,Tuesday,Morning,2,22.2,2026-10-06T10:09:00+05:30,True
+College Office,5,4,8.4,Saturday,Morning,0,11.7,2026-10-31T10:18:00+05:30,True
+Canteen,38,4,6.2,Sunday,Midday,1,63.2,2026-11-08T11:41:00+05:30,True
+Hospital,15,2,6.3,Wednesday,Midday,1,53.1,2026-09-16T12:36:00+05:30,True
+Bank,32,2,2.6,Tuesday,Midday,0,52.3,2026-09-15T13:00:00+05:30,True
+College Office,42,2,2.4,Sunday,Morning,0,56.2,2026-12-06T10:22:00+05:30,True
+College Office,26,2,13.0,Saturday,Midday,2,204.0,2026-11-28T13:13:00+05:30,True
+Hospital,21,1,12.0,Thursday,Morning,4,321.7,2026-11-12T09:56:00+05:30,True
+Hospital,20,6,14.8,Tuesday,Midday,3,57.9,2026-09-22T13:32:00+05:30,True
+Canteen,25,5,9.8,Friday,Midday,1,63.4,2026-10-02T11:19:00+05:30,True
+Bank,3,6,6.5,Wednesday,Midday,0,3.6,2026-11-18T12:08:00+05:30,True
+Hospital,38,5,11.6,Monday,Afternoon,4,101.2,2026-10-05T14:48:00+05:30,True
+College Office,5,5,11.0,Monday,Afternoon,0,12.4,2026-11-09T14:52:00+05:30,True
+Bank,12,1,2.2,Sunday,Midday,2,28.6,2026-09-27T12:20:00+05:30,True
+Hospital,41,1,9.0,Wednesday,Midday,4,562.8,2026-09-09T13:20:00+05:30,True
+College Office,20,4,5.8,Saturday,Midday,1,29.7,2026-11-21T13:44:00+05:30,True
+College Office,27,1,13.4,Friday,Afternoon,1,502.1,2026-10-09T14:26:00+05:30,True
+Hospital,24,3,10.8,Tuesday,Midday,2,109.5,2026-10-13T12:16:00+05:30,True
+Hospital,45,1,8.7,Saturday,Midday,2,643.5,2026-10-03T13:42:00+05:30,True
+Hospital,19,3,3.2,Friday,Midday,3,23.6,2026-12-04T11:06:00+05:30,True
+Canteen,6,3,4.3,Friday,Afternoon,4,8.7,2026-09-18T14:47:00+05:30,True
+Bank,11,2,8.1,Wednesday,Morning,4,40.8,2026-09-16T09:28:00+05:30,True
+Canteen,23,1,11.5,Friday,Midday,3,393.1,2026-10-02T12:05:00+05:30,True
+College Office,35,6,13.3,Sunday,Midday,4,80.7,2026-09-13T12:01:00+05:30,True
+Canteen,34,3,14.7,Sunday,Afternoon,0,187.2,2026-09-27T15:15:00+05:30,True
+Bank,28,3,6.1,Saturday,Morning,1,62.7,2026-09-26T10:32:00+05:30,True
+College Office,27,4,8.1,Wednesday,Midday,4,63.6,2026-10-14T13:03:00+05:30,True
+Canteen,35,1,4.1,Saturday,Midday,1,207.6,2026-11-07T13:06:00+05:30,True
+Hospital,11,2,11.8,Wednesday,Afternoon,0,70.7,2026-10-07T14:30:00+05:30,True
+College Office,44,2,8.8,Saturday,Midday,0,262.5,2026-11-07T13:59:00+05:30,True
+College Office,22,1,10.5,Monday,Afternoon,4,263.6,2026-10-26T15:25:00+05:30,True
+Canteen,6,2,11.9,Saturday,Afternoon,1,36.0,2026-09-19T15:13:00+05:30,True
+Hospital,45,3,2.9,Sunday,Afternoon,4,48.0,2026-09-20T14:28:00+05:30,True
+Hospital,19,1,13.0,Monday,Afternoon,3,300.5,2026-09-14T14:14:00+05:30,True
+College Office,11,3,13.1,Tuesday,Midday,0,54.3,2026-10-13T12:18:00+05:30,True
+Canteen,39,3,7.3,Wednesday,Morning,0,120.4,2026-10-21T10:43:00+05:30,True
+Hospital,43,3,13.6,Wednesday,Afternoon,0,219.9,2026-09-30T15:15:00+05:30,True
+Bank,28,2,7.4,Tuesday,Afternoon,0,113.6,2026-11-03T14:17:00+05:30,True
+College Office,39,4,6.4,Wednesday,Morning,4,72.1,2026-10-28T09:45:00+05:30,True
+College Office,13,1,14.2,Sunday,Afternoon,0,194.7,2026-10-04T14:08:00+05:30,True
+Canteen,22,3,9.0,Saturday,Midday,2,77.0,2026-09-19T13:56:00+05:30,True
+College Office,8,6,8.3,Thursday,Afternoon,4,10.0,2026-11-05T15:06:00+05:30,True
+Bank,9,1,2.4,Sunday,Midday,1,23.2,2026-09-13T12:54:00+05:30,True
+Canteen,42,4,8.0,Monday,Morning,4,104.7,2026-11-23T10:27:00+05:30,True
+Bank,45,1,11.6,Sunday,Midday,4,698.5,2026-11-01T12:16:00+05:30,True
+Bank,31,3,2.7,Wednesday,Afternoon,4,27.5,2026-09-23T14:38:00+05:30,True
+College Office,34,4,4.8,Saturday,Midday,3,46.8,2026-11-07T11:50:00+05:30,True
+Hospital,34,1,14.9,Wednesday,Midday,1,764.5,2026-10-21T13:10:00+05:30,True
+Bank,5,3,10.2,Thursday,Midday,0,19.0,2026-11-12T13:00:00+05:30,True
+Canteen,19,5,8.0,Tuesday,Morning,1,32.8,2026-11-24T09:49:00+05:30,True
+Hospital,43,4,4.3,Friday,Afternoon,1,57.6,2026-10-09T14:59:00+05:30,True
+College Office,45,3,13.6,Thursday,Morning,3,261.3,2026-09-10T09:52:00+05:30,True
+Bank,30,2,14.3,Thursday,Midday,1,289.5,2026-10-01T12:56:00+05:30,True
+Canteen,41,4,11.4,Friday,Midday,2,156.3,2026-10-02T11:04:00+05:30,True
+College Office,29,3,7.3,Friday,Afternoon,1,84.6,2026-10-23T14:02:00+05:30,True
+College Office,14,5,10.5,Saturday,Afternoon,3,27.8,2026-11-14T14:38:00+05:30,True
+Bank,9,1,13.2,Friday,Morning,3,115.1,2026-10-09T10:08:00+05:30,True
+College Office,40,2,3.8,Wednesday,Midday,1,104.2,2026-09-16T11:17:00+05:30,True
+Hospital,9,6,11.1,Thursday,Morning,2,17.2,2026-11-12T09:33:00+05:30,True
+Canteen,14,4,6.2,Friday,Midday,3,25.3,2026-10-16T11:43:00+05:30,True
+Hospital,1,4,13.4,Friday,Midday,0,4.9,2026-09-11T12:46:00+05:30,True
+Bank,38,6,6.2,Thursday,Midday,4,44.8,2026-11-05T13:17:00+05:30,True
+Bank,15,5,13.9,Monday,Midday,1,47.6,2026-10-19T12:50:00+05:30,True
+Bank,0,5,11.9,Monday,Morning,0,0.1,2026-11-09T09:31:00+05:30,True
+Canteen,32,2,10.4,Saturday,Midday,3,215.8,2026-11-28T12:50:00+05:30,True
+Canteen,18,2,12.6,Wednesday,Midday,1,148.4,2026-11-11T12:52:00+05:30,True
+College Office,1,3,12.4,Saturday,Afternoon,0,4.1,2026-10-17T14:06:00+05:30,True
+Hospital,5,1,15.0,Wednesday,Morning,1,75.5,2026-09-23T10:41:00+05:30,True
+Canteen,18,4,14.1,Sunday,Afternoon,1,65.2,2026-09-13T15:26:00+05:30,True
+Hospital,36,2,13.5,Thursday,Morning,1,317.2,2026-09-10T10:19:00+05:30,True
+Bank,26,2,7.5,Wednesday,Afternoon,2,103.1,2026-10-28T14:45:00+05:30,True
+Bank,30,1,15.0,Monday,Midday,4,637.4,2026-10-19T13:46:00+05:30,True
+Hospital,5,6,6.1,Saturday,Afternoon,1,5.3,2026-11-28T14:46:00+05:30,True
+Canteen,30,5,12.2,Tuesday,Afternoon,1,78.1,2026-10-27T14:24:00+05:30,True
+Canteen,18,2,11.7,Thursday,Morning,3,117.6,2026-09-17T10:31:00+05:30,True
+Canteen,6,4,3.2,Saturday,Midday,4,4.0,2026-09-26T13:34:00+05:30,True
+College Office,23,1,2.0,Tuesday,Midday,0,65.3,2026-11-10T12:11:00+05:30,True
+Canteen,30,5,4.2,Thursday,Afternoon,4,27.5,2026-10-29T15:25:00+05:30,True
+Bank,25,4,12.6,Wednesday,Morning,0,83.4,2026-12-02T10:11:00+05:30,True
+Hospital,11,2,8.6,Sunday,Midday,3,47.6,2026-11-29T11:43:00+05:30,True
+Canteen,18,2,4.7,Sunday,Midday,3,49.0,2026-10-04T13:09:00+05:30,True
+Canteen,8,1,12.7,Thursday,Midday,0,132.5,2026-10-01T11:22:00+05:30,True
+College Office,45,4,7.8,Tuesday,Morning,4,103.3,2026-10-06T09:36:00+05:30,True
+Bank,40,3,4.9,Monday,Morning,0,79.0,2026-11-02T09:29:00+05:30,True
+Hospital,0,4,9.2,Sunday,Afternoon,0,2.0,2026-09-13T14:12:00+05:30,True
+College Office,24,1,9.8,Wednesday,Midday,1,326.0,2026-11-04T11:00:00+05:30,True
+Canteen,34,1,9.3,Sunday,Afternoon,4,421.9,2026-10-25T14:02:00+05:30,True
+Hospital,7,2,9.3,Thursday,Afternoon,3,30.9,2026-10-01T14:20:00+05:30,True
+College Office,9,4,10.4,Thursday,Midday,4,23.7,2026-10-08T13:27:00+05:30,True
+Canteen,38,3,14.2,Wednesday,Morning,2,243.6,2026-09-23T10:22:00+05:30,True
+Canteen,8,2,4.8,Wednesday,Midday,3,19.0,2026-12-02T12:52:00+05:30,True
+Canteen,23,2,3.8,Saturday,Afternoon,3,47.0,2026-10-31T14:21:00+05:30,True
+College Office,2,4,5.4,Monday,Midday,1,3.4,2026-09-21T13:06:00+05:30,True
+Bank,1,6,3.3,Saturday,Midday,1,0.0,2026-10-31T13:39:00+05:30,True
+Canteen,5,2,11.8,Saturday,Midday,4,26.1,2026-11-28T12:50:00+05:30,True
+Bank,20,1,7.2,Tuesday,Midday,0,185.2,2026-10-06T12:19:00+05:30,True
+Bank,37,6,14.7,Sunday,Afternoon,0,80.8,2026-11-08T14:53:00+05:30,True
+Bank,43,3,7.2,Wednesday,Midday,3,122.5,2026-10-21T13:10:00+05:30,True
+College Office,8,6,13.3,Friday,Midday,0,20.2,2026-10-16T12:08:00+05:30,True
+Canteen,20,3,10.2,Saturday,Midday,1,74.2,2026-10-17T12:47:00+05:30,True
+Bank,15,2,9.4,Tuesday,Midday,2,74.6,2026-09-15T11:04:00+05:30,True
+Hospital,17,2,6.5,Wednesday,Midday,0,73.2,2026-11-11T12:06:00+05:30,True
+Hospital,33,6,4.8,Tuesday,Afternoon,1,28.4,2026-11-03T14:18:00+05:30,True
+Canteen,24,5,14.1,Wednesday,Morning,0,80.9,2026-09-30T10:56:00+05:30,True
+Hospital,43,6,14.0,Thursday,Morning,1,115.7,2026-10-15T10:24:00+05:30,True
+College Office,43,5,9.3,Thursday,Afternoon,0,95.9,2026-09-10T14:51:00+05:30,True
+College Office,22,2,2.1,Saturday,Afternoon,2,24.9,2026-12-05T14:36:00+05:30,True
+Bank,45,3,9.3,Monday,Midday,0,178.3,2026-09-14T13:35:00+05:30,True
+College Office,22,2,14.6,Friday,Midday,2,188.2,2026-11-13T12:41:00+05:30,True
+College Office,42,4,13.4,Sunday,Morning,2,135.9,2026-09-27T09:36:00+05:30,True
+Hospital,22,2,14.8,Wednesday,Midday,2,189.6,2026-11-04T12:39:00+05:30,True
+Canteen,5,3,3.5,Thursday,Midday,4,4.6,2026-09-17T12:31:00+05:30,True
+Hospital,13,5,2.3,Sunday,Afternoon,4,5.6,2026-09-27T15:10:00+05:30,True
+Hospital,26,1,10.7,Friday,Midday,0,400.4,2026-10-23T13:01:00+05:30,True
+Hospital,21,6,4.8,Wednesday,Afternoon,2,17.1,2026-11-04T15:25:00+05:30,True
+Canteen,8,1,14.3,Saturday,Midday,0,143.3,2026-10-17T13:58:00+05:30,True
+College Office,3,4,13.3,Sunday,Midday,2,8.0,2026-11-01T12:29:00+05:30,True
+Canteen,16,1,8.9,Thursday,Midday,1,216.1,2026-11-05T13:19:00+05:30,True
+College Office,32,4,13.7,Wednesday,Midday,1,128.6,2026-09-09T12:25:00+05:30,True
+Bank,41,1,2.8,Tuesday,Morning,0,179.2,2026-11-10T09:42:00+05:30,True
+College Office,42,6,7.2,Wednesday,Morning,2,55.4,2026-09-23T10:55:00+05:30,True
+Bank,13,2,4.5,Wednesday,Afternoon,2,26.5,2026-09-09T15:17:00+05:30,True
+Hospital,39,1,12.8,Thursday,Afternoon,3,777.2,2026-11-12T14:22:00+05:30,True
+Bank,28,1,12.3,Tuesday,Morning,1,466.4,2026-10-13T10:06:00+05:30,True
+College Office,44,3,8.3,Monday,Morning,3,153.4,2026-10-19T09:34:00+05:30,True
+Canteen,8,3,3.2,Monday,Midday,3,9.6,2026-09-21T13:11:00+05:30,True
+College Office,42,6,2.5,Tuesday,Midday,3,21.1,2026-12-01T11:01:00+05:30,True
+Bank,37,2,8.7,Monday,Afternoon,3,179.7,2026-09-21T14:11:00+05:30,True
+Hospital,2,3,2.8,Monday,Afternoon,0,1.6,2026-09-14T15:13:00+05:30,True
+Bank,11,4,10.1,Tuesday,Midday,3,27.0,2026-11-24T12:06:00+05:30,True
+Hospital,39,4,6.5,Thursday,Morning,4,72.1,2026-11-19T09:50:00+05:30,True
+Canteen,28,6,6.9,Monday,Afternoon,1,37.0,2026-10-26T14:03:00+05:30,True
+Hospital,14,2,10.7,Tuesday,Midday,3,88.1,2026-09-29T13:17:00+05:30,True
+Hospital,41,2,14.2,Saturday,Midday,3,369.6,2026-09-26T13:41:00+05:30,True
+Hospital,23,1,7.7,Saturday,Midday,2,206.6,2026-11-21T11:58:00+05:30,True
+Canteen,42,3,2.9,Sunday,Midday,3,53.2,2026-11-29T12:57:00+05:30,True
+Hospital,2,4,8.1,Thursday,Morning,2,2.8,2026-10-15T10:49:00+05:30,True
+College Office,36,5,10.4,Thursday,Midday,3,94.7,2026-11-12T12:44:00+05:30,True
+College Office,39,5,6.5,Monday,Midday,3,63.5,2026-09-28T12:49:00+05:30,True
+Bank,32,3,7.5,Monday,Morning,3,92.2,2026-09-28T10:32:00+05:30,True
+Canteen,21,4,11.7,Friday,Afternoon,1,71.4,2026-09-25T14:43:00+05:30,True
+Hospital,5,5,13.6,Tuesday,Afternoon,3,13.2,2026-11-03T14:05:00+05:30,True
+Bank,7,2,5.8,Friday,Afternoon,0,21.6,2026-11-13T14:30:00+05:30,True
+Bank,7,5,4.3,Friday,Morning,3,4.5,2026-11-20T09:44:00+05:30,True
+Canteen,12,2,3.7,Thursday,Midday,1,26.4,2026-11-05T11:19:00+05:30,True
+College Office,19,3,12.2,Thursday,Midday,2,92.9,2026-09-24T11:19:00+05:30,True
+Canteen,37,2,6.7,Thursday,Afternoon,1,165.2,2026-10-01T14:01:00+05:30,True
+Canteen,33,2,11.8,Tuesday,Midday,0,275.4,2026-11-17T13:07:00+05:30,True
+College Office,20,5,6.8,Monday,Midday,1,30.0,2026-11-09T13:20:00+05:30,True
+Bank,16,3,10.4,Tuesday,Midday,0,59.0,2026-10-20T11:24:00+05:30,True
+Canteen,40,5,12.3,Sunday,Midday,4,117.8,2026-09-20T12:51:00+05:30,True
+College Office,26,3,8.4,Wednesday,Afternoon,2,79.1,2026-09-30T14:45:00+05:30,True
+Hospital,38,6,4.9,Sunday,Morning,0,34.7,2026-11-01T10:54:00+05:30,True
+Bank,30,6,13.6,Tuesday,Morning,0,73.9,2026-12-01T09:41:00+05:30,True
+Bank,27,4,6.5,Monday,Midday,4,47.6,2026-11-09T11:11:00+05:30,True
+College Office,10,2,2.8,Tuesday,Afternoon,3,13.2,2026-10-13T14:15:00+05:30,True
+College Office,31,5,4.3,Sunday,Afternoon,0,27.7,2026-09-13T14:37:00+05:30,True
+Bank,35,1,10.8,Thursday,Midday,4,525.8,2026-09-10T13:32:00+05:30,True
+Canteen,44,4,7.6,Friday,Morning,1,101.2,2026-09-25T10:11:00+05:30,True
+Bank,27,5,6.9,Tuesday,Midday,3,38.0,2026-10-06T13:41:00+05:30,True
+Hospital,26,3,2.5,Wednesday,Midday,4,26.5,2026-09-23T11:27:00+05:30,True
+Bank,35,1,7.1,Friday,Midday,1,344.1,2026-09-18T11:44:00+05:30,True
+College Office,8,4,8.2,Thursday,Afternoon,2,14.8,2026-10-01T14:16:00+05:30,True
+Hospital,6,6,7.4,Wednesday,Midday,3,7.2,2026-10-21T11:43:00+05:30,True
+Bank,33,1,3.3,Sunday,Afternoon,3,136.1,2026-11-01T15:13:00+05:30,True
+College Office,18,3,5.8,Thursday,Afternoon,0,38.1,2026-11-26T14:17:00+05:30,True
+Hospital,12,4,5.3,Sunday,Midday,1,16.8,2026-09-27T11:39:00+05:30,True
+Canteen,42,2,13.0,Saturday,Morning,3,346.2,2026-12-05T09:57:00+05:30,True
+Bank,29,3,4.7,Monday,Afternoon,3,49.4,2026-11-02T15:18:00+05:30,True
+Bank,3,2,2.7,Tuesday,Morning,3,1.8,2026-10-13T10:13:00+05:30,True
+Hospital,34,4,12.2,Sunday,Afternoon,0,114.4,2026-09-20T14:50:00+05:30,True
+Canteen,2,6,8.9,Saturday,Morning,2,2.5,2026-11-28T10:29:00+05:30,True
+Hospital,13,3,5.1,Thursday,Afternoon,0,24.5,2026-10-01T14:43:00+05:30,True
+Hospital,39,3,12.2,Thursday,Midday,4,213.8,2026-10-08T11:57:00+05:30,True
+Canteen,31,2,4.5,Wednesday,Morning,2,90.6,2026-09-16T10:43:00+05:30,True
+Hospital,37,6,14.8,Wednesday,Morning,1,103.3,2026-10-28T10:27:00+05:30,True
+College Office,45,2,7.4,Friday,Midday,0,245.2,2026-11-06T11:59:00+05:30,True
+Bank,27,3,14.7,Sunday,Midday,2,141.5,2026-11-29T13:57:00+05:30,True
+College Office,15,2,10.6,Saturday,Midday,3,82.9,2026-09-19T13:41:00+05:30,True
+College Office,42,5,9.3,Sunday,Afternoon,3,76.0,2026-09-13T15:00:00+05:30,True
+Bank,39,5,7.2,Saturday,Midday,0,64.6,2026-10-24T13:07:00+05:30,True
+Hospital,24,2,13.3,Sunday,Afternoon,1,173.0,2026-09-20T15:06:00+05:30,True
+Hospital,24,3,5.2,Thursday,Afternoon,3,42.1,2026-10-01T14:15:00+05:30,True
+Bank,20,5,10.3,Sunday,Afternoon,1,37.5,2026-11-01T15:07:00+05:30,True
+College Office,20,1,4.6,Friday,Afternoon,3,112.7,2026-10-02T14:59:00+05:30,True
+Canteen,44,4,3.8,Wednesday,Midday,1,54.2,2026-09-23T11:24:00+05:30,True
+Bank,15,5,4.8,Friday,Morning,0,16.5,2026-09-11T10:32:00+05:30,True
+College Office,2,6,3.0,Saturday,Afternoon,0,0.3,2026-11-21T15:05:00+05:30,True
+College Office,35,1,13.5,Thursday,Morning,3,703.0,2026-11-26T10:53:00+05:30,True
+Hospital,19,3,6.5,Thursday,Midday,0,50.4,2026-10-29T11:31:00+05:30,True
+Bank,11,3,5.2,Monday,Midday,0,22.4,2026-10-26T12:40:00+05:30,True
+Hospital,29,6,3.0,Tuesday,Midday,4,16.2,2026-10-06T13:30:00+05:30,True
+Canteen,31,4,5.8,Wednesday,Midday,4,52.3,2026-09-30T11:15:00+05:30,True
+Hospital,13,4,9.9,Sunday,Afternoon,0,31.9,2026-11-15T14:07:00+05:30,True
+Hospital,31,4,3.0,Monday,Midday,3,27.5,2026-10-12T13:46:00+05:30,True
+College Office,45,2,7.7,Thursday,Midday,4,235.1,2026-12-03T13:01:00+05:30,True
+Bank,21,4,10.1,Friday,Afternoon,2,55.0,2026-10-02T14:42:00+05:30,True
+Hospital,29,4,11.6,Tuesday,Midday,0,104.5,2026-09-15T12:30:00+05:30,True
+Hospital,42,3,8.1,Tuesday,Morning,2,149.4,2026-12-01T10:59:00+05:30,True
+College Office,19,2,3.2,Thursday,Midday,2,37.1,2026-10-22T12:52:00+05:30,True
+Hospital,33,5,9.4,Monday,Midday,0,78.4,2026-12-07T12:41:00+05:30,True
+College Office,18,4,6.2,Saturday,Morning,1,28.9,2026-11-28T09:29:00+05:30,True
+College Office,10,2,8.5,Sunday,Midday,4,39.7,2026-10-11T13:42:00+05:30,True
+Bank,37,2,5.7,Saturday,Morning,1,124.6,2026-10-24T10:06:00+05:30,True
+Bank,45,1,8.8,Sunday,Midday,4,567.7,2026-11-15T11:53:00+05:30,True
+Bank,14,2,8.9,Sunday,Morning,3,59.4,2026-10-04T10:03:00+05:30,True
+College Office,45,3,13.8,Thursday,Morning,4,264.3,2026-09-24T10:01:00+05:30,True
+Canteen,29,4,9.3,Saturday,Afternoon,0,75.9,2026-09-12T14:25:00+05:30,True
+Hospital,34,5,6.3,Friday,Midday,1,53.8,2026-10-23T13:03:00+05:30,True
+Bank,45,3,5.0,Friday,Midday,0,92.3,2026-10-30T13:56:00+05:30,True
+Bank,14,1,10.5,Wednesday,Afternoon,0,159.8,2026-09-30T14:26:00+05:30,True
+College Office,42,4,2.3,Wednesday,Afternoon,0,27.7,2026-10-07T15:27:00+05:30,True
+College Office,20,5,2.9,Tuesday,Midday,2,13.9,2026-09-22T11:51:00+05:30,True
+College Office,25,2,13.8,Monday,Morning,1,220.4,2026-10-12T10:20:00+05:30,True
+Bank,30,1,9.8,Monday,Morning,3,387.3,2026-10-19T10:15:00+05:30,True
+Canteen,42,3,6.7,Sunday,Midday,3,119.3,2026-09-20T12:54:00+05:30,True
+Canteen,32,3,7.7,Tuesday,Afternoon,0,100.8,2026-11-17T15:06:00+05:30,True
+Bank,24,5,11.3,Sunday,Midday,0,53.8,2026-11-15T11:50:00+05:30,True
+Hospital,11,2,4.9,Saturday,Midday,0,29.1,2026-11-28T11:51:00+05:30,True
+College Office,6,5,14.0,Monday,Midday,2,18.3,2026-11-23T13:23:00+05:30,True
+Canteen,42,4,2.2,Thursday,Midday,4,29.8,2026-11-19T12:26:00+05:30,True
+Bank,10,6,9.2,Sunday,Morning,3,10.8,2026-10-04T10:16:00+05:30,True
+Bank,28,3,9.4,Monday,Afternoon,2,94.1,2026-11-30T14:51:00+05:30,True
+College Office,32,5,13.0,Friday,Morning,2,96.7,2026-10-09T10:45:00+05:30,True
+Bank,44,1,6.8,Monday,Midday,3,508.8,2026-10-26T12:09:00+05:30,True
+Canteen,27,6,11.5,Wednesday,Midday,0,67.0,2026-11-04T13:44:00+05:30,True
+College Office,39,5,10.0,Wednesday,Midday,1,87.3,2026-11-18T12:05:00+05:30,True
+Hospital,29,6,4.0,Thursday,Afternoon,2,20.2,2026-11-26T14:22:00+05:30,True
+Canteen,3,3,11.8,Monday,Morning,1,12.8,2026-11-30T10:07:00+05:30,True
+Bank,33,4,13.0,Thursday,Midday,0,119.3,2026-10-22T13:26:00+05:30,True
+College Office,5,3,8.4,Wednesday,Midday,4,11.2,2026-10-28T13:48:00+05:30,True
+Hospital,6,1,5.7,Friday,Afternoon,2,33.9,2026-11-13T15:16:00+05:30,True
+Hospital,24,2,2.4,Wednesday,Midday,1,39.0,2026-11-25T11:03:00+05:30,True
+Hospital,34,1,2.2,Tuesday,Midday,2,120.1,2026-11-10T13:08:00+05:30,True
+Bank,37,1,8.9,Sunday,Afternoon,1,400.5,2026-11-15T14:04:00+05:30,True
+Hospital,34,3,7.5,Tuesday,Afternoon,3,98.9,2026-11-24T14:50:00+05:30,True
+Canteen,1,6,11.9,Saturday,Morning,1,1.7,2026-11-28T09:31:00+05:30,True
+Hospital,12,6,14.8,Tuesday,Morning,3,29.6,2026-09-29T10:57:00+05:30,True
+Hospital,6,5,14.8,Friday,Morning,1,19.4,2026-12-04T09:55:00+05:30,True
+Bank,23,2,8.2,Monday,Midday,0,122.0,2026-11-30T13:21:00+05:30,True
+College Office,2,5,5.5,Thursday,Afternoon,2,1.5,2026-09-10T15:20:00+05:30,True
+Canteen,0,6,8.5,Thursday,Afternoon,0,0.0,2026-12-03T14:55:00+05:30,True
+Hospital,33,6,7.8,Friday,Midday,0,47.3,2026-09-11T13:35:00+05:30,True
+Canteen,24,6,4.4,Thursday,Morning,4,20.2,2026-11-12T10:04:00+05:30,True
+Canteen,25,2,10.8,Friday,Afternoon,2,159.5,2026-11-20T15:03:00+05:30,True
+Hospital,16,3,11.3,Saturday,Midday,1,65.8,2026-11-21T13:12:00+05:30,True
+Bank,2,4,4.8,Saturday,Midday,0,1.6,2026-10-10T13:21:00+05:30,True
+Hospital,22,4,5.1,Thursday,Midday,0,34.8,2026-09-17T11:25:00+05:30,True
+Bank,10,4,11.2,Wednesday,Morning,2,25.0,2026-11-11T10:33:00+05:30,True
+Hospital,7,1,8.9,Sunday,Midday,2,62.8,2026-10-04T13:07:00+05:30,True
+College Office,3,6,5.4,Wednesday,Midday,1,1.6,2026-10-28T12:07:00+05:30,True
+Canteen,12,5,5.6,Friday,Midday,0,15.7,2026-12-04T11:13:00+05:30,True
+Canteen,45,3,6.3,Wednesday,Midday,1,129.3,2026-09-16T13:02:00+05:30,True
+Canteen,34,4,14.1,Sunday,Afternoon,4,123.9,2026-11-29T14:15:00+05:30,True
+Canteen,1,5,11.9,Sunday,Midday,1,1.8,2026-09-27T11:32:00+05:30,True
+College Office,35,5,6.0,Wednesday,Afternoon,4,41.9,2026-09-23T14:01:00+05:30,True
+Bank,20,5,3.2,Saturday,Afternoon,1,12.7,2026-10-24T14:32:00+05:30,True
+Hospital,36,5,13.1,Friday,Morning,3,107.9,2026-10-09T10:41:00+05:30,True
+Canteen,39,1,7.8,Thursday,Midday,2,530.3,2026-10-01T13:29:00+05:30,True
+College Office,40,2,13.6,Saturday,Morning,1,355.4,2026-11-14T10:02:00+05:30,True
+Hospital,2,3,5.3,Wednesday,Midday,1,3.5,2026-09-30T13:43:00+05:30,True
+Hospital,26,4,12.7,Friday,Midday,2,101.8,2026-10-23T11:06:00+05:30,True
+Bank,22,6,12.9,Thursday,Morning,0,51.1,2026-10-08T10:27:00+05:30,True
+College Office,37,2,5.4,Wednesday,Midday,2,129.3,2026-11-25T12:17:00+05:30,True
+Hospital,17,5,2.8,Monday,Afternoon,1,11.2,2026-09-14T15:06:00+05:30,True
+Hospital,23,2,10.6,Thursday,Afternoon,1,138.0,2026-10-15T15:23:00+05:30,True
+Bank,11,2,6.2,Monday,Morning,0,39.6,2026-11-02T10:12:00+05:30,True
+Canteen,7,5,15.0,Friday,Midday,0,26.9,2026-10-16T13:01:00+05:30,True
+Canteen,35,6,3.1,Monday,Morning,4,19.9,2026-11-09T10:12:00+05:30,True
+Canteen,14,2,7.9,Friday,Midday,1,69.4,2026-11-27T11:31:00+05:30,True
+Bank,39,2,11.2,Tuesday,Midday,3,285.3,2026-11-10T13:54:00+05:30,True
+College Office,15,4,3.2,Tuesday,Afternoon,3,11.1,2026-12-01T14:48:00+05:30,True
+Bank,22,1,6.2,Saturday,Midday,4,165.9,2026-09-19T11:03:00+05:30,True
+Bank,2,3,5.3,Wednesday,Midday,1,3.3,2026-11-04T13:10:00+05:30,True
+Canteen,14,4,7.0,Saturday,Midday,1,27.2,2026-11-21T13:46:00+05:30,True
+College Office,17,2,14.6,Friday,Morning,2,143.0,2026-11-06T09:41:00+05:30,True
+Bank,16,1,7.6,Thursday,Morning,4,139.9,2026-11-26T09:33:00+05:30,True
+College Office,4,3,3.6,Tuesday,Midday,2,4.6,2026-10-06T11:00:00+05:30,True
+Hospital,38,6,10.2,Saturday,Midday,4,73.0,2026-12-05T12:23:00+05:30,True
+Hospital,39,1,9.2,Tuesday,Midday,0,620.3,2026-10-13T11:37:00+05:30,True
+Hospital,22,3,4.4,Monday,Morning,4,39.7,2026-11-23T09:42:00+05:30,True
+Hospital,4,3,11.9,Saturday,Afternoon,4,9.9,2026-11-07T14:15:00+05:30,True
+Bank,7,5,9.9,Friday,Afternoon,1,14.0,2026-11-13T14:16:00+05:30,True
+College Office,33,4,2.1,Tuesday,Midday,0,22.4,2026-11-10T11:25:00+05:30,True
+Bank,9,3,8.3,Thursday,Morning,4,21.1,2026-09-10T10:09:00+05:30,True
+Hospital,19,2,13.7,Thursday,Morning,2,137.0,2026-10-29T10:56:00+05:30,True
+Canteen,0,2,6.6,Thursday,Afternoon,0,0.6,2026-09-24T15:04:00+05:30,True
+Bank,37,3,14.0,Friday,Afternoon,4,180.6,2026-11-13T14:21:00+05:30,True
+Hospital,3,2,14.8,Saturday,Afternoon,1,19.0,2026-12-05T15:03:00+05:30,True
+Hospital,19,3,9.5,Thursday,Afternoon,0,71.4,2026-11-26T14:20:00+05:30,True
+Hospital,19,1,13.3,Wednesday,Afternoon,3,327.0,2026-11-04T14:19:00+05:30,True
+College Office,14,2,2.9,Sunday,Midday,2,21.1,2026-10-18T11:48:00+05:30,True
+College Office,3,6,12.9,Saturday,Afternoon,3,3.8,2026-10-03T14:44:00+05:30,True
+College Office,25,6,5.1,Tuesday,Afternoon,2,22.5,2026-11-10T14:34:00+05:30,True
+Bank,22,1,14.9,Monday,Midday,2,446.4,2026-10-19T13:40:00+05:30,True
+College Office,13,3,13.5,Saturday,Morning,0,64.0,2026-10-17T10:31:00+05:30,True
+Bank,19,1,8.8,Friday,Midday,1,225.1,2026-10-09T11:12:00+05:30,True
+Canteen,35,2,6.7,Friday,Midday,0,154.5,2026-10-30T13:46:00+05:30,True
+Hospital,6,3,13.0,Tuesday,Midday,3,23.5,2026-11-24T13:51:00+05:30,True
+College Office,5,1,11.9,Thursday,Afternoon,0,67.4,2026-10-29T14:53:00+05:30,True
+College Office,3,6,11.8,Thursday,Midday,2,3.6,2026-09-10T12:43:00+05:30,True
+Hospital,9,6,5.3,Sunday,Afternoon,1,8.7,2026-10-18T15:09:00+05:30,True
+Hospital,27,2,11.8,Friday,Midday,3,209.9,2026-11-20T12:54:00+05:30,True
+College Office,24,4,5.9,Monday,Midday,4,44.2,2026-11-02T11:15:00+05:30,True
+Bank,44,3,9.0,Sunday,Midday,2,165.7,2026-11-08T11:47:00+05:30,True
+College Office,44,4,2.9,Friday,Afternoon,4,35.0,2026-11-06T15:04:00+05:30,True
+Bank,35,6,13.7,Tuesday,Afternoon,0,73.3,2026-09-15T15:16:00+05:30,True
+Hospital,38,4,11.8,Saturday,Afternoon,0,128.5,2026-11-28T15:24:00+05:30,True
+Canteen,14,6,14.4,Thursday,Morning,3,33.8,2026-09-24T09:52:00+05:30,True
+Canteen,30,5,15.0,Friday,Midday,2,104.9,2026-11-20T12:03:00+05:30,True
+Canteen,22,6,2.6,Monday,Morning,2,11.1,2026-11-23T10:55:00+05:30,True
+Hospital,15,4,11.4,Tuesday,Midday,0,49.2,2026-09-22T11:42:00+05:30,True
+Bank,24,1,3.3,Sunday,Morning,3,91.3,2026-10-11T10:50:00+05:30,True
+Bank,25,5,3.2,Wednesday,Midday,1,16.0,2026-09-23T11:29:00+05:30,True
+Bank,38,3,9.7,Thursday,Afternoon,2,131.3,2026-10-15T14:43:00+05:30,True
+Bank,1,5,8.8,Saturday,Midday,0,1.5,2026-10-03T12:37:00+05:30,True
+Canteen,8,1,14.3,Wednesday,Midday,1,137.0,2026-11-04T11:19:00+05:30,True
+College Office,10,3,12.6,Thursday,Midday,4,41.7,2026-09-10T13:31:00+05:30,True
+Hospital,5,6,14.5,Tuesday,Morning,3,11.0,2026-11-03T10:39:00+05:30,True
+Bank,42,6,8.8,Friday,Afternoon,4,66.5,2026-11-20T14:30:00+05:30,True
+Hospital,22,2,10.9,Monday,Morning,0,159.5,2026-10-19T10:38:00+05:30,True
+Canteen,38,1,14.2,Saturday,Morning,3,807.0,2026-10-24T10:45:00+05:30,True
+Bank,21,5,3.6,Monday,Morning,2,14.7,2026-09-14T10:49:00+05:30,True
+Bank,16,1,4.9,Monday,Afternoon,4,81.8,2026-10-05T14:08:00+05:30,True
+Canteen,25,5,10.1,Monday,Midday,1,62.5,2026-10-19T13:18:00+05:30,True
+Bank,2,6,12.8,Thursday,Afternoon,0,2.7,2026-10-29T14:30:00+05:30,True
+Hospital,31,4,14.5,Monday,Midday,0,139.2,2026-10-12T11:49:00+05:30,True
+Canteen,15,1,8.6,Sunday,Midday,1,167.0,2026-11-22T11:19:00+05:30,True
+Bank,11,1,6.9,Friday,Midday,2,90.8,2026-10-23T12:07:00+05:30,True
+Canteen,43,2,9.1,Thursday,Midday,1,287.2,2026-10-29T13:51:00+05:30,True
+Canteen,13,4,2.3,Saturday,Morning,3,7.8,2026-10-24T10:30:00+05:30,True
+College Office,37,4,10.8,Sunday,Midday,0,116.4,2026-11-15T12:35:00+05:30,True
+Canteen,18,3,3.3,Thursday,Morning,0,24.3,2026-10-01T10:51:00+05:30,True
+College Office,30,4,11.8,Monday,Morning,2,107.5,2026-11-30T10:05:00+05:30,True
+Canteen,32,5,3.6,Thursday,Afternoon,4,26.2,2026-09-24T14:50:00+05:30,True
+Bank,16,1,4.5,Tuesday,Afternoon,1,79.5,2026-11-03T15:10:00+05:30,True
+College Office,7,2,7.2,Monday,Morning,2,26.5,2026-12-07T10:07:00+05:30,True
+Hospital,39,1,5.8,Sunday,Morning,3,301.2,2026-10-11T09:41:00+05:30,True
+Bank,43,4,7.3,Wednesday,Midday,4,87.4,2026-09-16T13:03:00+05:30,True
+Bank,22,1,3.9,Wednesday,Midday,2,100.3,2026-10-21T12:45:00+05:30,True
+College Office,16,2,12.7,Tuesday,Morning,4,98.1,2026-10-13T10:48:00+05:30,True
+Canteen,6,3,4.6,Monday,Midday,1,12.1,2026-11-09T11:22:00+05:30,True
+Canteen,40,6,5.0,Monday,Morning,4,42.5,2026-09-21T09:33:00+05:30,True
+Canteen,32,4,6.5,Thursday,Midday,0,74.1,2026-09-17T12:19:00+05:30,True
+Hospital,22,5,10.2,Thursday,Morning,4,49.4,2026-11-12T10:23:00+05:30,True
+Canteen,28,2,12.7,Saturday,Midday,1,240.2,2026-11-21T13:13:00+05:30,True
+Bank,26,2,5.8,Friday,Morning,4,86.5,2026-11-20T10:42:00+05:30,True
+Bank,0,4,13.0,Saturday,Morning,0,1.7,2026-11-07T10:32:00+05:30,True
+Bank,18,5,7.9,Sunday,Midday,4,26.8,2026-11-22T13:13:00+05:30,True
+Hospital,4,5,12.9,Tuesday,Midday,1,11.0,2026-09-15T12:54:00+05:30,True
+College Office,8,3,12.5,Wednesday,Midday,1,37.5,2026-09-16T12:54:00+05:30,True
+Canteen,21,2,7.8,Friday,Morning,3,99.4,2026-09-18T10:53:00+05:30,True
+Hospital,10,4,8.1,Saturday,Midday,3,21.9,2026-10-24T13:09:00+05:30,True
+Hospital,36,4,4.0,Friday,Afternoon,4,40.1,2026-09-25T15:07:00+05:30,True
+Hospital,16,2,10.7,Friday,Midday,0,110.5,2026-10-09T13:40:00+05:30,True
+Canteen,17,1,14.8,Sunday,Afternoon,4,285.8,2026-11-15T14:31:00+05:30,True
+Canteen,43,6,11.0,Tuesday,Afternoon,3,89.1,2026-10-20T14:31:00+05:30,True
+Hospital,32,1,13.6,Wednesday,Morning,2,677.6,2026-10-21T10:39:00+05:30,True
+Hospital,36,6,5.2,Friday,Midday,1,39.1,2026-11-06T13:54:00+05:30,True
+Bank,10,2,14.9,Sunday,Afternoon,2,64.8,2026-11-15T14:36:00+05:30,True
+Hospital,42,5,6.6,Friday,Midday,3,68.6,2026-10-30T11:56:00+05:30,True
+Bank,36,2,7.1,Sunday,Midday,0,150.0,2026-11-01T13:43:00+05:30,True
+Canteen,9,4,6.3,Friday,Afternoon,2,15.4,2026-09-18T14:45:00+05:30,True
+College Office,24,2,9.5,Friday,Midday,3,131.9,2026-11-13T11:17:00+05:30,True
+College Office,9,5,6.7,Tuesday,Morning,2,11.2,2026-11-10T09:55:00+05:30,True
+Bank,22,6,4.9,Monday,Midday,0,18.9,2026-09-28T11:16:00+05:30,True
+College Office,26,6,12.4,Wednesday,Morning,4,58.4,2026-10-21T10:21:00+05:30,True
+Hospital,24,3,13.9,Sunday,Midday,3,126.7,2026-09-20T11:47:00+05:30,True
+College Office,27,6,7.8,Friday,Afternoon,0,39.8,2026-10-16T14:26:00+05:30,True
+Canteen,7,2,13.5,Thursday,Morning,3,48.6,2026-10-08T10:28:00+05:30,True
+Canteen,30,4,8.7,Wednesday,Morning,0,79.0,2026-11-18T10:51:00+05:30,True
+Bank,4,1,6.6,Saturday,Midday,3,18.8,2026-11-14T13:20:00+05:30,True
+Hospital,32,4,14.2,Wednesday,Midday,2,146.8,2026-09-30T11:13:00+05:30,True
+Canteen,34,2,13.0,Tuesday,Midday,4,291.1,2026-11-03T11:23:00+05:30,True
+Canteen,24,5,12.0,Wednesday,Midday,1,73.1,2026-10-21T11:36:00+05:30,True
+Canteen,27,4,5.2,Wednesday,Midday,0,45.5,2026-09-09T12:24:00+05:30,True
+College Office,41,1,2.6,Saturday,Morning,1,154.9,2026-10-17T10:40:00+05:30,True
+Canteen,1,3,5.7,Sunday,Midday,1,2.2,2026-09-20T13:25:00+05:30,True
+Bank,34,2,10.8,Sunday,Midday,3,201.6,2026-11-15T13:21:00+05:30,True
+Bank,33,1,4.9,Thursday,Morning,2,219.7,2026-12-03T09:29:00+05:30,True
+College Office,39,3,8.0,Thursday,Midday,1,138.0,2026-10-22T11:20:00+05:30,True
+Bank,29,3,6.8,Thursday,Midday,1,79.5,2026-09-24T12:49:00+05:30,True
+Canteen,25,3,5.2,Friday,Midday,3,56.1,2026-11-20T11:05:00+05:30,True
+Hospital,2,1,6.9,Thursday,Morning,2,10.2,2026-11-19T10:14:00+05:30,True
+Bank,18,2,11.9,Friday,Midday,1,124.4,2026-11-13T13:09:00+05:30,True
+College Office,34,1,7.4,Monday,Morning,2,383.1,2026-09-14T10:02:00+05:30,True
+College Office,19,3,3.6,Wednesday,Midday,4,23.7,2026-11-18T13:56:00+05:30,True
+College Office,1,5,8.0,Sunday,Midday,1,1.3,2026-11-01T13:32:00+05:30,True
+College Office,40,2,5.6,Friday,Midday,0,157.1,2026-10-30T13:32:00+05:30,True
+College Office,7,2,9.1,Sunday,Midday,0,35.3,2026-11-01T12:27:00+05:30,True
+College Office,18,1,14.2,Monday,Midday,1,353.8,2026-10-26T12:08:00+05:30,True
+Bank,45,4,9.9,Saturday,Afternoon,3,125.5,2026-11-28T14:19:00+05:30,True
+Bank,18,2,10.1,Saturday,Afternoon,2,87.9,2026-10-03T15:04:00+05:30,True
+Canteen,6,3,6.9,Saturday,Midday,4,12.1,2026-10-31T12:32:00+05:30,True
+College Office,18,6,9.4,Wednesday,Morning,3,28.1,2026-11-11T09:52:00+05:30,True
+College Office,30,1,4.0,Monday,Midday,2,196.9,2026-10-05T11:55:00+05:30,True
+College Office,12,5,15.0,Sunday,Morning,2,34.8,2026-11-15T09:35:00+05:30,True
+Hospital,2,2,10.9,Monday,Afternoon,1,9.4,2026-12-07T14:47:00+05:30,True
+Hospital,23,4,4.7,Monday,Midday,4,31.9,2026-10-26T13:07:00+05:30,True
+Bank,21,5,3.1,Sunday,Morning,1,10.9,2026-10-18T09:47:00+05:30,True
+Bank,38,2,12.6,Friday,Afternoon,4,287.0,2026-10-09T15:18:00+05:30,True
+College Office,14,4,14.5,Sunday,Midday,3,50.2,2026-11-22T11:02:00+05:30,True
+Bank,8,1,13.9,Tuesday,Afternoon,3,97.1,2026-09-15T15:22:00+05:30,True
+Hospital,0,2,13.9,Thursday,Midday,0,0.0,2026-10-22T11:18:00+05:30,True
+Bank,4,5,5.3,Sunday,Midday,2,2.8,2026-11-15T11:29:00+05:30,True
+Canteen,7,4,4.4,Saturday,Midday,1,8.2,2026-11-07T13:37:00+05:30,True
+Canteen,42,6,12.7,Monday,Afternoon,2,108.1,2026-10-26T14:20:00+05:30,True
+Hospital,28,6,10.0,Wednesday,Midday,4,56.6,2026-10-07T11:14:00+05:30,True
+College Office,3,5,2.8,Thursday,Morning,0,1.3,2026-11-12T10:51:00+05:30,True
+Hospital,27,5,12.7,Tuesday,Afternoon,0,78.7,2026-09-15T15:15:00+05:30,True
+College Office,21,5,4.7,Tuesday,Morning,3,21.9,2026-11-10T09:54:00+05:30,True
+Bank,29,4,5.2,Thursday,Afternoon,1,41.9,2026-10-01T14:50:00+05:30,True
+Hospital,27,4,3.0,Thursday,Midday,0,25.1,2026-10-01T12:41:00+05:30,True
+Bank,22,5,11.1,Saturday,Afternoon,2,46.9,2026-11-14T14:08:00+05:30,True
+College Office,4,4,5.1,Thursday,Morning,1,4.9,2026-11-12T10:31:00+05:30,True
+Canteen,5,4,6.1,Friday,Morning,2,8.0,2026-11-06T10:52:00+05:30,True
+College Office,27,4,12.3,Wednesday,Morning,1,89.9,2026-11-25T09:36:00+05:30,True
+College Office,6,6,11.2,Wednesday,Afternoon,3,9.5,2026-11-04T14:05:00+05:30,True
+Hospital,29,6,14.0,Tuesday,Afternoon,1,73.9,2026-10-13T14:16:00+05:30,True
+Hospital,9,6,8.0,Wednesday,Midday,1,12.8,2026-10-28T13:04:00+05:30,True
+College Office,40,3,10.4,Sunday,Midday,0,168.2,2026-10-11T11:13:00+05:30,True
+Canteen,21,4,4.0,Wednesday,Midday,4,24.0,2026-10-14T11:36:00+05:30,True
+Bank,20,1,13.5,Wednesday,Midday,1,378.4,2026-11-18T13:52:00+05:30,True
+Canteen,29,2,11.5,Tuesday,Midday,0,226.2,2026-12-01T12:33:00+05:30,True
+College Office,37,4,13.3,Wednesday,Midday,3,143.5,2026-10-28T11:30:00+05:30,True
+Hospital,4,4,5.5,Friday,Midday,1,8.0,2026-10-09T13:27:00+05:30,True
+Canteen,35,5,6.1,Wednesday,Midday,3,50.1,2026-11-18T13:48:00+05:30,True
+Hospital,36,6,13.4,Tuesday,Midday,0,89.0,2026-10-27T12:43:00+05:30,True
+College Office,21,6,3.1,Wednesday,Midday,0,12.2,2026-09-16T12:30:00+05:30,True
+College Office,43,6,4.5,Tuesday,Afternoon,0,36.2,2026-10-13T14:18:00+05:30,True
+College Office,31,4,10.4,Saturday,Midday,1,97.7,2026-09-12T13:49:00+05:30,True
+Canteen,31,2,11.2,Saturday,Morning,2,228.7,2026-12-05T10:11:00+05:30,True
+College Office,7,5,5.5,Friday,Midday,3,7.5,2026-10-09T12:50:00+05:30,True
+Canteen,36,2,7.9,Saturday,Afternoon,0,170.4,2026-10-10T14:32:00+05:30,True
+Canteen,5,4,14.3,Friday,Midday,3,17.3,2026-11-20T13:55:00+05:30,True
+College Office,31,1,11.4,Monday,Morning,2,587.7,2026-11-16T09:55:00+05:30,True
+College Office,35,1,5.9,Wednesday,Midday,1,326.0,2026-09-30T12:24:00+05:30,True
+College Office,12,5,10.3,Tuesday,Morning,0,28.4,2026-10-27T10:23:00+05:30,True
+Canteen,8,3,9.8,Friday,Afternoon,0,28.3,2026-10-02T14:36:00+05:30,True
+College Office,22,2,2.9,Saturday,Afternoon,4,32.0,2026-09-26T15:04:00+05:30,True
+Bank,45,1,3.9,Wednesday,Midday,4,283.3,2026-12-02T13:09:00+05:30,True
+Hospital,10,1,4.5,Tuesday,Midday,2,50.3,2026-12-01T12:24:00+05:30,True
+Hospital,30,2,14.8,Tuesday,Midday,3,273.7,2026-12-01T13:28:00+05:30,True
+Bank,33,3,2.1,Saturday,Afternoon,0,24.8,2026-11-07T15:20:00+05:30,True
+Bank,22,5,2.8,Friday,Midday,0,15.2,2026-10-23T11:12:00+05:30,True
+Bank,6,1,5.7,Monday,Midday,1,37.6,2026-09-14T11:19:00+05:30,True
+Canteen,32,2,7.0,Friday,Midday,3,160.1,2026-11-20T13:54:00+05:30,True
+College Office,26,6,11.9,Friday,Afternoon,1,54.6,2026-10-16T14:54:00+05:30,True
+Hospital,42,6,2.0,Tuesday,Morning,2,15.8,2026-09-15T10:49:00+05:30,True
+College Office,28,3,11.1,Wednesday,Afternoon,4,118.5,2026-11-18T14:29:00+05:30,True
+Bank,34,2,2.2,Sunday,Midday,1,43.9,2026-09-27T11:19:00+05:30,True
+Canteen,24,5,11.9,Tuesday,Midday,1,70.3,2026-12-01T13:37:00+05:30,True
+Bank,31,3,10.4,Tuesday,Morning,0,119.4,2026-10-06T10:39:00+05:30,True
+College Office,6,4,3.3,Sunday,Midday,2,4.6,2026-11-22T13:13:00+05:30,True
+College Office,13,2,6.2,Monday,Midday,1,49.7,2026-11-23T12:30:00+05:30,True
+Bank,36,2,3.5,Sunday,Midday,4,73.6,2026-09-13T11:45:00+05:30,True
+Hospital,40,2,14.6,Sunday,Midday,2,388.6,2026-10-18T13:39:00+05:30,True
+Canteen,31,1,12.5,Saturday,Midday,0,581.3,2026-10-31T13:31:00+05:30,True
+College Office,1,1,11.0,Saturday,Midday,0,11.6,2026-11-28T13:54:00+05:30,True
+Canteen,2,2,4.5,Sunday,Midday,2,2.3,2026-12-06T12:37:00+05:30,True
+Bank,44,2,10.3,Wednesday,Afternoon,2,277.9,2026-09-30T14:19:00+05:30,True
+Bank,8,3,8.9,Saturday,Morning,0,24.2,2026-10-17T10:54:00+05:30,True
+Canteen,1,1,3.2,Sunday,Midday,0,3.1,2026-11-08T11:48:00+05:30,True
+Hospital,6,3,3.2,Wednesday,Midday,0,7.8,2026-09-23T12:26:00+05:30,True
+Hospital,26,4,8.3,Thursday,Midday,2,68.9,2026-10-29T11:44:00+05:30,True
+Canteen,39,3,2.3,Wednesday,Morning,0,36.6,2026-11-04T10:30:00+05:30,True
+Bank,45,1,2.6,Monday,Midday,3,181.6,2026-09-14T13:12:00+05:30,True
+Hospital,14,1,14.1,Thursday,Afternoon,4,220.6,2026-11-19T14:59:00+05:30,True
+Canteen,13,3,11.6,Monday,Morning,0,64.7,2026-09-14T10:51:00+05:30,True
+Canteen,15,1,7.6,Sunday,Afternoon,3,117.7,2026-11-29T14:40:00+05:30,True
+College Office,38,6,13.0,Monday,Midday,2,100.5,2026-10-05T11:51:00+05:30,True
+Bank,22,2,2.3,Friday,Afternoon,0,30.8,2026-10-16T14:23:00+05:30,True
+Canteen,24,4,5.8,Monday,Afternoon,4,39.6,2026-11-16T14:06:00+05:30,True
+Bank,17,1,3.3,Saturday,Midday,3,62.8,2026-11-21T12:43:00+05:30,True
+College Office,27,6,7.1,Friday,Morning,3,35.2,2026-10-23T10:40:00+05:30,True
+College Office,1,2,8.4,Wednesday,Afternoon,0,4.0,2026-10-21T14:34:00+05:30,True
+Hospital,31,2,6.1,Thursday,Morning,3,115.1,2026-11-05T09:59:00+05:30,True
+Hospital,5,2,6.3,Friday,Midday,2,16.3,2026-11-13T11:36:00+05:30,True
+Canteen,20,1,2.5,Tuesday,Midday,4,68.7,2026-10-06T13:19:00+05:30,True
+Hospital,33,3,2.1,Sunday,Afternoon,3,26.3,2026-12-06T15:06:00+05:30,True
+College Office,13,1,14.0,Wednesday,Midday,4,207.5,2026-09-16T13:30:00+05:30,True
+Hospital,44,4,14.3,Thursday,Midday,2,199.4,2026-10-22T13:54:00+05:30,True
+Canteen,32,2,2.4,Thursday,Morning,4,48.0,2026-10-29T10:19:00+05:30,True
+College Office,33,1,11.0,Monday,Morning,2,573.3,2026-09-21T09:36:00+05:30,True
+Canteen,24,3,13.4,Saturday,Midday,4,119.7,2026-10-10T11:37:00+05:30,True
+Canteen,40,4,3.3,Saturday,Midday,3,40.4,2026-10-31T12:05:00+05:30,True
+Hospital,2,3,5.0,Friday,Midday,0,2.7,2026-10-09T11:57:00+05:30,True
+College Office,2,6,13.2,Wednesday,Morning,1,3.8,2026-12-02T10:45:00+05:30,True
+Canteen,7,3,3.1,Saturday,Afternoon,2,7.0,2026-11-07T15:03:00+05:30,True
+Bank,33,4,9.2,Tuesday,Morning,4,78.5,2026-10-06T10:02:00+05:30,True
+Bank,15,3,2.1,Thursday,Afternoon,1,8.7,2026-09-10T14:54:00+05:30,True
+College Office,2,1,6.7,Monday,Midday,0,15.9,2026-11-09T13:42:00+05:30,True
+Hospital,34,2,12.7,Saturday,Afternoon,1,238.8,2026-09-19T14:47:00+05:30,True
+College Office,1,1,14.9,Friday,Midday,1,10.8,2026-09-25T11:49:00+05:30,True
+College Office,0,1,7.9,Monday,Midday,0,0.0,2026-09-28T13:33:00+05:30,True
+Canteen,13,5,12.3,Sunday,Midday,3,30.6,2026-09-27T13:27:00+05:30,True
+Canteen,36,6,7.7,Monday,Midday,2,60.3,2026-11-02T13:59:00+05:30,True
+Canteen,25,5,12.7,Wednesday,Midday,2,73.2,2026-10-28T13:03:00+05:30,True
+Hospital,13,3,11.2,Sunday,Morning,0,48.4,2026-11-22T10:10:00+05:30,True
+College Office,34,2,11.7,Wednesday,Midday,3,259.4,2026-09-23T11:46:00+05:30,True
+Hospital,45,1,13.1,Tuesday,Midday,2,1027.2,2026-10-13T13:10:00+05:30,True
+College Office,32,5,7.1,Wednesday,Midday,3,53.9,2026-10-14T11:39:00+05:30,True
+Hospital,17,1,10.4,Thursday,Midday,4,211.9,2026-09-17T12:29:00+05:30,True
+Canteen,37,4,5.6,Sunday,Morning,3,62.8,2026-10-04T10:58:00+05:30,True
+Bank,11,6,13.9,Wednesday,Midday,4,22.5,2026-10-14T11:20:00+05:30,True
+College Office,24,5,8.8,Thursday,Morning,3,50.1,2026-10-01T10:17:00+05:30,True
+Canteen,36,4,7.6,Wednesday,Afternoon,3,76.0,2026-09-23T14:52:00+05:30,True
+Bank,22,3,2.2,Saturday,Midday,0,16.5,2026-11-28T12:37:00+05:30,True
+Hospital,13,5,5.0,Monday,Afternoon,3,13.6,2026-12-07T14:50:00+05:30,True
+Canteen,40,5,13.5,Thursday,Afternoon,2,117.8,2026-10-15T14:09:00+05:30,True
+Canteen,19,3,15.0,Wednesday,Midday,0,107.2,2026-11-25T13:48:00+05:30,True
+Hospital,25,2,8.7,Friday,Midday,1,151.8,2026-11-27T12:36:00+05:30,True
+Canteen,24,6,10.1,Friday,Morning,2,50.0,2026-12-04T10:31:00+05:30,True
+College Office,41,6,14.7,Thursday,Midday,0,129.8,2026-10-22T11:57:00+05:30,True
+Canteen,26,6,6.0,Monday,Morning,0,31.5,2026-09-28T10:27:00+05:30,True
+Bank,20,2,7.0,Wednesday,Afternoon,1,77.1,2026-09-30T14:09:00+05:30,True
+Hospital,7,1,12.0,Friday,Midday,3,88.7,2026-10-30T13:44:00+05:30,True
+Canteen,42,6,7.1,Sunday,Midday,4,60.4,2026-09-27T11:44:00+05:30,True
+Canteen,20,5,6.3,Thursday,Midday,1,28.6,2026-10-01T11:04:00+05:30,True
+Canteen,45,4,13.5,Saturday,Afternoon,4,173.5,2026-09-26T14:25:00+05:30,True
+Canteen,12,1,8.5,Monday,Midday,4,119.2,2026-11-16T12:47:00+05:30,True
+Hospital,6,2,4.6,Wednesday,Midday,1,16.2,2026-11-18T11:27:00+05:30,True
+Canteen,23,4,13.6,Thursday,Midday,4,91.4,2026-11-05T12:04:00+05:30,True
+Canteen,7,6,14.5,Wednesday,Midday,1,19.9,2026-10-14T13:06:00+05:30,True
+Canteen,6,6,10.7,Sunday,Midday,1,11.2,2026-11-15T13:44:00+05:30,True
+Bank,29,1,3.4,Sunday,Midday,0,136.4,2026-10-18T13:47:00+05:30,True
+Canteen,21,4,2.8,Thursday,Midday,2,16.4,2026-10-22T11:41:00+05:30,True
+Hospital,24,4,2.4,Friday,Midday,1,18.3,2026-09-25T13:39:00+05:30,True
+College Office,30,5,6.6,Friday,Afternoon,1,47.0,2026-10-09T14:01:00+05:30,True
+Bank,13,6,6.0,Monday,Midday,1,15.1,2026-11-02T12:36:00+05:30,True
+College Office,23,1,7.4,Wednesday,Midday,3,219.8,2026-09-30T13:35:00+05:30,True
+Bank,41,3,10.8,Saturday,Afternoon,4,142.4,2026-09-19T14:15:00+05:30,True
+College Office,15,1,6.9,Sunday,Midday,0,137.8,2026-11-15T13:07:00+05:30,True
+Hospital,13,1,12.3,Saturday,Morning,1,187.1,2026-10-17T09:51:00+05:30,True
+Hospital,13,2,2.7,Wednesday,Midday,0,20.7,2026-11-04T13:32:00+05:30,True
+Hospital,22,1,3.2,Friday,Morning,0,111.8,2026-10-02T10:02:00+05:30,True
+Hospital,16,3,2.5,Wednesday,Morning,1,16.0,2026-11-04T09:51:00+05:30,True
+College Office,34,6,5.9,Wednesday,Morning,2,35.7,2026-10-14T10:55:00+05:30,True
+Canteen,34,6,5.2,Sunday,Afternoon,2,32.0,2026-10-25T15:25:00+05:30,True
+College Office,7,4,10.7,Saturday,Midday,1,19.1,2026-10-17T12:24:00+05:30,True
+Bank,8,5,14.9,Saturday,Morning,2,20.8,2026-09-19T10:45:00+05:30,True
+Canteen,33,3,14.2,Thursday,Morning,4,185.7,2026-10-01T09:38:00+05:30,True
+Hospital,31,6,7.6,Monday,Midday,3,47.9,2026-11-23T11:54:00+05:30,True
+Hospital,11,4,11.8,Friday,Morning,3,33.2,2026-09-25T09:30:00+05:30,True
+Hospital,30,4,4.2,Wednesday,Morning,3,35.4,2026-11-18T10:01:00+05:30,True
+Bank,36,5,4.7,Friday,Midday,2,40.5,2026-09-11T12:44:00+05:30,True
+Hospital,0,1,11.3,Saturday,Morning,0,0.0,2026-12-05T09:39:00+05:30,True
+Canteen,26,2,3.1,Monday,Morning,3,48.3,2026-09-21T09:42:00+05:30,True
+Hospital,21,3,5.4,Thursday,Afternoon,1,43.2,2026-10-22T14:42:00+05:30,True
+College Office,6,6,6.2,Sunday,Morning,2,4.7,2026-12-06T10:13:00+05:30,True
+Canteen,36,6,6.4,Monday,Midday,2,50.1,2026-11-30T11:24:00+05:30,True
+Bank,17,6,10.8,Wednesday,Midday,3,31.4,2026-11-11T11:48:00+05:30,True
+Canteen,32,4,11.9,Friday,Midday,0,114.8,2026-09-25T12:58:00+05:30,True
+Bank,12,6,4.9,Friday,Afternoon,1,9.0,2026-10-09T14:58:00+05:30,True
+Hospital,5,6,11.1,Wednesday,Midday,1,9.3,2026-10-21T13:30:00+05:30,True
+College Office,38,1,9.3,Wednesday,Afternoon,0,512.1,2026-10-07T14:27:00+05:30,True
+Hospital,19,1,2.2,Saturday,Midday,1,53.0,2026-10-10T12:41:00+05:30,True
+College Office,12,1,4.0,Tuesday,Midday,2,57.6,2026-12-01T13:57:00+05:30,True
+Canteen,36,6,3.8,Friday,Midday,2,30.6,2026-10-09T11:31:00+05:30,True
+Canteen,14,3,7.6,Wednesday,Afternoon,0,40.6,2026-11-18T14:44:00+05:30,True
+Hospital,35,3,9.0,Thursday,Morning,3,124.9,2026-11-12T10:37:00+05:30,True
+Hospital,13,2,6.3,Monday,Midday,4,42.5,2026-10-19T11:05:00+05:30,True
+Canteen,28,5,8.1,Monday,Midday,2,59.4,2026-09-14T11:59:00+05:30,True
+Hospital,45,1,12.3,Monday,Midday,2,1028.1,2026-11-30T12:45:00+05:30,True
+Hospital,30,1,14.5,Thursday,Morning,3,621.9,2026-11-12T09:49:00+05:30,True
+Hospital,23,2,5.7,Wednesday,Morning,2,78.3,2026-11-04T10:49:00+05:30,True
+Bank,17,3,4.9,Friday,Morning,3,29.7,2026-10-30T10:05:00+05:30,True
+Hospital,19,1,8.1,Tuesday,Midday,4,202.0,2026-11-24T12:47:00+05:30,True
+College Office,43,4,9.3,Saturday,Afternoon,1,108.7,2026-12-05T15:07:00+05:30,True
+Canteen,6,3,4.6,Monday,Midday,0,13.0,2026-11-23T11:47:00+05:30,True
+Hospital,18,2,14.4,Friday,Midday,0,164.8,2026-11-27T11:28:00+05:30,True
+Hospital,24,6,11.3,Friday,Midday,4,51.7,2026-09-25T13:06:00+05:30,True
+College Office,39,5,5.3,Tuesday,Midday,4,47.9,2026-10-27T11:28:00+05:30,True
+Hospital,32,4,14.0,Wednesday,Midday,4,125.5,2026-09-23T11:59:00+05:30,True
+Bank,6,4,3.9,Tuesday,Afternoon,0,5.6,2026-10-13T15:03:00+05:30,True
+Hospital,4,3,10.7,Wednesday,Midday,0,16.4,2026-09-30T11:13:00+05:30,True
+Hospital,37,1,8.2,Friday,Midday,2,533.5,2026-09-25T11:55:00+05:30,True
+Canteen,8,2,8.7,Thursday,Midday,4,35.5,2026-11-12T12:54:00+05:30,True
+Canteen,10,6,6.5,Monday,Midday,4,11.5,2026-10-19T11:02:00+05:30,True
+Hospital,11,4,12.8,Wednesday,Afternoon,0,36.5,2026-12-02T14:09:00+05:30,True
+Bank,26,2,2.5,Wednesday,Midday,2,41.0,2026-11-25T11:56:00+05:30,True
+Canteen,13,4,8.5,Tuesday,Afternoon,3,27.2,2026-12-01T14:01:00+05:30,True
+Bank,8,2,4.3,Sunday,Morning,3,14.5,2026-11-29T10:16:00+05:30,True
+College Office,39,6,5.8,Monday,Midday,0,44.6,2026-11-09T13:43:00+05:30,True
+Bank,32,1,9.7,Friday,Midday,0,450.9,2026-10-30T11:31:00+05:30,True
+College Office,2,3,6.1,Thursday,Morning,1,2.9,2026-11-26T09:47:00+05:30,True
+Bank,15,3,8.5,Thursday,Morning,0,45.3,2026-11-26T10:11:00+05:30,True
+College Office,28,6,3.9,Saturday,Midday,4,20.7,2026-11-21T13:23:00+05:30,True
+Hospital,9,6,3.8,Thursday,Midday,0,6.0,2026-10-22T12:23:00+05:30,True
+College Office,27,3,9.6,Friday,Midday,1,97.5,2026-09-11T12:05:00+05:30,True
+Canteen,10,1,14.9,Monday,Afternoon,2,185.8,2026-11-16T14:23:00+05:30,True
+Canteen,33,1,6.2,Saturday,Morning,0,306.6,2026-09-19T09:55:00+05:30,True
+Bank,20,5,4.3,Monday,Midday,1,18.6,2026-11-16T11:22:00+05:30,True
+Bank,18,2,9.0,Friday,Midday,2,84.7,2026-11-13T12:31:00+05:30,True
+Canteen,7,2,5.4,Saturday,Midday,3,19.0,2026-11-21T11:18:00+05:30,True
+College Office,19,4,9.1,Friday,Morning,3,49.6,2026-11-20T09:54:00+05:30,True
+Canteen,33,6,4.5,Sunday,Morning,1,25.8,2026-11-15T10:22:00+05:30,True
+Bank,11,6,10.5,Friday,Morning,3,19.9,2026-10-30T09:44:00+05:30,True
+Canteen,23,2,10.3,Friday,Midday,1,157.8,2026-10-09T11:33:00+05:30,True
+Canteen,30,2,13.0,Friday,Afternoon,2,263.6,2026-09-25T15:24:00+05:30,True
+Hospital,34,5,14.0,Tuesday,Morning,0,124.5,2026-11-03T10:01:00+05:30,True
+College Office,15,2,6.8,Wednesday,Midday,0,58.8,2026-10-21T13:48:00+05:30,True
+College Office,25,3,12.8,Sunday,Midday,2,124.4,2026-10-04T13:47:00+05:30,True
+Bank,5,3,12.4,Saturday,Afternoon,2,16.0,2026-11-21T14:09:00+05:30,True
+Canteen,26,2,12.3,Friday,Midday,0,225.6,2026-09-11T11:18:00+05:30,True
+Bank,40,2,7.1,Friday,Morning,2,188.0,2026-10-02T10:39:00+05:30,True
+College Office,1,5,10.4,Saturday,Morning,0,1.1,2026-10-10T10:17:00+05:30,True
+Canteen,7,3,5.6,Wednesday,Afternoon,1,12.8,2026-12-02T14:32:00+05:30,True
+Bank,42,2,10.0,Saturday,Midday,2,269.0,2026-10-03T12:55:00+05:30,True
+College Office,34,5,12.9,Thursday,Midday,2,105.8,2026-10-08T13:59:00+05:30,True
+College Office,27,1,10.9,Saturday,Afternoon,3,358.1,2026-11-21T14:08:00+05:30,True
+Hospital,20,4,6.0,Thursday,Midday,1,36.2,2026-10-29T13:52:00+05:30,True
+College Office,33,4,8.7,Thursday,Morning,4,87.0,2026-09-17T09:45:00+05:30,True
+Bank,28,4,12.0,Tuesday,Morning,1,85.6,2026-10-13T10:34:00+05:30,True
+Bank,14,4,14.4,Friday,Midday,2,56.0,2026-11-13T12:36:00+05:30,True
+Canteen,19,6,4.0,Thursday,Morning,0,15.4,2026-10-15T10:03:00+05:30,True
+Hospital,41,4,10.1,Thursday,Midday,3,125.7,2026-10-22T11:40:00+05:30,True
+Hospital,15,1,8.5,Wednesday,Midday,0,160.9,2026-11-25T12:19:00+05:30,True
+Hospital,17,1,2.4,Monday,Midday,2,55.5,2026-09-21T13:40:00+05:30,True
+Canteen,2,1,11.0,Thursday,Midday,2,17.7,2026-10-22T13:02:00+05:30,True
+Canteen,24,2,8.2,Thursday,Morning,2,127.0,2026-10-29T10:13:00+05:30,True
+Bank,1,1,7.9,Thursday,Afternoon,0,8.1,2026-12-03T15:03:00+05:30,True
+Hospital,39,2,10.3,Thursday,Midday,1,254.3,2026-11-19T12:11:00+05:30,True
+Canteen,18,4,8.0,Sunday,Afternoon,4,33.1,2026-10-04T14:28:00+05:30,True
+Canteen,13,5,9.2,Saturday,Midday,3,26.8,2026-09-12T13:28:00+05:30,True
+Hospital,31,6,11.4,Sunday,Morning,3,58.4,2026-10-18T09:31:00+05:30,True
+Canteen,42,6,3.4,Thursday,Midday,4,29.4,2026-11-26T12:58:00+05:30,True
+Canteen,10,1,11.4,Sunday,Afternoon,4,110.6,2026-11-22T14:31:00+05:30,True
+Bank,23,6,13.5,Monday,Morning,0,55.1,2026-10-19T10:11:00+05:30,True
+College Office,3,5,3.4,Friday,Afternoon,0,3.4,2026-09-18T14:47:00+05:30,True
+College Office,8,5,7.8,Tuesday,Morning,0,14.3,2026-10-13T09:42:00+05:30,True
+Canteen,3,3,3.5,Wednesday,Midday,2,2.6,2026-09-30T11:13:00+05:30,True
+Canteen,3,2,10.9,Saturday,Afternoon,3,11.9,2026-10-17T14:47:00+05:30,True
+Canteen,22,1,4.8,Tuesday,Afternoon,2,144.7,2026-11-10T14:43:00+05:30,True
+Bank,25,3,14.7,Sunday,Morning,1,119.8,2026-09-20T10:17:00+05:30,True
+Bank,32,1,4.2,Monday,Midday,2,232.0,2026-10-26T11:04:00+05:30,True
+Hospital,36,6,8.2,Tuesday,Midday,4,57.7,2026-11-03T11:48:00+05:30,True
+Canteen,21,6,2.3,Wednesday,Midday,4,9.2,2026-10-21T11:02:00+05:30,True
+Canteen,6,1,8.9,Friday,Afternoon,0,67.3,2026-11-20T14:07:00+05:30,True
+College Office,25,3,14.4,Thursday,Afternoon,4,120.1,2026-10-08T14:37:00+05:30,True
+Canteen,13,4,10.9,Thursday,Morning,4,36.9,2026-11-12T10:34:00+05:30,True
+Bank,25,5,11.8,Monday,Midday,2,64.2,2026-11-09T12:58:00+05:30,True
+Hospital,39,1,2.5,Wednesday,Afternoon,1,147.5,2026-09-09T14:39:00+05:30,True
+Canteen,27,5,2.1,Monday,Morning,4,15.2,2026-09-14T09:34:00+05:30,True
+College Office,41,6,13.8,Friday,Midday,0,113.9,2026-11-06T11:20:00+05:30,True
+Hospital,9,1,2.8,Friday,Morning,0,33.3,2026-10-16T09:33:00+05:30,True
+Canteen,18,2,9.7,Tuesday,Midday,2,110.0,2026-12-01T11:39:00+05:30,True
+Canteen,11,5,15.0,Wednesday,Morning,1,36.0,2026-11-11T10:38:00+05:30,True
+Canteen,25,2,14.2,Friday,Afternoon,1,223.5,2026-11-06T14:20:00+05:30,True
+Bank,10,2,12.7,Saturday,Midday,1,69.6,2026-12-05T11:35:00+05:30,True
+Bank,36,1,7.2,Monday,Midday,4,420.3,2026-12-07T12:31:00+05:30,True
+Hospital,31,1,4.6,Thursday,Midday,4,217.0,2026-09-17T12:25:00+05:30,True
+Canteen,38,2,3.3,Monday,Afternoon,4,85.1,2026-10-19T14:43:00+05:30,True
+Canteen,1,6,2.9,Sunday,Afternoon,0,0.7,2026-11-08T14:35:00+05:30,True
+Hospital,37,6,3.6,Sunday,Morning,0,22.8,2026-12-06T10:57:00+05:30,True
+Hospital,15,6,12.0,Monday,Midday,2,35.2,2026-11-30T13:55:00+05:30,True
+Hospital,8,6,10.5,Sunday,Midday,0,14.9,2026-09-20T12:38:00+05:30,True
+Hospital,39,6,6.1,Saturday,Morning,3,45.5,2026-10-24T10:13:00+05:30,True
+Bank,24,6,14.7,Sunday,Midday,3,56.0,2026-10-25T11:13:00+05:30,True
+Hospital,20,1,7.6,Tuesday,Midday,0,226.6,2026-11-03T12:41:00+05:30,True
+College Office,7,6,4.2,Thursday,Midday,2,6.6,2026-11-12T12:57:00+05:30,True
+Bank,10,1,8.8,Saturday,Midday,3,84.5,2026-10-03T13:44:00+05:30,True
+College Office,38,4,5.9,Monday,Midday,4,68.3,2026-11-09T13:59:00+05:30,True
+Hospital,24,2,11.9,Thursday,Midday,1,181.0,2026-09-24T11:19:00+05:30,True
+Hospital,20,4,11.8,Thursday,Afternoon,0,67.0,2026-10-22T15:06:00+05:30,True
+Bank,35,5,2.3,Tuesday,Morning,2,18.2,2026-09-22T10:47:00+05:30,True
+Hospital,42,3,13.4,Friday,Morning,1,248.3,2026-11-13T09:52:00+05:30,True
+College Office,32,5,4.0,Saturday,Midday,3,28.5,2026-10-24T12:49:00+05:30,True
+Canteen,0,5,6.0,Saturday,Morning,0,0.0,2026-11-14T10:27:00+05:30,True
+College Office,10,3,6.9,Friday,Midday,2,23.8,2026-10-23T11:51:00+05:30,True
+College Office,13,1,6.0,Saturday,Afternoon,4,79.3,2026-10-17T15:19:00+05:30,True
+Hospital,26,1,12.8,Thursday,Afternoon,2,466.6,2026-09-17T15:05:00+05:30,True
+Canteen,21,1,6.1,Tuesday,Afternoon,0,171.0,2026-11-10T14:07:00+05:30,True
+Bank,21,5,8.4,Saturday,Midday,1,35.9,2026-09-19T12:21:00+05:30,True
+Bank,26,6,10.5,Friday,Afternoon,4,44.7,2026-10-02T15:20:00+05:30,True
+Hospital,6,5,2.6,Friday,Afternoon,2,2.5,2026-10-09T14:07:00+05:30,True
+Canteen,16,2,14.6,Saturday,Midday,3,135.4,2026-10-03T12:48:00+05:30,True
+Canteen,30,6,5.1,Sunday,Midday,4,28.4,2026-11-22T12:18:00+05:30,True
+Hospital,3,1,8.4,Tuesday,Afternoon,0,25.7,2026-09-15T14:26:00+05:30,True
+Hospital,38,3,8.0,Saturday,Morning,4,116.3,2026-10-10T10:13:00+05:30,True
+College Office,18,6,5.6,Sunday,Morning,1,16.2,2026-09-20T10:45:00+05:30,True
+Bank,24,6,13.1,Tuesday,Midday,2,52.2,2026-09-29T11:10:00+05:30,True
+Canteen,0,3,8.2,Thursday,Afternoon,0,0.0,2026-10-01T15:27:00+05:30,True
+Bank,20,1,7.9,Wednesday,Morning,3,172.7,2026-11-18T10:22:00+05:30,True
+Canteen,18,5,4.4,Tuesday,Afternoon,2,16.9,2026-10-13T15:20:00+05:30,True
+Hospital,35,4,13.4,Thursday,Midday,4,151.4,2026-11-26T13:42:00+05:30,True
+Hospital,19,6,11.9,Friday,Afternoon,1,39.6,2026-11-27T14:09:00+05:30,True
+Canteen,44,5,13.1,Friday,Afternoon,2,143.7,2026-10-02T14:55:00+05:30,True
+Bank,31,6,9.2,Friday,Afternoon,1,50.2,2026-10-02T14:44:00+05:30,True
+Hospital,39,3,8.5,Sunday,Midday,0,137.7,2026-10-11T13:51:00+05:30,True
+Hospital,6,1,2.6,Sunday,Midday,1,16.1,2026-11-29T12:36:00+05:30,True
+Canteen,6,3,5.6,Saturday,Morning,3,10.3,2026-10-31T09:46:00+05:30,True
+Canteen,13,2,10.9,Thursday,Afternoon,0,82.8,2026-09-10T14:44:00+05:30,True
+Canteen,7,5,12.0,Monday,Midday,2,19.3,2026-10-26T11:07:00+05:30,True
+Hospital,45,6,5.6,Saturday,Midday,1,48.2,2026-10-03T12:45:00+05:30,True
+Hospital,45,5,2.5,Sunday,Afternoon,3,24.2,2026-11-29T14:54:00+05:30,True
+College Office,40,5,6.7,Monday,Midday,0,65.7,2026-10-19T12:09:00+05:30,True
+Bank,42,1,8.4,Wednesday,Afternoon,2,504.2,2026-09-23T14:09:00+05:30,True
+Bank,39,5,10.7,Tuesday,Midday,4,93.9,2026-12-01T11:40:00+05:30,True
+Bank,3,4,13.5,Tuesday,Midday,3,8.6,2026-12-01T12:02:00+05:30,True
+College Office,9,3,14.7,Monday,Morning,1,46.9,2026-11-16T09:44:00+05:30,True
+Canteen,0,3,10.1,Wednesday,Midday,0,0.0,2026-11-18T13:33:00+05:30,True
+Hospital,16,5,6.2,Sunday,Morning,4,17.7,2026-10-11T10:05:00+05:30,True
+College Office,44,1,5.9,Monday,Midday,4,424.7,2026-09-21T11:21:00+05:30,True
+Canteen,25,2,3.8,Sunday,Midday,2,55.5,2026-10-04T12:39:00+05:30,True
+Canteen,9,4,10.3,Monday,Midday,4,24.2,2026-10-19T11:57:00+05:30,True
+Hospital,12,6,6.3,Friday,Afternoon,2,13.1,2026-10-23T14:49:00+05:30,True
+College Office,20,4,5.5,Friday,Midday,1,33.3,2026-11-20T13:11:00+05:30,True
+Canteen,3,5,4.3,Saturday,Afternoon,3,0.6,2026-09-12T14:36:00+05:30,True
+College Office,21,3,5.5,Wednesday,Afternoon,0,39.6,2026-11-18T15:27:00+05:30,True
+College Office,34,2,8.0,Tuesday,Morning,1,178.6,2026-10-06T10:16:00+05:30,True
+Hospital,5,4,13.3,Wednesday,Midday,2,16.6,2026-09-23T13:20:00+05:30,True
+Hospital,20,1,10.9,Saturday,Afternoon,4,266.9,2026-11-28T14:28:00+05:30,True
+Canteen,26,1,12.5,Wednesday,Afternoon,2,411.0,2026-09-16T15:23:00+05:30,True
+Canteen,31,1,6.0,Monday,Morning,4,279.8,2026-11-02T09:46:00+05:30,True
+Hospital,6,1,3.7,Friday,Afternoon,0,26.3,2026-12-04T14:48:00+05:30,True
+Bank,43,1,11.9,Sunday,Morning,1,729.1,2026-09-27T09:44:00+05:30,True
+Canteen,39,5,8.1,Friday,Afternoon,3,66.2,2026-10-02T14:00:00+05:30,True
+Bank,19,3,10.7,Friday,Morning,2,77.8,2026-10-30T10:40:00+05:30,True
+Bank,35,3,7.8,Sunday,Midday,4,89.2,2026-11-01T13:56:00+05:30,True
+College Office,38,2,3.1,Saturday,Midday,2,75.0,2026-09-19T13:12:00+05:30,True
+Canteen,36,3,10.0,Friday,Afternoon,1,148.3,2026-10-30T15:07:00+05:30,True
+College Office,39,3,9.7,Thursday,Midday,0,164.4,2026-10-29T12:24:00+05:30,True
+College Office,24,5,10.0,Friday,Midday,1,61.0,2026-10-23T13:01:00+05:30,True
+Bank,11,2,9.9,Tuesday,Midday,3,53.6,2026-09-29T12:45:00+05:30,True
+College Office,15,4,13.8,Sunday,Midday,1,61.0,2026-11-01T12:33:00+05:30,True
+College Office,15,1,10.3,Wednesday,Midday,2,205.3,2026-09-30T11:16:00+05:30,True
+Canteen,13,4,2.5,Thursday,Midday,0,9.1,2026-11-19T12:41:00+05:30,True
+Bank,42,1,4.6,Friday,Midday,1,300.7,2026-10-16T12:04:00+05:30,True
+Bank,42,2,7.4,Wednesday,Midday,2,212.3,2026-10-21T13:59:00+05:30,True
+Bank,14,4,8.5,Sunday,Afternoon,2,25.7,2026-11-01T14:33:00+05:30,True
+Hospital,12,4,9.4,Wednesday,Afternoon,3,28.3,2026-09-16T15:01:00+05:30,True
+Hospital,11,3,2.1,Monday,Midday,0,9.5,2026-10-19T11:25:00+05:30,True
+Canteen,19,3,5.6,Wednesday,Midday,0,44.9,2026-10-28T11:23:00+05:30,True
+Bank,42,6,9.6,Monday,Midday,1,86.2,2026-10-19T13:48:00+05:30,True
+Hospital,34,3,10.9,Friday,Afternoon,0,155.1,2026-09-11T15:08:00+05:30,True
+Canteen,42,6,6.1,Friday,Afternoon,1,48.7,2026-09-25T14:42:00+05:30,True
+Hospital,38,4,7.7,Saturday,Midday,3,83.7,2026-11-21T12:59:00+05:30,True
+Canteen,21,5,11.5,Friday,Afternoon,0,54.7,2026-10-30T15:09:00+05:30,True
+Canteen,26,2,10.9,Sunday,Midday,2,171.4,2026-11-01T13:01:00+05:30,True
+Canteen,1,1,5.1,Tuesday,Morning,1,4.5,2026-11-03T09:48:00+05:30,True
+Canteen,32,3,10.6,Friday,Morning,1,150.1,2026-10-23T09:54:00+05:30,True
+Canteen,38,2,7.4,Thursday,Midday,4,190.6,2026-09-10T13:10:00+05:30,True
+College Office,13,1,11.6,Monday,Midday,3,191.4,2026-09-28T13:52:00+05:30,True
+College Office,18,1,3.6,Thursday,Morning,4,77.7,2026-10-08T10:34:00+05:30,True
+Hospital,12,5,7.1,Monday,Midday,2,18.6,2026-11-23T13:02:00+05:30,True
+Hospital,19,1,12.1,Thursday,Afternoon,0,267.8,2026-10-15T15:20:00+05:30,True
+Canteen,5,6,14.3,Thursday,Afternoon,0,14.0,2026-11-19T14:39:00+05:30,True
+College Office,25,2,8.6,Wednesday,Midday,0,134.6,2026-10-07T11:51:00+05:30,True
+Bank,30,6,5.8,Saturday,Morning,0,27.4,2026-09-19T09:41:00+05:30,True
+Hospital,16,3,5.2,Thursday,Midday,2,31.4,2026-11-19T12:32:00+05:30,True
+Canteen,25,5,10.8,Tuesday,Morning,1,63.9,2026-10-06T10:56:00+05:30,True
+College Office,42,4,9.8,Saturday,Midday,1,117.5,2026-09-19T12:52:00+05:30,True
+Bank,5,1,7.1,Saturday,Afternoon,3,23.6,2026-11-07T14:37:00+05:30,True
+Canteen,24,2,11.0,Wednesday,Midday,1,160.7,2026-09-09T13:59:00+05:30,True
+Hospital,40,5,8.5,Sunday,Morning,3,70.0,2026-10-25T09:57:00+05:30,True
+Bank,6,5,9.4,Friday,Midday,1,13.6,2026-09-18T13:34:00+05:30,True
+Canteen,9,5,8.1,Saturday,Midday,0,16.8,2026-09-19T13:47:00+05:30,True
+Canteen,2,5,11.7,Thursday,Morning,0,5.1,2026-09-17T09:35:00+05:30,True
+Bank,17,4,5.6,Thursday,Afternoon,0,24.3,2026-10-08T15:03:00+05:30,True
+Canteen,39,2,8.3,Friday,Midday,1,233.0,2026-10-09T13:16:00+05:30,True
+Bank,28,4,5.3,Sunday,Midday,3,37.5,2026-10-04T11:42:00+05:30,True
+Canteen,40,5,10.2,Saturday,Afternoon,2,84.4,2026-10-10T14:41:00+05:30,True
+College Office,27,4,8.9,Saturday,Midday,4,67.8,2026-11-21T13:24:00+05:30,True
+Bank,36,4,11.0,Thursday,Midday,2,108.1,2026-12-03T11:59:00+05:30,True
+Bank,45,4,5.1,Tuesday,Midday,1,66.3,2026-11-17T12:13:00+05:30,True
+Canteen,30,5,4.1,Thursday,Afternoon,3,26.2,2026-10-22T14:23:00+05:30,True
+College Office,10,3,6.8,Monday,Midday,0,28.4,2026-11-23T12:13:00+05:30,True
+Hospital,26,4,2.9,Friday,Afternoon,0,23.9,2026-10-16T14:50:00+05:30,True
+Canteen,18,1,4.7,Monday,Morning,2,111.6,2026-11-09T09:53:00+05:30,True
+Bank,35,2,6.0,Tuesday,Morning,3,127.7,2026-11-10T10:21:00+05:30,True
+Hospital,29,4,14.0,Monday,Afternoon,0,131.1,2026-11-23T14:08:00+05:30,True
+Bank,12,5,6.6,Wednesday,Afternoon,3,13.2,2026-10-28T15:07:00+05:30,True
+Bank,21,6,10.0,Thursday,Morning,1,34.9,2026-10-15T10:17:00+05:30,True
+Bank,29,1,2.6,Thursday,Midday,3,102.9,2026-10-22T12:12:00+05:30,True
+Bank,32,5,5.1,Thursday,Morning,2,36.1,2026-10-29T10:48:00+05:30,True
+Hospital,34,2,5.8,Tuesday,Midday,4,132.6,2026-12-01T13:29:00+05:30,True
+Bank,20,4,12.9,Friday,Midday,4,69.5,2026-10-23T12:51:00+05:30,True
+Hospital,15,4,7.7,Monday,Midday,2,32.4,2026-10-26T12:08:00+05:30,True
+College Office,0,6,2.6,Monday,Midday,0,0.3,2026-11-09T12:26:00+05:30,True
+College Office,9,3,4.5,Tuesday,Midday,4,13.1,2026-09-22T13:51:00+05:30,True
+College Office,10,1,6.1,Sunday,Midday,2,61.2,2026-09-13T11:20:00+05:30,True
+Hospital,10,5,4.1,Monday,Afternoon,4,9.1,2026-11-02T14:28:00+05:30,True
+Canteen,22,4,3.6,Saturday,Midday,2,22.5,2026-09-26T13:34:00+05:30,True
+Hospital,25,6,2.7,Friday,Afternoon,3,11.4,2026-09-25T14:55:00+05:30,True
+Canteen,19,1,14.0,Saturday,Afternoon,1,356.7,2026-10-03T14:33:00+05:30,True
+Canteen,12,2,5.8,Thursday,Afternoon,2,39.8,2026-10-22T15:06:00+05:30,True
+Hospital,27,6,4.9,Tuesday,Midday,1,26.1,2026-11-17T12:31:00+05:30,True
+Bank,32,6,9.6,Sunday,Afternoon,0,49.1,2026-10-25T15:07:00+05:30,True
+Bank,3,3,12.2,Thursday,Afternoon,3,7.1,2026-11-05T14:36:00+05:30,True
+Bank,18,1,6.5,Saturday,Midday,3,140.6,2026-10-31T11:10:00+05:30,True
+Hospital,0,5,10.4,Friday,Morning,0,0.4,2026-11-27T10:26:00+05:30,True
+Hospital,37,2,2.3,Friday,Morning,4,61.1,2026-09-11T10:14:00+05:30,True
+Bank,7,5,8.6,Tuesday,Afternoon,1,11.0,2026-10-13T14:00:00+05:30,True
+Hospital,34,5,14.2,Friday,Afternoon,0,114.6,2026-11-06T14:02:00+05:30,True
+Bank,35,6,8.6,Friday,Midday,0,56.4,2026-11-27T13:51:00+05:30,True
+Canteen,11,4,9.2,Sunday,Afternoon,2,22.4,2026-10-18T14:21:00+05:30,True
+Bank,42,4,5.9,Friday,Afternoon,4,69.6,2026-12-04T15:15:00+05:30,True
+Canteen,16,6,8.5,Friday,Afternoon,2,24.4,2026-10-09T14:08:00+05:30,True
+Canteen,38,5,9.3,Thursday,Morning,3,81.9,2026-12-03T10:14:00+05:30,True
+Canteen,14,6,13.6,Thursday,Morning,3,34.3,2026-10-01T10:12:00+05:30,True
+College Office,30,1,8.2,Sunday,Midday,0,360.2,2026-10-25T11:11:00+05:30,True
+College Office,19,2,9.7,Saturday,Afternoon,1,94.6,2026-11-28T15:06:00+05:30,True
+Canteen,43,4,7.4,Wednesday,Morning,0,100.8,2026-10-28T09:28:00+05:30,True
+Canteen,13,5,3.6,Tuesday,Morning,4,8.9,2026-11-10T10:57:00+05:30,True
+Hospital,38,6,4.3,Sunday,Morning,0,30.9,2026-11-08T09:50:00+05:30,True
+College Office,0,4,8.9,Sunday,Midday,0,0.0,2026-11-15T13:51:00+05:30,True
+College Office,11,5,2.7,Monday,Midday,0,7.0,2026-10-19T12:52:00+05:30,True
+Canteen,41,2,9.9,Monday,Morning,2,281.4,2026-09-21T10:56:00+05:30,True
+Hospital,5,6,14.7,Friday,Afternoon,3,11.8,2026-10-02T15:18:00+05:30,True
+College Office,24,6,4.2,Thursday,Morning,1,18.2,2026-10-29T10:42:00+05:30,True
+College Office,29,1,2.7,Wednesday,Midday,1,121.4,2026-11-11T13:05:00+05:30,True
+Bank,20,6,14.5,Tuesday,Midday,1,53.0,2026-09-15T11:23:00+05:30,True
+Canteen,11,3,2.5,Monday,Midday,1,12.1,2026-11-09T12:53:00+05:30,True
+Canteen,25,6,3.3,Wednesday,Midday,0,17.8,2026-11-11T13:21:00+05:30,True
+College Office,2,1,4.5,Sunday,Midday,0,9.3,2026-09-27T12:31:00+05:30,True
+College Office,18,2,11.3,Monday,Afternoon,2,114.9,2026-11-16T14:33:00+05:30,True
+College Office,32,3,9.3,Saturday,Afternoon,1,104.3,2026-10-03T14:04:00+05:30,True
+Bank,12,6,10.5,Wednesday,Afternoon,2,19.2,2026-11-25T15:09:00+05:30,True
+College Office,32,5,8.2,Saturday,Midday,3,58.5,2026-10-31T13:55:00+05:30,True
+Canteen,34,4,9.8,Wednesday,Afternoon,4,89.9,2026-12-02T14:39:00+05:30,True
+College Office,45,4,9.6,Thursday,Midday,2,134.9,2026-09-24T12:56:00+05:30,True
+Canteen,2,5,13.3,Tuesday,Morning,0,6.3,2026-11-24T10:05:00+05:30,True
+Bank,30,6,12.7,Wednesday,Midday,4,66.1,2026-11-25T12:59:00+05:30,True
+Bank,26,6,4.3,Monday,Morning,3,19.2,2026-09-21T09:42:00+05:30,True
+Canteen,44,6,6.9,Wednesday,Morning,4,62.9,2026-09-30T10:08:00+05:30,True
+Hospital,25,6,9.9,Friday,Midday,1,47.5,2026-11-20T13:40:00+05:30,True
+Bank,18,5,11.9,Sunday,Midday,4,38.2,2026-10-11T12:55:00+05:30,True
+Canteen,12,6,9.2,Friday,Midday,0,21.1,2026-10-16T12:13:00+05:30,True
+Canteen,7,1,10.2,Thursday,Morning,0,89.3,2026-10-01T10:56:00+05:30,True
+Bank,12,3,5.3,Wednesday,Morning,2,21.4,2026-09-09T10:16:00+05:30,True
+Canteen,6,3,2.5,Thursday,Midday,0,6.6,2026-11-12T11:46:00+05:30,True
+Canteen,3,5,13.2,Wednesday,Midday,2,6.7,2026-09-16T11:08:00+05:30,True
+College Office,42,4,14.0,Friday,Afternoon,3,157.7,2026-11-06T14:56:00+05:30,True
+Canteen,34,2,4.1,Thursday,Midday,1,92.2,2026-10-29T11:42:00+05:30,True
+Hospital,33,4,12.8,Thursday,Midday,1,127.4,2026-11-12T11:08:00+05:30,True
+Hospital,39,5,5.9,Friday,Midday,2,60.3,2026-11-13T11:25:00+05:30,True
+Hospital,5,4,4.6,Tuesday,Morning,2,5.6,2026-10-06T10:42:00+05:30,True
+Hospital,29,5,14.1,Wednesday,Midday,4,85.9,2026-09-16T11:48:00+05:30,True
+Canteen,13,5,10.4,Sunday,Midday,0,30.7,2026-11-08T12:48:00+05:30,True
+Canteen,40,3,7.6,Tuesday,Morning,4,131.7,2026-12-01T10:33:00+05:30,True
+Canteen,27,1,15.0,Friday,Midday,4,637.4,2026-12-04T11:26:00+05:30,True
+Hospital,31,2,11.4,Saturday,Afternoon,1,221.7,2026-12-05T14:48:00+05:30,True
+College Office,37,5,12.2,Friday,Midday,4,101.5,2026-10-16T11:15:00+05:30,True
+Hospital,3,2,7.9,Friday,Afternoon,0,13.6,2026-11-20T14:41:00+05:30,True
+Canteen,37,6,8.0,Wednesday,Midday,0,58.7,2026-11-18T12:01:00+05:30,True
+Canteen,14,3,2.5,Thursday,Afternoon,3,11.7,2026-10-29T14:09:00+05:30,True
+Canteen,33,1,9.2,Saturday,Midday,1,440.0,2026-11-14T13:50:00+05:30,True
+Bank,10,4,5.5,Saturday,Afternoon,4,11.5,2026-10-03T15:18:00+05:30,True
+College Office,32,5,8.1,Wednesday,Midday,1,58.0,2026-10-07T13:52:00+05:30,True
+College Office,16,6,8.4,Saturday,Midday,1,23.4,2026-12-05T13:19:00+05:30,True
+Bank,6,4,14.4,Saturday,Afternoon,1,20.1,2026-12-05T14:32:00+05:30,True
+College Office,16,1,10.6,Friday,Afternoon,2,200.6,2026-09-25T14:51:00+05:30,True
+College Office,23,5,4.7,Wednesday,Midday,0,24.8,2026-11-04T11:12:00+05:30,True
+Canteen,37,1,11.6,Monday,Afternoon,4,605.0,2026-09-14T15:20:00+05:30,True
+Bank,18,3,9.0,Monday,Afternoon,3,54.6,2026-10-26T14:13:00+05:30,True
+Hospital,34,6,14.1,Wednesday,Afternoon,0,89.0,2026-10-28T14:53:00+05:30,True
+Hospital,19,2,2.8,Sunday,Afternoon,3,25.3,2026-11-22T14:26:00+05:30,True
+Bank,34,2,12.5,Wednesday,Afternoon,0,243.6,2026-10-07T15:21:00+05:30,True
+Hospital,30,1,10.2,Tuesday,Afternoon,3,394.7,2026-10-27T14:31:00+05:30,True
+Bank,31,1,4.7,Wednesday,Midday,0,211.7,2026-12-02T11:15:00+05:30,True
+Bank,34,1,2.0,Wednesday,Midday,1,90.2,2026-10-21T11:48:00+05:30,True
+Canteen,41,5,3.9,Friday,Afternoon,4,37.7,2026-11-06T14:34:00+05:30,True
+Canteen,42,4,5.1,Monday,Morning,4,73.4,2026-10-12T10:57:00+05:30,True
+Bank,44,2,2.3,Sunday,Midday,1,61.8,2026-11-08T13:12:00+05:30,True
+Hospital,28,1,10.1,Tuesday,Midday,1,452.4,2026-09-22T13:49:00+05:30,True
+Canteen,18,6,9.7,Sunday,Afternoon,3,27.1,2026-09-20T15:17:00+05:30,True
+Canteen,33,2,3.4,Friday,Midday,1,79.3,2026-10-09T12:22:00+05:30,True
+Canteen,6,4,7.8,Thursday,Midday,2,11.3,2026-09-10T13:16:00+05:30,True
+Canteen,39,6,6.0,Wednesday,Midday,0,49.5,2026-10-28T11:24:00+05:30,True
+Hospital,15,3,8.7,Friday,Morning,4,48.4,2026-11-20T09:39:00+05:30,True
+Bank,20,2,9.9,Saturday,Morning,2,103.3,2026-10-31T10:05:00+05:30,True
+Hospital,25,1,9.8,Wednesday,Afternoon,2,307.4,2026-11-04T14:30:00+05:30,True
+Bank,32,4,10.7,Friday,Afternoon,0,92.7,2026-10-16T14:24:00+05:30,True
+Canteen,16,4,10.6,Wednesday,Morning,0,48.8,2026-10-28T10:24:00+05:30,True
+Canteen,15,5,3.9,Sunday,Midday,1,14.6,2026-09-20T13:54:00+05:30,True
+Canteen,8,6,5.2,Tuesday,Midday,4,6.2,2026-09-15T12:21:00+05:30,True
+College Office,26,6,3.9,Sunday,Afternoon,4,15.7,2026-09-20T14:43:00+05:30,True
+Bank,14,1,14.8,Sunday,Midday,0,228.6,2026-12-06T12:36:00+05:30,True
+Bank,21,5,7.0,Tuesday,Morning,2,29.0,2026-11-17T09:44:00+05:30,True
+Canteen,43,2,5.8,Sunday,Morning,2,147.0,2026-11-08T10:44:00+05:30,True
+Canteen,28,5,9.6,Monday,Midday,2,64.4,2026-09-14T12:03:00+05:30,True
+Hospital,42,1,9.5,Monday,Midday,2,745.1,2026-12-07T13:49:00+05:30,True
+College Office,13,6,13.8,Thursday,Midday,2,32.4,2026-09-10T12:03:00+05:30,True
+Canteen,27,4,11.2,Monday,Afternoon,2,92.1,2026-10-19T15:24:00+05:30,True
+Canteen,42,4,10.2,Wednesday,Morning,4,132.8,2026-10-28T10:40:00+05:30,True
+Bank,27,6,7.8,Tuesday,Afternoon,0,34.5,2026-11-17T14:37:00+05:30,True
+Hospital,42,1,9.9,Monday,Midday,1,748.0,2026-10-19T12:18:00+05:30,True
+Hospital,13,2,4.3,Friday,Afternoon,2,29.9,2026-10-02T15:24:00+05:30,True
+College Office,19,5,5.4,Tuesday,Afternoon,0,21.4,2026-11-24T14:36:00+05:30,True
+College Office,18,1,12.2,Sunday,Midday,3,257.6,2026-10-04T13:54:00+05:30,True
+College Office,35,4,3.1,Friday,Midday,4,32.5,2026-11-13T11:38:00+05:30,True
+College Office,20,5,6.7,Thursday,Morning,2,30.2,2026-10-29T09:34:00+05:30,True
+Bank,36,5,3.7,Saturday,Midday,3,28.9,2026-09-12T13:45:00+05:30,True
+Canteen,24,1,4.7,Thursday,Midday,0,177.0,2026-10-01T12:27:00+05:30,True
+Bank,16,4,12.8,Sunday,Midday,4,42.7,2026-09-13T13:52:00+05:30,True
+Hospital,25,2,13.7,Tuesday,Midday,2,223.3,2026-10-13T11:06:00+05:30,True
+Bank,17,3,13.3,Thursday,Midday,2,83.6,2026-09-10T12:10:00+05:30,True
+Bank,19,5,2.9,Wednesday,Morning,0,10.9,2026-11-04T10:52:00+05:30,True
+Bank,11,4,3.4,Saturday,Midday,1,8.4,2026-09-12T11:21:00+05:30,True
+College Office,13,2,13.7,Tuesday,Afternoon,0,92.2,2026-10-20T14:43:00+05:30,True
+Bank,2,1,2.8,Thursday,Afternoon,2,3.8,2026-10-15T15:07:00+05:30,True
+Bank,41,3,2.7,Wednesday,Afternoon,4,40.9,2026-09-30T15:03:00+05:30,True
+Hospital,14,6,10.9,Tuesday,Morning,3,27.0,2026-10-20T10:34:00+05:30,True
+College Office,45,1,3.3,Saturday,Midday,0,248.9,2026-11-28T11:38:00+05:30,True
+College Office,30,6,12.4,Sunday,Afternoon,3,59.6,2026-11-08T15:09:00+05:30,True
+Canteen,41,2,5.6,Saturday,Morning,1,151.8,2026-09-19T10:08:00+05:30,True
+Bank,34,1,14.4,Wednesday,Morning,4,671.8,2026-11-25T10:42:00+05:30,True
+College Office,17,2,10.3,Tuesday,Afternoon,3,92.4,2026-10-13T14:33:00+05:30,True
+Hospital,23,1,4.4,Tuesday,Morning,4,139.9,2026-11-10T10:06:00+05:30,True
+College Office,1,5,11.9,Sunday,Afternoon,0,2.3,2026-09-13T14:29:00+05:30,True
+Hospital,10,1,8.4,Friday,Afternoon,2,91.5,2026-11-20T15:08:00+05:30,True
+College Office,41,3,14.1,Monday,Midday,3,233.0,2026-11-16T11:23:00+05:30,True
+Canteen,38,4,6.6,Wednesday,Midday,4,80.2,2026-10-07T12:31:00+05:30,True
+Bank,11,6,4.9,Thursday,Afternoon,2,8.8,2026-10-01T14:35:00+05:30,True
+Hospital,16,5,3.1,Tuesday,Morning,1,11.9,2026-10-06T10:47:00+05:30,True
+College Office,39,4,11.6,Wednesday,Afternoon,1,125.3,2026-09-09T14:00:00+05:30,True
+Bank,45,3,12.7,Friday,Morning,0,235.0,2026-09-11T10:40:00+05:30,True
+Bank,35,1,8.8,Tuesday,Afternoon,3,415.3,2026-10-06T14:21:00+05:30,True
+Canteen,40,3,9.9,Thursday,Midday,3,178.1,2026-10-22T11:53:00+05:30,True
+Canteen,33,6,12.8,Wednesday,Midday,3,84.6,2026-09-30T11:57:00+05:30,True
+Hospital,35,1,10.8,Saturday,Morning,2,559.8,2026-11-07T10:39:00+05:30,True
+College Office,13,3,6.6,Sunday,Midday,1,29.6,2026-10-04T11:40:00+05:30,True
+Bank,22,5,4.3,Friday,Midday,2,21.6,2026-10-23T11:09:00+05:30,True
+Hospital,11,3,12.3,Thursday,Midday,2,53.6,2026-11-05T12:46:00+05:30,True
+Canteen,15,4,9.1,Saturday,Midday,1,35.7,2026-09-19T13:38:00+05:30,True
+Bank,21,1,6.9,Sunday,Morning,0,161.6,2026-11-29T09:57:00+05:30,True
+Hospital,6,3,13.6,Tuesday,Midday,3,27.4,2026-10-13T13:49:00+05:30,True
+Bank,36,5,13.2,Monday,Midday,4,107.8,2026-09-14T11:21:00+05:30,True
+College Office,28,5,9.6,Saturday,Afternoon,3,55.5,2026-09-12T14:02:00+05:30,True
+Canteen,27,4,10.4,Thursday,Morning,0,79.4,2026-10-22T10:12:00+05:30,True
+Canteen,17,5,11.3,Wednesday,Morning,0,46.7,2026-09-09T10:53:00+05:30,True
+Hospital,13,4,4.0,Thursday,Midday,0,16.0,2026-11-26T11:49:00+05:30,True
+Hospital,20,2,11.3,Friday,Midday,4,141.2,2026-11-27T12:55:00+05:30,True
+Canteen,36,5,8.4,Thursday,Afternoon,4,65.9,2026-11-12T14:14:00+05:30,True
+College Office,34,6,3.1,Tuesday,Midday,0,20.1,2026-11-03T13:59:00+05:30,True
+Hospital,38,4,12.1,Saturday,Midday,0,118.2,2026-09-12T13:56:00+05:30,True
+Hospital,44,1,12.8,Wednesday,Morning,2,915.4,2026-11-25T10:01:00+05:30,True
+Bank,21,2,10.3,Saturday,Morning,4,115.1,2026-12-05T10:40:00+05:30,True
+College Office,33,6,3.4,Friday,Midday,2,22.6,2026-10-16T13:41:00+05:30,True
+Hospital,27,4,12.1,Wednesday,Midday,3,87.8,2026-10-21T12:12:00+05:30,True
+Canteen,32,1,11.7,Monday,Midday,4,572.8,2026-11-16T13:56:00+05:30,True
+Hospital,37,5,13.4,Tuesday,Midday,4,115.5,2026-11-10T13:17:00+05:30,True
+College Office,39,2,5.2,Friday,Morning,0,140.6,2026-11-27T09:49:00+05:30,True
+Hospital,18,4,12.9,Friday,Afternoon,3,63.7,2026-11-13T15:13:00+05:30,True
+College Office,17,5,2.5,Monday,Midday,2,9.4,2026-10-12T11:40:00+05:30,True
+Hospital,16,5,6.5,Saturday,Midday,3,22.8,2026-11-14T11:47:00+05:30,True
+College Office,24,3,10.3,Friday,Midday,4,99.1,2026-10-23T12:38:00+05:30,True
+Canteen,14,6,4.0,Monday,Midday,0,10.2,2026-10-19T12:47:00+05:30,True
+Hospital,10,2,12.0,Monday,Midday,0,71.2,2026-11-23T13:29:00+05:30,True
+Canteen,17,3,9.0,Thursday,Midday,0,58.5,2026-11-12T11:40:00+05:30,True
+College Office,31,5,6.5,Saturday,Morning,4,41.7,2026-11-21T09:47:00+05:30,True
+College Office,24,2,6.4,Monday,Morning,4,95.7,2026-11-23T09:57:00+05:30,True
+College Office,18,3,14.4,Wednesday,Midday,4,95.8,2026-10-07T12:53:00+05:30,True
+Hospital,44,3,9.4,Sunday,Midday,4,164.4,2026-10-25T12:46:00+05:30,True
+Bank,2,6,12.6,Wednesday,Midday,1,4.1,2026-09-30T11:31:00+05:30,True
+College Office,22,4,13.1,Wednesday,Midday,3,81.5,2026-10-28T12:24:00+05:30,True
+Bank,44,5,2.1,Sunday,Morning,0,17.9,2026-11-29T10:04:00+05:30,True
+Bank,7,3,11.7,Monday,Midday,4,26.2,2026-10-12T11:24:00+05:30,True
+Bank,33,1,13.4,Tuesday,Morning,0,675.6,2026-10-27T09:56:00+05:30,True
+Hospital,5,4,4.3,Wednesday,Midday,4,5.1,2026-09-23T11:18:00+05:30,True
+College Office,12,1,14.9,Thursday,Midday,1,221.4,2026-12-03T13:12:00+05:30,True
+Hospital,10,5,7.9,Sunday,Afternoon,2,14.5,2026-09-20T14:10:00+05:30,True
+Bank,35,4,7.0,Thursday,Morning,4,71.5,2026-10-01T10:38:00+05:30,True
+Canteen,23,5,9.1,Monday,Afternoon,2,50.6,2026-11-02T14:12:00+05:30,True
+College Office,16,1,3.7,Tuesday,Afternoon,3,67.8,2026-09-29T14:12:00+05:30,True
+Hospital,29,6,4.0,Saturday,Afternoon,2,19.6,2026-10-17T14:34:00+05:30,True
+Bank,14,3,4.9,Thursday,Midday,0,25.7,2026-09-24T13:30:00+05:30,True
+College Office,2,3,4.4,Thursday,Midday,0,2.9,2026-11-12T12:32:00+05:30,True
+Hospital,30,3,2.9,Thursday,Midday,0,38.6,2026-11-26T11:45:00+05:30,True
+College Office,26,4,3.2,Monday,Afternoon,0,24.6,2026-09-21T14:26:00+05:30,True
+College Office,39,3,11.5,Thursday,Midday,3,198.3,2026-10-22T13:21:00+05:30,True
+College Office,27,2,6.9,Wednesday,Afternoon,4,99.2,2026-12-02T14:51:00+05:30,True
+Hospital,17,1,9.2,Thursday,Midday,3,188.1,2026-12-03T12:26:00+05:30,True
+Hospital,19,6,14.7,Friday,Midday,4,52.2,2026-11-20T13:37:00+05:30,True
+Hospital,28,1,7.0,Friday,Midday,2,320.1,2026-12-04T12:31:00+05:30,True
+College Office,35,3,3.7,Saturday,Midday,1,55.2,2026-11-14T12:03:00+05:30,True
+College Office,23,3,10.9,Tuesday,Afternoon,0,90.1,2026-10-27T15:14:00+05:30,True
+Hospital,11,6,9.0,Saturday,Afternoon,0,15.0,2026-11-07T14:08:00+05:30,True
+Hospital,14,5,5.4,Saturday,Afternoon,1,13.4,2026-11-28T14:08:00+05:30,True
+Hospital,8,6,7.8,Sunday,Midday,0,10.1,2026-11-08T13:30:00+05:30,True
+College Office,21,4,10.0,Thursday,Afternoon,3,54.3,2026-10-01T14:41:00+05:30,True
+Hospital,42,5,12.5,Saturday,Midday,3,117.0,2026-10-10T11:08:00+05:30,True
+Canteen,38,3,3.3,Friday,Midday,2,58.9,2026-11-20T12:31:00+05:30,True
+Canteen,42,1,9.3,Wednesday,Afternoon,3,561.3,2026-10-28T14:27:00+05:30,True
+Bank,39,4,9.8,Friday,Midday,3,106.9,2026-11-20T12:11:00+05:30,True
+Hospital,45,3,7.1,Tuesday,Afternoon,2,125.1,2026-10-27T14:46:00+05:30,True
+Bank,24,5,6.7,Monday,Midday,4,35.8,2026-09-28T13:14:00+05:30,True
+Bank,24,3,10.6,Wednesday,Afternoon,4,79.0,2026-11-04T15:25:00+05:30,True
+Hospital,5,2,10.1,Monday,Midday,3,25.2,2026-11-30T11:26:00+05:30,True
+Bank,8,4,2.6,Wednesday,Afternoon,2,4.5,2026-10-14T14:19:00+05:30,True
+College Office,45,3,14.9,Monday,Morning,0,303.4,2026-10-26T10:51:00+05:30,True
+Bank,31,3,5.8,Friday,Afternoon,1,65.0,2026-10-23T14:19:00+05:30,True
+College Office,22,5,7.0,Tuesday,Morning,3,35.5,2026-11-24T09:56:00+05:30,True
+Hospital,24,3,4.5,Thursday,Afternoon,3,37.8,2026-10-15T14:18:00+05:30,True
+College Office,12,4,3.9,Sunday,Midday,2,9.7,2026-11-01T12:33:00+05:30,True
+College Office,14,2,7.6,Friday,Morning,2,58.3,2026-10-23T09:58:00+05:30,True
+Bank,37,2,6.6,Saturday,Midday,0,156.9,2026-09-12T12:30:00+05:30,True
+College Office,38,3,10.3,Tuesday,Morning,2,149.1,2026-12-01T10:47:00+05:30,True
+Bank,6,2,3.2,Friday,Afternoon,1,8.7,2026-10-30T15:17:00+05:30,True
+College Office,17,2,4.7,Monday,Midday,4,45.4,2026-09-14T12:51:00+05:30,True
+Bank,26,6,10.5,Monday,Midday,4,52.6,2026-11-09T13:10:00+05:30,True
+College Office,40,3,2.7,Saturday,Midday,0,43.4,2026-11-28T11:13:00+05:30,True
+Bank,8,1,12.4,Sunday,Midday,2,93.9,2026-10-04T13:05:00+05:30,True
+College Office,10,4,2.3,Friday,Midday,2,6.2,2026-12-04T11:00:00+05:30,True
+College Office,30,4,11.7,Monday,Morning,2,103.0,2026-11-02T10:48:00+05:30,True
+Bank,17,3,12.9,Wednesday,Midday,0,83.7,2026-12-02T11:11:00+05:30,True
+Bank,12,3,13.6,Monday,Midday,2,63.4,2026-09-28T12:15:00+05:30,True
+Bank,45,4,12.3,Sunday,Morning,0,143.0,2026-10-04T09:33:00+05:30,True
+Canteen,19,6,4.7,Monday,Midday,4,17.0,2026-09-14T11:42:00+05:30,True
+Canteen,33,6,11.0,Saturday,Midday,0,78.0,2026-10-24T12:18:00+05:30,True
+Hospital,39,1,13.0,Tuesday,Midday,0,865.3,2026-12-01T13:25:00+05:30,True
+College Office,23,1,11.2,Sunday,Afternoon,2,304.7,2026-09-13T14:46:00+05:30,True
+College Office,10,3,13.2,Sunday,Midday,1,41.6,2026-10-11T11:28:00+05:30,True
+Bank,38,5,7.2,Saturday,Midday,2,57.2,2026-11-28T13:16:00+05:30,True
+Canteen,38,5,6.9,Friday,Midday,1,62.3,2026-11-13T12:00:00+05:30,True
+Hospital,32,4,13.8,Friday,Midday,4,135.6,2026-10-30T13:18:00+05:30,True
+Canteen,40,4,14.4,Saturday,Midday,2,175.8,2026-11-07T13:03:00+05:30,True
+College Office,35,3,5.6,Saturday,Midday,2,75.4,2026-10-03T11:32:00+05:30,True
+Canteen,26,3,10.3,Saturday,Midday,4,103.8,2026-11-28T11:37:00+05:30,True
+Bank,16,4,4.7,Thursday,Morning,2,18.7,2026-10-22T09:35:00+05:30,True
+Bank,12,1,14.7,Friday,Midday,1,216.2,2026-11-27T11:00:00+05:30,True
+Canteen,13,5,5.8,Monday,Midday,4,17.6,2026-10-05T12:15:00+05:30,True
+Bank,16,4,11.8,Thursday,Midday,3,49.3,2026-10-22T11:19:00+05:30,True
+College Office,5,6,4.6,Sunday,Midday,4,2.8,2026-11-22T12:11:00+05:30,True
+Canteen,9,1,9.8,Monday,Midday,0,117.2,2026-10-19T11:28:00+05:30,True
+College Office,25,4,4.1,Wednesday,Midday,4,29.8,2026-09-30T13:18:00+05:30,True
+Hospital,6,2,11.4,Saturday,Afternoon,3,27.9,2026-11-28T15:23:00+05:30,True
+College Office,9,3,11.9,Saturday,Midday,0,40.8,2026-09-12T12:49:00+05:30,True
+Hospital,42,1,7.8,Sunday,Morning,1,494.8,2026-10-25T09:56:00+05:30,True
+College Office,15,4,10.7,Thursday,Midday,2,44.3,2026-11-19T11:46:00+05:30,True
+College Office,13,1,7.1,Saturday,Afternoon,0,103.7,2026-11-14T14:33:00+05:30,True
+Hospital,20,2,13.9,Monday,Morning,0,201.5,2026-10-26T10:03:00+05:30,True
+Hospital,39,2,13.1,Sunday,Midday,1,297.1,2026-10-11T13:20:00+05:30,True
+Hospital,38,5,4.9,Saturday,Morning,4,41.3,2026-10-17T10:33:00+05:30,True
+Canteen,0,5,11.9,Sunday,Morning,0,0.0,2026-11-15T10:57:00+05:30,True
+Canteen,20,2,10.7,Thursday,Midday,4,119.6,2026-12-03T13:32:00+05:30,True
+Bank,23,1,4.9,Thursday,Afternoon,3,142.3,2026-10-01T14:44:00+05:30,True
+Canteen,1,4,13.1,Sunday,Morning,0,2.2,2026-11-08T10:45:00+05:30,True
+Bank,39,5,9.9,Sunday,Midday,2,75.4,2026-11-15T11:30:00+05:30,True
+College Office,0,1,12.3,Wednesday,Midday,0,0.4,2026-10-07T11:53:00+05:30,True
+Canteen,31,5,8.0,Sunday,Afternoon,4,52.2,2026-10-25T14:02:00+05:30,True
+Hospital,40,6,10.6,Sunday,Afternoon,1,73.0,2026-09-20T14:29:00+05:30,True
+Canteen,30,4,13.0,Friday,Morning,2,128.0,2026-11-13T10:06:00+05:30,True
+Hospital,20,2,6.9,Monday,Afternoon,2,73.9,2026-11-23T15:27:00+05:30,True
+Canteen,12,4,13.4,Thursday,Morning,4,40.1,2026-10-08T10:23:00+05:30,True
+Canteen,2,5,9.5,Tuesday,Morning,1,3.9,2026-09-29T09:31:00+05:30,True
+College Office,9,5,3.9,Monday,Afternoon,0,9.4,2026-12-07T14:41:00+05:30,True
+Bank,9,3,14.6,Monday,Morning,1,47.5,2026-10-26T09:48:00+05:30,True
+College Office,4,3,15.0,Thursday,Afternoon,0,21.1,2026-11-05T14:33:00+05:30,True
+College Office,3,2,14.9,Tuesday,Afternoon,1,19.9,2026-11-10T14:57:00+05:30,True
+Canteen,23,2,3.6,Tuesday,Afternoon,4,47.5,2026-09-29T14:57:00+05:30,True
+Canteen,41,2,14.0,Friday,Morning,1,418.5,2026-10-16T09:43:00+05:30,True
+Bank,44,1,9.3,Thursday,Afternoon,0,628.8,2026-10-08T14:23:00+05:30,True
+Canteen,11,1,3.0,Sunday,Midday,4,35.5,2026-10-04T13:36:00+05:30,True
+Bank,32,1,13.4,Wednesday,Midday,3,587.7,2026-11-25T13:01:00+05:30,True
+College Office,5,4,7.7,Tuesday,Midday,4,8.9,2026-11-17T13:06:00+05:30,True
+Hospital,28,4,13.7,Sunday,Midday,1,105.6,2026-10-04T11:42:00+05:30,True
+Canteen,27,3,10.1,Tuesday,Morning,2,114.6,2026-10-06T09:49:00+05:30,True
+Bank,0,6,12.7,Monday,Midday,0,0.0,2026-09-14T11:03:00+05:30,True
+College Office,15,3,5.3,Wednesday,Midday,2,30.1,2026-10-14T11:13:00+05:30,True
+Canteen,23,5,11.0,Monday,Morning,1,63.9,2026-12-07T09:36:00+05:30,True
+Bank,35,3,5.2,Tuesday,Morning,4,64.4,2026-11-10T10:28:00+05:30,True
+Hospital,0,6,5.5,Friday,Afternoon,0,0.2,2026-11-13T15:04:00+05:30,True
+College Office,4,4,4.9,Friday,Morning,4,4.1,2026-11-27T10:44:00+05:30,True
+Hospital,18,2,8.6,Tuesday,Afternoon,0,95.9,2026-11-10T14:58:00+05:30,True
+Canteen,18,2,5.2,Friday,Midday,4,58.0,2026-11-27T11:20:00+05:30,True
+Canteen,11,1,7.6,Friday,Midday,3,103.4,2026-10-16T11:07:00+05:30,True
+Hospital,26,3,11.1,Sunday,Morning,1,104.0,2026-12-06T09:49:00+05:30,True
+Bank,29,4,12.3,Wednesday,Afternoon,2,99.2,2026-10-14T14:50:00+05:30,True
+Canteen,36,1,2.3,Saturday,Morning,1,121.3,2026-11-14T09:45:00+05:30,True
+Canteen,33,4,3.3,Thursday,Midday,0,34.9,2026-10-15T13:43:00+05:30,True
+College Office,14,5,14.9,Tuesday,Morning,3,44.1,2026-12-01T09:33:00+05:30,True
+Hospital,42,3,9.8,Friday,Midday,3,191.4,2026-10-23T12:10:00+05:30,True
+Canteen,15,5,3.8,Saturday,Afternoon,4,9.4,2026-09-12T14:02:00+05:30,True
+Hospital,36,5,8.2,Monday,Midday,0,80.6,2026-09-14T13:44:00+05:30,True
+College Office,14,4,7.7,Friday,Afternoon,2,27.4,2026-11-20T15:05:00+05:30,True
+Canteen,45,6,2.5,Friday,Afternoon,0,23.1,2026-12-04T15:07:00+05:30,True
+Canteen,27,1,4.9,Tuesday,Afternoon,4,170.0,2026-10-27T14:34:00+05:30,True
+Bank,16,4,8.2,Saturday,Morning,2,32.5,2026-12-05T09:39:00+05:30,True
+Bank,37,3,5.6,Wednesday,Midday,2,85.3,2026-10-28T13:34:00+05:30,True
+Hospital,26,4,5.0,Sunday,Afternoon,1,30.8,2026-10-25T14:58:00+05:30,True
+Canteen,21,6,4.2,Monday,Afternoon,2,16.2,2026-10-12T15:20:00+05:30,True
+College Office,7,1,13.1,Friday,Midday,4,90.1,2026-10-16T12:02:00+05:30,True
+Canteen,38,4,12.9,Monday,Afternoon,3,147.8,2026-11-09T14:50:00+05:30,True
+Canteen,0,3,7.4,Thursday,Midday,0,0.1,2026-11-05T12:37:00+05:30,True
+Canteen,14,1,5.6,Sunday,Midday,0,91.6,2026-11-08T13:26:00+05:30,True
+Hospital,24,5,12.3,Thursday,Midday,4,70.7,2026-10-01T11:39:00+05:30,True
+College Office,42,4,12.3,Tuesday,Morning,1,165.2,2026-10-13T10:19:00+05:30,True
+Canteen,2,5,3.2,Sunday,Afternoon,0,0.0,2026-11-08T15:06:00+05:30,True
+Hospital,35,3,11.0,Wednesday,Midday,0,166.5,2026-11-04T12:22:00+05:30,True
+Hospital,41,3,3.1,Sunday,Afternoon,2,44.9,2026-12-06T14:41:00+05:30,True
+Canteen,41,2,2.6,Wednesday,Morning,1,70.8,2026-11-11T10:10:00+05:30,True
+Hospital,14,5,12.8,Thursday,Morning,3,39.9,2026-10-15T09:47:00+05:30,True
+Canteen,1,3,9.6,Sunday,Midday,1,1.3,2026-10-25T11:11:00+05:30,True
+Hospital,17,5,9.1,Tuesday,Afternoon,1,29.1,2026-10-27T14:57:00+05:30,True
+Canteen,3,3,10.0,Friday,Midday,1,11.1,2026-10-23T11:11:00+05:30,True
+College Office,20,4,11.9,Wednesday,Afternoon,3,56.6,2026-12-02T14:57:00+05:30,True
+Canteen,3,5,9.6,Friday,Midday,0,7.6,2026-11-06T12:40:00+05:30,True
+Bank,8,1,4.1,Monday,Midday,2,35.3,2026-10-12T11:41:00+05:30,True
+Canteen,38,3,13.5,Monday,Midday,1,238.8,2026-11-09T12:10:00+05:30,True
+Hospital,19,6,4.2,Tuesday,Afternoon,3,13.1,2026-09-29T14:30:00+05:30,True
+College Office,33,4,4.5,Monday,Midday,3,43.7,2026-11-30T13:21:00+05:30,True
+College Office,44,3,14.2,Sunday,Afternoon,3,212.2,2026-10-11T15:20:00+05:30,True
+Hospital,17,4,2.2,Tuesday,Afternoon,3,8.1,2026-10-27T14:41:00+05:30,True
+Bank,22,4,5.3,Monday,Afternoon,3,28.7,2026-09-21T14:43:00+05:30,True
+College Office,12,1,10.3,Friday,Midday,1,156.8,2026-11-13T12:33:00+05:30,True
+Hospital,45,1,6.4,Thursday,Morning,3,464.4,2026-09-10T10:45:00+05:30,True
+College Office,3,3,4.6,Monday,Afternoon,1,4.9,2026-09-28T14:51:00+05:30,True
+Hospital,32,3,3.8,Sunday,Morning,2,41.4,2026-09-13T10:05:00+05:30,True
+Canteen,27,2,3.5,Sunday,Afternoon,1,54.5,2026-09-27T14:17:00+05:30,True
+College Office,14,3,6.6,Wednesday,Midday,2,33.3,2026-11-18T13:22:00+05:30,True
+Hospital,30,4,10.9,Tuesday,Afternoon,1,86.1,2026-10-06T14:59:00+05:30,True
+College Office,10,3,2.3,Saturday,Afternoon,2,6.9,2026-10-17T15:06:00+05:30,True
+College Office,44,1,10.5,Saturday,Morning,2,689.8,2026-10-03T10:29:00+05:30,True
+Hospital,44,6,5.4,Monday,Morning,2,43.9,2026-11-02T10:31:00+05:30,True
+Hospital,21,2,2.8,Thursday,Midday,3,36.7,2026-10-29T12:11:00+05:30,True
+Bank,42,4,9.8,Thursday,Afternoon,0,104.1,2026-11-19T15:20:00+05:30,True
+Hospital,32,5,6.1,Sunday,Midday,0,45.5,2026-11-01T12:41:00+05:30,True
+Bank,37,5,6.8,Monday,Midday,4,54.4,2026-10-26T13:43:00+05:30,True
+Hospital,19,5,11.7,Monday,Midday,4,51.8,2026-11-16T11:53:00+05:30,True
+College Office,12,5,11.8,Saturday,Afternoon,2,26.4,2026-09-19T14:48:00+05:30,True
+Hospital,25,3,4.2,Friday,Midday,1,45.5,2026-10-16T13:00:00+05:30,True
+College Office,44,5,11.4,Saturday,Afternoon,1,111.3,2026-11-14T15:09:00+05:30,True
+Hospital,2,5,13.8,Friday,Morning,2,5.7,2026-11-13T10:46:00+05:30,True
+Canteen,32,6,9.1,Sunday,Morning,2,57.2,2026-10-18T10:11:00+05:30,True
+Bank,39,5,11.3,Saturday,Midday,4,93.4,2026-09-12T12:41:00+05:30,True
+Hospital,44,3,10.2,Sunday,Morning,0,168.2,2026-10-04T09:52:00+05:30,True
+Canteen,44,4,6.7,Saturday,Midday,1,86.8,2026-12-05T13:12:00+05:30,True
+Bank,26,3,3.2,Thursday,Midday,1,31.2,2026-09-17T13:17:00+05:30,True
+College Office,24,4,9.4,Tuesday,Midday,3,59.9,2026-11-17T11:36:00+05:30,True
+Bank,43,2,2.4,Tuesday,Midday,2,69.7,2026-09-29T11:13:00+05:30,True
+Bank,0,5,14.6,Sunday,Midday,0,0.6,2026-09-20T13:42:00+05:30,True
+Bank,45,2,10.2,Saturday,Afternoon,0,271.1,2026-10-17T14:04:00+05:30,True
+Hospital,2,6,5.3,Thursday,Afternoon,0,1.4,2026-10-15T15:27:00+05:30,True
+Bank,7,6,11.6,Sunday,Midday,2,13.2,2026-11-15T11:41:00+05:30,True
+Canteen,34,1,9.8,Monday,Midday,4,536.9,2026-11-02T11:43:00+05:30,True
+Canteen,38,5,2.7,Monday,Morning,1,26.3,2026-12-07T09:43:00+05:30,True
+Bank,44,4,11.3,Monday,Midday,0,149.8,2026-12-07T12:23:00+05:30,True
+Canteen,24,1,2.4,Thursday,Morning,0,74.5,2026-09-24T09:57:00+05:30,True
+Bank,15,6,3.3,Monday,Midday,2,8.7,2026-10-19T11:29:00+05:30,True
+Canteen,30,4,13.7,Friday,Midday,4,122.4,2026-11-13T12:23:00+05:30,True
+Canteen,5,4,10.1,Monday,Afternoon,0,13.5,2026-12-07T14:15:00+05:30,True
+Bank,10,6,10.6,Saturday,Midday,0,18.6,2026-09-26T11:12:00+05:30,True
+Bank,44,1,6.2,Friday,Afternoon,1,412.3,2026-11-20T14:30:00+05:30,True
+Bank,15,2,6.8,Sunday,Midday,4,48.7,2026-10-25T13:29:00+05:30,True
+Canteen,39,6,9.6,Friday,Afternoon,0,73.3,2026-10-30T15:05:00+05:30,True
+College Office,3,2,2.8,Thursday,Midday,1,5.1,2026-10-29T13:35:00+05:30,True
+Hospital,43,3,11.2,Wednesday,Morning,2,197.2,2026-11-04T09:44:00+05:30,True
+Canteen,18,4,12.4,Monday,Midday,1,65.2,2026-09-28T13:51:00+05:30,True
+Canteen,5,2,12.5,Tuesday,Midday,4,26.2,2026-10-27T12:28:00+05:30,True
+College Office,43,4,11.8,Monday,Morning,0,164.4,2026-11-02T10:35:00+05:30,True
+Bank,15,3,9.5,Thursday,Afternoon,2,44.8,2026-10-01T15:17:00+05:30,True
+Hospital,1,2,8.2,Saturday,Morning,0,3.3,2026-10-24T10:33:00+05:30,True
+Bank,15,5,9.4,Saturday,Midday,1,27.1,2026-11-07T11:27:00+05:30,True
+College Office,43,4,9.4,Sunday,Afternoon,0,107.3,2026-09-27T14:06:00+05:30,True
+Hospital,26,5,8.9,Saturday,Morning,3,47.9,2026-11-07T09:30:00+05:30,True
+Canteen,20,5,5.0,Thursday,Morning,1,23.7,2026-10-15T09:52:00+05:30,True
+Canteen,43,4,5.8,Saturday,Midday,4,80.9,2026-10-10T12:27:00+05:30,True
+Canteen,38,6,6.0,Sunday,Midday,4,42.1,2026-09-20T13:39:00+05:30,True
+Bank,19,1,10.8,Wednesday,Morning,1,243.5,2026-10-28T10:20:00+05:30,True
+Hospital,36,1,7.5,Sunday,Afternoon,1,372.1,2026-10-25T14:11:00+05:30,True
+Bank,39,4,6.4,Sunday,Midday,3,66.5,2026-10-04T13:22:00+05:30,True
+Hospital,9,4,11.6,Friday,Midday,0,32.5,2026-11-06T11:09:00+05:30,True
+College Office,34,3,14.4,Wednesday,Morning,4,181.4,2026-09-09T09:39:00+05:30,True
+Hospital,16,3,9.4,Thursday,Afternoon,2,55.2,2026-11-26T14:28:00+05:30,True
+Canteen,33,4,8.9,Sunday,Afternoon,0,78.6,2026-09-27T15:02:00+05:30,True
+Hospital,7,5,10.4,Saturday,Midday,4,13.2,2026-11-21T12:12:00+05:30,True
+Bank,44,6,6.2,Thursday,Midday,4,50.6,2026-11-05T13:21:00+05:30,True
+Hospital,17,3,2.9,Wednesday,Midday,0,19.4,2026-09-23T13:04:00+05:30,True
+Canteen,7,4,8.8,Sunday,Midday,3,14.8,2026-11-01T12:08:00+05:30,True
+Canteen,17,5,14.4,Tuesday,Midday,3,56.0,2026-10-06T12:24:00+05:30,True
+Bank,31,1,6.5,Thursday,Midday,1,294.2,2026-11-26T13:45:00+05:30,True
+Hospital,45,3,9.1,Tuesday,Morning,0,175.0,2026-10-20T09:35:00+05:30,True
+Hospital,23,6,10.6,Friday,Midday,3,44.8,2026-12-04T12:50:00+05:30,True
+College Office,41,5,11.3,Tuesday,Morning,4,110.7,2026-10-20T10:35:00+05:30,True
+Canteen,9,1,3.8,Friday,Afternoon,2,39.5,2026-11-13T14:15:00+05:30,True
+College Office,10,2,4.5,Monday,Afternoon,3,23.1,2026-10-05T14:43:00+05:30,True
+Bank,9,4,9.9,Thursday,Afternoon,1,21.0,2026-09-10T15:14:00+05:30,True
+Hospital,37,3,13.0,Sunday,Midday,4,183.4,2026-09-13T12:56:00+05:30,True
+Hospital,37,1,14.8,Saturday,Midday,2,843.9,2026-10-17T12:45:00+05:30,True
+Bank,44,4,9.0,Monday,Midday,2,128.0,2026-12-07T13:37:00+05:30,True
+Hospital,24,4,7.8,Thursday,Midday,0,58.4,2026-10-22T12:51:00+05:30,True
+College Office,34,6,12.7,Friday,Midday,4,84.4,2026-09-18T11:06:00+05:30,True
+College Office,2,6,10.2,Monday,Morning,0,3.1,2026-10-19T10:54:00+05:30,True
+Bank,27,6,2.3,Wednesday,Midday,4,9.6,2026-10-07T13:12:00+05:30,True
+College Office,18,3,10.0,Monday,Midday,3,65.8,2026-11-16T13:42:00+05:30,True
+College Office,33,1,3.7,Monday,Midday,0,202.4,2026-11-23T11:24:00+05:30,True
+Bank,5,2,4.4,Tuesday,Midday,2,11.3,2026-09-15T12:40:00+05:30,True
+Bank,36,1,10.4,Thursday,Afternoon,3,498.0,2026-11-19T14:20:00+05:30,True
+Hospital,41,3,7.9,Thursday,Afternoon,3,130.5,2026-09-10T15:23:00+05:30,True
+Canteen,15,4,7.9,Friday,Morning,0,35.0,2026-11-27T09:32:00+05:30,True
+College Office,18,2,5.6,Tuesday,Midday,1,60.2,2026-12-01T11:20:00+05:30,True
+Canteen,26,2,13.3,Saturday,Midday,0,210.7,2026-10-03T12:08:00+05:30,True
+College Office,2,5,7.1,Friday,Midday,0,3.0,2026-09-11T11:08:00+05:30,True
+Canteen,7,6,7.6,Friday,Morning,0,11.1,2026-09-25T10:55:00+05:30,True
+College Office,40,3,10.6,Friday,Midday,1,189.5,2026-11-13T12:15:00+05:30,True
+Hospital,44,3,3.7,Tuesday,Morning,3,66.7,2026-09-15T10:16:00+05:30,True
+Hospital,40,2,6.1,Thursday,Midday,0,175.6,2026-09-17T13:10:00+05:30,True
+Canteen,25,2,3.7,Sunday,Midday,0,56.4,2026-12-06T12:43:00+05:30,True
+Hospital,26,1,7.0,Friday,Midday,2,280.0,2026-12-04T11:30:00+05:30,True
+Canteen,15,4,8.2,Friday,Afternoon,3,33.3,2026-11-13T15:26:00+05:30,True
+Canteen,8,1,4.2,Tuesday,Midday,0,42.0,2026-09-29T12:38:00+05:30,True
+Bank,22,2,12.9,Thursday,Morning,4,161.8,2026-10-29T09:33:00+05:30,True
+Hospital,6,1,14.4,Tuesday,Midday,0,109.3,2026-10-20T13:55:00+05:30,True
+Canteen,28,3,14.3,Sunday,Midday,1,167.8,2026-11-01T12:55:00+05:30,True
+Canteen,25,5,2.4,Wednesday,Midday,0,13.7,2026-12-02T13:40:00+05:30,True
+College Office,6,2,11.6,Wednesday,Afternoon,4,27.1,2026-09-16T14:15:00+05:30,True
+Hospital,14,4,12.0,Tuesday,Midday,4,45.9,2026-09-22T13:04:00+05:30,True
+Canteen,34,4,9.0,Thursday,Afternoon,4,82.3,2026-11-05T14:17:00+05:30,True
+Bank,27,4,11.9,Sunday,Morning,1,83.3,2026-12-06T10:53:00+05:30,True
+Hospital,28,4,12.9,Saturday,Afternoon,2,94.7,2026-10-03T15:18:00+05:30,True
+College Office,4,1,4.6,Thursday,Midday,0,22.1,2026-11-19T11:00:00+05:30,True
+Hospital,22,2,14.9,Tuesday,Midday,2,212.2,2026-10-06T13:18:00+05:30,True
+Bank,38,4,11.3,Monday,Morning,3,122.1,2026-11-23T09:32:00+05:30,True
+Canteen,45,1,6.7,Saturday,Afternoon,0,458.1,2026-09-19T15:02:00+05:30,True
+Hospital,37,6,4.0,Tuesday,Midday,3,29.9,2026-11-17T12:35:00+05:30,True
+Hospital,16,3,8.1,Friday,Midday,1,57.0,2026-10-02T11:42:00+05:30,True
+Canteen,19,1,14.4,Saturday,Midday,3,361.0,2026-10-24T12:09:00+05:30,True
+Bank,39,1,10.5,Friday,Morning,2,654.4,2026-10-23T10:50:00+05:30,True
+Hospital,41,4,2.0,Sunday,Midday,4,21.7,2026-10-25T11:25:00+05:30,True
+Bank,12,4,4.3,Monday,Midday,4,14.4,2026-12-07T13:31:00+05:30,True
+Canteen,17,3,8.2,Friday,Midday,2,57.9,2026-09-25T11:00:00+05:30,True
+Bank,24,4,13.9,Friday,Midday,0,98.6,2026-11-06T13:06:00+05:30,True
+College Office,36,3,2.3,Monday,Midday,1,35.6,2026-10-19T13:10:00+05:30,True
+Bank,20,6,11.9,Thursday,Afternoon,0,39.6,2026-11-26T15:16:00+05:30,True
+Bank,15,5,10.6,Saturday,Morning,2,29.7,2026-11-28T10:43:00+05:30,True
+Hospital,26,2,7.8,Tuesday,Midday,4,111.0,2026-12-01T11:53:00+05:30,True
+Hospital,39,5,9.6,Wednesday,Midday,3,94.2,2026-10-21T12:30:00+05:30,True
+College Office,30,5,11.3,Monday,Midday,3,90.2,2026-10-05T12:09:00+05:30,True
+Bank,16,4,2.8,Thursday,Midday,0,13.9,2026-10-22T12:47:00+05:30,True
+College Office,13,2,5.0,Friday,Midday,2,37.7,2026-12-04T12:31:00+05:30,True
+Bank,7,5,3.1,Monday,Midday,0,4.7,2026-09-28T11:05:00+05:30,True
+Canteen,33,6,8.6,Tuesday,Afternoon,1,53.6,2026-10-06T15:12:00+05:30,True
+Canteen,43,4,10.4,Thursday,Afternoon,1,127.4,2026-09-24T14:11:00+05:30,True
+Canteen,21,4,2.7,Monday,Midday,1,17.9,2026-10-26T11:33:00+05:30,True
+Hospital,30,5,4.9,Friday,Midday,1,37.6,2026-11-27T13:34:00+05:30,True
+Canteen,25,2,13.1,Sunday,Morning,1,186.4,2026-09-20T10:26:00+05:30,True
+College Office,5,1,5.8,Friday,Afternoon,2,27.6,2026-09-18T15:10:00+05:30,True
+Hospital,6,6,14.7,Monday,Afternoon,0,17.0,2026-09-14T14:48:00+05:30,True
+College Office,16,1,14.8,Saturday,Midday,0,301.5,2026-10-10T12:23:00+05:30,True
+College Office,37,3,5.4,Saturday,Afternoon,3,74.0,2026-10-10T14:45:00+05:30,True
+Canteen,25,6,3.9,Tuesday,Morning,1,20.2,2026-09-22T09:40:00+05:30,True
+Canteen,1,3,13.8,Friday,Midday,1,3.3,2026-10-02T12:08:00+05:30,True
+Bank,40,4,11.1,Friday,Midday,1,132.2,2026-09-25T13:51:00+05:30,True
+Bank,4,6,8.7,Sunday,Midday,2,4.6,2026-11-01T12:25:00+05:30,True
+Hospital,35,1,6.2,Saturday,Afternoon,0,311.1,2026-10-17T14:28:00+05:30,True
+Hospital,4,5,7.4,Friday,Midday,1,7.4,2026-10-30T11:24:00+05:30,True
+Hospital,31,2,13.0,Sunday,Midday,3,231.3,2026-11-01T13:10:00+05:30,True
+College Office,31,1,7.4,Sunday,Midday,1,309.7,2026-11-08T11:00:00+05:30,True
+Bank,2,3,8.6,Thursday,Midday,2,5.0,2026-12-03T11:33:00+05:30,True
+Hospital,16,1,2.0,Monday,Morning,3,38.1,2026-09-14T09:50:00+05:30,True
+Canteen,17,1,13.9,Saturday,Midday,0,341.3,2026-10-24T11:53:00+05:30,True
+Hospital,3,2,2.8,Wednesday,Morning,1,4.9,2026-10-14T10:43:00+05:30,True
+Hospital,37,6,8.9,Tuesday,Morning,1,62.6,2026-11-03T09:45:00+05:30,True
+Bank,9,5,12.1,Monday,Afternoon,0,22.0,2026-10-26T14:15:00+05:30,True
+College Office,45,6,14.2,Wednesday,Midday,3,125.0,2026-11-25T11:02:00+05:30,True
+Bank,21,3,10.2,Wednesday,Midday,3,65.7,2026-10-14T12:40:00+05:30,True
+Bank,43,4,8.1,Thursday,Afternoon,2,93.2,2026-10-22T14:17:00+05:30,True
+Bank,9,6,14.6,Friday,Midday,1,22.7,2026-11-13T13:54:00+05:30,True
+Hospital,39,5,12.8,Wednesday,Midday,0,112.0,2026-09-09T12:00:00+05:30,True
+Canteen,18,3,2.4,Saturday,Morning,0,16.8,2026-11-07T10:48:00+05:30,True
+Canteen,11,2,6.1,Friday,Morning,2,37.3,2026-10-30T10:14:00+05:30,True
+Hospital,44,1,8.9,Wednesday,Afternoon,4,585.6,2026-11-18T15:13:00+05:30,True
+Bank,23,2,8.0,Monday,Afternoon,0,92.9,2026-10-19T15:02:00+05:30,True
+Canteen,17,5,7.5,Saturday,Midday,1,28.5,2026-11-07T12:27:00+05:30,True
+College Office,24,2,12.0,Monday,Midday,4,173.7,2026-11-16T11:25:00+05:30,True
+Bank,11,1,7.2,Friday,Midday,3,89.3,2026-10-30T13:53:00+05:30,True
+Canteen,12,6,4.0,Monday,Morning,3,8.5,2026-09-21T10:20:00+05:30,True
+Canteen,28,2,12.7,Tuesday,Midday,2,244.6,2026-09-22T13:19:00+05:30,True
+Canteen,4,1,8.6,Monday,Afternoon,2,33.8,2026-11-02T15:01:00+05:30,True
+Bank,10,5,9.6,Thursday,Morning,0,20.7,2026-10-15T10:48:00+05:30,True
+Hospital,37,3,5.5,Tuesday,Afternoon,4,76.0,2026-10-20T15:10:00+05:30,True
+Canteen,2,6,3.6,Thursday,Morning,1,0.0,2026-10-15T09:32:00+05:30,True
+Bank,16,5,5.3,Saturday,Midday,4,16.0,2026-12-05T12:54:00+05:30,True
+College Office,38,5,6.9,Sunday,Midday,1,60.9,2026-10-25T12:10:00+05:30,True
+College Office,4,5,14.4,Friday,Midday,0,14.3,2026-09-11T13:24:00+05:30,True
+College Office,19,6,4.6,Saturday,Midday,2,15.6,2026-09-19T13:01:00+05:30,True
+Canteen,23,6,6.9,Monday,Afternoon,1,28.8,2026-10-05T14:10:00+05:30,True
+Bank,31,4,5.1,Wednesday,Morning,1,42.4,2026-10-28T10:32:00+05:30,True
+Bank,18,6,11.6,Sunday,Morning,3,34.1,2026-10-04T10:17:00+05:30,True
+Canteen,4,2,4.5,Saturday,Morning,3,6.2,2026-09-19T10:25:00+05:30,True
+College Office,10,5,12.2,Saturday,Morning,3,24.6,2026-09-26T10:58:00+05:30,True
+College Office,36,1,9.7,Wednesday,Morning,3,509.7,2026-11-11T09:29:00+05:30,True
+Hospital,14,1,10.6,Monday,Morning,2,194.5,2026-10-05T10:54:00+05:30,True
+Hospital,28,4,6.1,Wednesday,Midday,2,54.3,2026-10-07T12:45:00+05:30,True
+Bank,36,3,12.5,Sunday,Midday,0,173.8,2026-11-15T12:15:00+05:30,True
+Hospital,16,1,11.0,Monday,Morning,1,247.0,2026-11-23T10:01:00+05:30,True
+Canteen,33,3,6.3,Wednesday,Afternoon,3,79.5,2026-10-14T14:12:00+05:30,True
+College Office,20,4,3.4,Sunday,Midday,0,18.6,2026-11-01T13:45:00+05:30,True
+Canteen,9,1,9.1,Friday,Morning,3,88.4,2026-11-13T10:10:00+05:30,True
+Canteen,1,2,12.3,Saturday,Midday,0,8.8,2026-11-21T11:33:00+05:30,True
+College Office,34,5,2.5,Friday,Morning,3,19.7,2026-11-20T10:37:00+05:30,True
+Hospital,34,3,2.2,Friday,Midday,4,31.2,2026-09-18T13:22:00+05:30,True
+Bank,1,6,5.4,Saturday,Morning,0,0.0,2026-11-21T10:46:00+05:30,True
+College Office,1,4,12.1,Tuesday,Midday,0,2.9,2026-10-27T11:30:00+05:30,True
+Canteen,1,1,11.2,Friday,Afternoon,0,13.5,2026-09-11T15:11:00+05:30,True
+Canteen,16,2,11.2,Friday,Midday,2,110.2,2026-10-09T12:40:00+05:30,True
+Canteen,4,5,7.0,Friday,Midday,0,6.7,2026-10-09T12:33:00+05:30,True
+College Office,35,6,6.0,Tuesday,Midday,1,43.3,2026-10-27T12:17:00+05:30,True
+Canteen,30,4,4.4,Thursday,Morning,4,41.0,2026-11-05T10:31:00+05:30,True
+Hospital,7,3,14.8,Sunday,Midday,0,38.5,2026-09-13T11:26:00+05:30,True
+Bank,41,5,13.5,Wednesday,Midday,4,129.7,2026-11-25T12:35:00+05:30,True
+Canteen,26,4,7.1,Friday,Morning,4,52.0,2026-09-25T10:09:00+05:30,True
+College Office,8,2,7.7,Friday,Afternoon,0,34.0,2026-09-25T14:37:00+05:30,True
+Canteen,3,4,2.9,Wednesday,Morning,3,0.0,2026-11-18T10:40:00+05:30,True
+College Office,9,5,4.8,Sunday,Afternoon,1,7.1,2026-11-22T15:09:00+05:30,True
+Canteen,3,5,8.7,Friday,Midday,2,5.0,2026-09-11T13:44:00+05:30,True
+College Office,19,6,13.8,Thursday,Morning,1,46.9,2026-10-15T10:32:00+05:30,True
+Bank,1,1,12.9,Tuesday,Midday,1,10.3,2026-10-06T12:10:00+05:30,True
+Canteen,4,2,3.8,Wednesday,Midday,4,5.8,2026-10-07T13:12:00+05:30,True
+Hospital,22,1,12.6,Thursday,Morning,3,347.5,2026-11-12T10:34:00+05:30,True
+Canteen,1,3,4.0,Friday,Midday,1,1.3,2026-10-23T11:22:00+05:30,True
+Bank,31,6,12.9,Sunday,Afternoon,2,59.9,2026-10-04T15:13:00+05:30,True
+Hospital,18,1,14.1,Saturday,Midday,4,285.4,2026-09-12T13:01:00+05:30,True
+College Office,37,6,14.3,Wednesday,Morning,4,91.6,2026-10-14T10:42:00+05:30,True
+Canteen,39,4,6.4,Friday,Afternoon,0,76.8,2026-10-09T14:22:00+05:30,True
+College Office,30,6,9.3,Saturday,Midday,0,53.0,2026-10-24T13:16:00+05:30,True
+Bank,35,1,9.1,Friday,Midday,3,495.6,2026-09-18T13:26:00+05:30,True
+Hospital,14,6,11.4,Sunday,Morning,0,29.4,2026-11-01T10:19:00+05:30,True
+Hospital,11,4,11.2,Thursday,Afternoon,3,28.8,2026-10-08T14:27:00+05:30,True
+College Office,26,2,14.3,Saturday,Midday,0,251.9,2026-10-17T11:48:00+05:30,True
+Hospital,17,6,14.5,Saturday,Morning,3,39.4,2026-10-31T10:58:00+05:30,True
+Canteen,6,4,6.2,Sunday,Midday,2,7.3,2026-12-06T11:46:00+05:30,True
+College Office,22,6,12.9,Monday,Midday,0,58.7,2026-12-07T11:02:00+05:30,True
+Bank,40,3,14.1,Saturday,Midday,3,235.0,2026-12-05T12:52:00+05:30,True
+Canteen,25,3,7.1,Thursday,Midday,3,73.3,2026-11-19T13:29:00+05:30,True
+Hospital,35,6,9.7,Sunday,Morning,0,59.9,2026-09-13T09:42:00+05:30,True
+Hospital,40,1,5.0,Saturday,Morning,3,312.9,2026-10-17T09:45:00+05:30,True
+Bank,17,1,3.7,Monday,Midday,2,79.7,2026-10-12T11:01:00+05:30,True
+College Office,19,2,5.0,Saturday,Midday,2,56.2,2026-10-31T13:29:00+05:30,True
+Canteen,34,1,5.2,Sunday,Morning,2,236.6,2026-09-27T10:22:00+05:30,True
+Hospital,28,2,9.5,Thursday,Midday,0,178.6,2026-09-10T12:15:00+05:30,True
+Bank,9,2,8.0,Tuesday,Morning,1,34.7,2026-10-20T10:34:00+05:30,True
+College Office,12,6,2.6,Saturday,Midday,4,5.8,2026-11-28T11:24:00+05:30,True
+Hospital,16,3,14.1,Wednesday,Afternoon,3,71.0,2026-10-28T14:37:00+05:30,True
+College Office,33,2,2.3,Friday,Midday,3,50.3,2026-11-20T12:43:00+05:30,True
+Hospital,16,4,5.8,Sunday,Morning,3,23.3,2026-09-13T10:16:00+05:30,True
+Bank,5,5,9.6,Saturday,Afternoon,4,5.2,2026-11-14T14:44:00+05:30,True
+Hospital,17,3,9.5,Monday,Midday,4,66.7,2026-11-16T13:07:00+05:30,True
+College Office,16,3,11.1,Monday,Morning,2,70.2,2026-10-05T09:31:00+05:30,True
+Hospital,42,6,12.4,Friday,Midday,0,109.9,2026-09-11T12:32:00+05:30,True
+Canteen,25,1,12.0,Thursday,Afternoon,0,397.1,2026-09-24T15:02:00+05:30,True
+Canteen,15,2,6.4,Monday,Afternoon,3,57.9,2026-11-23T14:10:00+05:30,True
+Bank,9,1,3.2,Wednesday,Morning,4,26.2,2026-10-14T10:12:00+05:30,True
+Hospital,23,6,10.1,Wednesday,Midday,1,48.5,2026-11-18T11:46:00+05:30,True
+Bank,11,2,7.1,Friday,Midday,1,45.3,2026-09-11T12:15:00+05:30,True
+College Office,42,3,10.7,Friday,Afternoon,3,185.4,2026-11-20T14:09:00+05:30,True
+College Office,18,6,11.0,Wednesday,Morning,4,34.2,2026-10-07T10:15:00+05:30,True
+College Office,44,6,10.1,Saturday,Midday,1,86.9,2026-11-21T12:16:00+05:30,True
+Bank,11,6,8.6,Saturday,Afternoon,3,13.2,2026-10-17T14:04:00+05:30,True
+Bank,44,3,7.4,Tuesday,Midday,2,129.7,2026-10-20T13:21:00+05:30,True
+Bank,39,1,14.0,Monday,Midday,0,901.3,2026-10-12T13:47:00+05:30,True
+Hospital,35,2,7.8,Tuesday,Midday,4,181.3,2026-11-24T11:44:00+05:30,True
+Bank,11,5,5.9,Thursday,Afternoon,2,10.9,2026-11-19T14:29:00+05:30,True
+Canteen,38,4,14.5,Sunday,Midday,3,169.6,2026-10-04T12:47:00+05:30,True
+Bank,27,2,2.8,Friday,Morning,1,48.6,2026-10-30T10:47:00+05:30,True
+Canteen,36,5,6.0,Monday,Midday,4,56.8,2026-11-23T12:20:00+05:30,True
+College Office,12,3,11.1,Monday,Afternoon,0,50.1,2026-09-28T14:32:00+05:30,True
+Hospital,6,2,4.7,Sunday,Morning,3,11.0,2026-12-06T10:01:00+05:30,True
+College Office,5,6,8.8,Tuesday,Morning,4,6.5,2026-09-15T09:34:00+05:30,True
+College Office,1,6,14.9,Thursday,Midday,0,3.8,2026-10-01T12:34:00+05:30,True
+Canteen,7,5,7.1,Thursday,Midday,0,12.6,2026-11-05T13:17:00+05:30,True
+College Office,37,5,12.8,Thursday,Midday,0,123.6,2026-10-22T13:20:00+05:30,True
+Hospital,11,4,9.4,Wednesday,Midday,3,28.5,2026-10-07T11:41:00+05:30,True
+Bank,19,6,10.7,Friday,Afternoon,2,34.7,2026-12-04T14:42:00+05:30,True
+Hospital,33,5,8.3,Saturday,Morning,1,61.6,2026-09-12T10:16:00+05:30,True
+Hospital,41,2,6.8,Monday,Morning,4,211.0,2026-11-09T09:45:00+05:30,True
+Bank,14,4,9.7,Friday,Morning,2,34.9,2026-10-30T10:32:00+05:30,True
+College Office,29,2,7.2,Saturday,Midday,1,136.7,2026-11-28T11:53:00+05:30,True
+Bank,34,6,8.0,Wednesday,Midday,4,48.2,2026-09-16T11:13:00+05:30,True
+Canteen,39,5,5.6,Wednesday,Morning,4,54.7,2026-10-28T10:40:00+05:30,True
+College Office,18,6,8.0,Monday,Morning,1,27.1,2026-12-07T09:45:00+05:30,True
+Hospital,19,5,6.8,Thursday,Afternoon,0,28.2,2026-09-24T15:00:00+05:30,True
+Canteen,1,2,4.7,Friday,Afternoon,0,2.3,2026-09-11T14:09:00+05:30,True
+Bank,34,2,7.6,Thursday,Morning,4,158.6,2026-11-05T10:22:00+05:30,True
+Bank,43,3,4.8,Friday,Morning,4,86.4,2026-12-04T10:24:00+05:30,True
+Bank,35,3,4.5,Sunday,Midday,0,54.9,2026-12-06T11:48:00+05:30,True
+College Office,9,2,12.8,Sunday,Morning,3,54.1,2026-10-11T10:52:00+05:30,True
+Hospital,22,1,9.4,Sunday,Midday,1,282.6,2026-11-29T13:03:00+05:30,True
+College Office,23,2,3.8,Thursday,Midday,3,54.4,2026-10-08T11:38:00+05:30,True
+Bank,18,6,12.5,Sunday,Afternoon,3,32.5,2026-12-06T14:45:00+05:30,True
+College Office,31,5,13.6,Friday,Midday,0,106.9,2026-11-20T11:40:00+05:30,True
+Bank,22,3,6.8,Saturday,Midday,1,59.3,2026-09-26T13:45:00+05:30,True
+Canteen,34,4,3.5,Monday,Morning,1,37.1,2026-10-19T10:20:00+05:30,True
+College Office,40,3,10.3,Saturday,Midday,2,158.1,2026-10-31T12:11:00+05:30,True
+Canteen,18,3,8.5,Saturday,Midday,2,59.4,2026-10-17T13:37:00+05:30,True
+Canteen,27,2,7.0,Friday,Afternoon,0,131.7,2026-11-13T14:37:00+05:30,True
+Hospital,26,1,7.7,Friday,Midday,3,317.1,2026-09-11T12:02:00+05:30,True
+College Office,0,4,9.1,Tuesday,Midday,0,0.1,2026-12-01T11:02:00+05:30,True
+Bank,19,4,4.2,Sunday,Morning,3,18.8,2026-09-20T09:34:00+05:30,True
+Bank,37,2,11.3,Friday,Morning,0,270.3,2026-10-16T10:32:00+05:30,True
+Hospital,6,4,10.3,Wednesday,Morning,3,13.3,2026-10-07T10:30:00+05:30,True
+Hospital,43,6,6.3,Wednesday,Midday,4,54.7,2026-11-11T13:38:00+05:30,True
+Bank,24,4,14.6,Tuesday,Afternoon,0,94.1,2026-11-17T14:27:00+05:30,True
+Hospital,10,4,9.7,Saturday,Midday,4,23.6,2026-11-07T11:40:00+05:30,True
+Bank,20,4,11.9,Thursday,Afternoon,3,57.2,2026-11-19T15:00:00+05:30,True
+Canteen,43,2,11.9,Monday,Midday,0,371.1,2026-09-28T12:40:00+05:30,True
+Canteen,42,6,2.3,Monday,Afternoon,0,19.7,2026-12-07T14:00:00+05:30,True
+Canteen,36,6,3.2,Thursday,Afternoon,4,21.5,2026-10-29T14:21:00+05:30,True
+College Office,23,1,14.4,Friday,Morning,1,465.4,2026-11-13T09:57:00+05:30,True
+College Office,42,3,10.6,Friday,Morning,3,174.0,2026-09-18T10:54:00+05:30,True
+Hospital,1,3,8.5,Tuesday,Midday,1,3.2,2026-11-17T11:53:00+05:30,True
+College Office,36,5,2.3,Wednesday,Afternoon,2,18.0,2026-10-21T14:01:00+05:30,True
+Bank,20,3,5.6,Tuesday,Midday,4,39.0,2026-11-03T13:57:00+05:30,True
+Hospital,38,5,12.1,Saturday,Midday,2,105.3,2026-09-26T11:17:00+05:30,True
+College Office,13,5,11.2,Thursday,Morning,1,30.8,2026-10-22T09:41:00+05:30,True
+College Office,40,6,8.8,Thursday,Morning,3,67.2,2026-11-19T10:03:00+05:30,True
+Hospital,16,1,2.2,Wednesday,Morning,4,39.7,2026-11-25T10:25:00+05:30,True
+Canteen,31,3,9.4,Tuesday,Morning,1,113.8,2026-09-29T09:52:00+05:30,True
+Bank,15,2,8.9,Sunday,Morning,3,58.8,2026-11-15T09:57:00+05:30,True
+College Office,25,4,4.1,Friday,Midday,4,30.5,2026-10-23T12:04:00+05:30,True
+Hospital,11,3,14.6,Saturday,Afternoon,2,51.4,2026-12-05T14:59:00+05:30,True
+College Office,37,2,11.7,Saturday,Afternoon,3,247.1,2026-10-31T14:37:00+05:30,True
+College Office,41,2,14.1,Thursday,Midday,0,449.3,2026-10-15T12:02:00+05:30,True
+College Office,43,5,5.3,Friday,Midday,0,61.1,2026-10-02T11:21:00+05:30,True
+Canteen,44,6,6.4,Saturday,Afternoon,2,48.6,2026-10-17T15:10:00+05:30,True
+Bank,34,5,9.9,Friday,Morning,3,74.9,2026-10-23T09:54:00+05:30,True
+Hospital,10,5,3.9,Sunday,Morning,1,6.8,2026-11-15T10:53:00+05:30,True
+Bank,40,6,5.2,Thursday,Midday,1,42.9,2026-10-08T13:10:00+05:30,True
+Canteen,21,3,13.7,Sunday,Midday,4,102.1,2026-11-22T13:54:00+05:30,True
+Canteen,28,5,12.4,Wednesday,Midday,4,81.5,2026-10-28T13:40:00+05:30,True
+Hospital,31,1,5.4,Thursday,Morning,1,249.4,2026-10-29T10:15:00+05:30,True
+College Office,16,2,2.0,Tuesday,Midday,2,20.3,2026-10-13T12:52:00+05:30,True
+College Office,10,3,8.3,Friday,Midday,4,28.8,2026-10-16T12:59:00+05:30,True
+Canteen,40,3,3.0,Sunday,Midday,2,48.6,2026-10-11T12:25:00+05:30,True
+Hospital,30,3,7.3,Thursday,Midday,4,86.4,2026-09-10T11:38:00+05:30,True
+Canteen,45,3,7.4,Tuesday,Afternoon,3,144.3,2026-10-20T14:10:00+05:30,True
+Canteen,39,1,4.0,Friday,Morning,0,269.4,2026-12-04T10:48:00+05:30,True
+Hospital,5,6,9.4,Saturday,Morning,3,7.2,2026-10-03T10:23:00+05:30,True
+Hospital,3,6,9.8,Wednesday,Midday,0,5.5,2026-09-23T13:35:00+05:30,True
+Bank,2,6,13.8,Friday,Midday,0,5.4,2026-11-20T11:07:00+05:30,True
+Hospital,15,4,2.1,Thursday,Morning,4,9.6,2026-09-24T10:13:00+05:30,True
+Hospital,11,5,9.0,Sunday,Afternoon,1,18.8,2026-10-11T14:59:00+05:30,True
+Bank,10,1,6.2,Thursday,Midday,1,71.2,2026-11-26T13:57:00+05:30,True
+College Office,11,3,10.4,Monday,Midday,2,44.4,2026-11-09T11:46:00+05:30,True
+Bank,19,1,6.5,Wednesday,Morning,1,154.9,2026-10-14T09:36:00+05:30,True
+College Office,25,6,5.5,Thursday,Midday,2,26.7,2026-11-19T11:58:00+05:30,True
+Bank,39,1,10.5,Tuesday,Morning,2,605.1,2026-09-15T10:07:00+05:30,True
+College Office,40,1,6.5,Tuesday,Midday,0,418.9,2026-10-27T13:52:00+05:30,True
+College Office,21,5,12.1,Wednesday,Afternoon,1,53.0,2026-10-28T14:05:00+05:30,True
+College Office,6,3,12.1,Thursday,Morning,3,24.4,2026-10-08T10:46:00+05:30,True
+College Office,18,5,5.3,Wednesday,Midday,0,22.9,2026-10-28T13:43:00+05:30,True
+Hospital,15,2,2.5,Saturday,Morning,0,20.7,2026-12-05T10:57:00+05:30,True
+College Office,21,3,4.1,Friday,Midday,1,34.6,2026-10-16T13:14:00+05:30,True
+Canteen,9,5,8.2,Friday,Midday,1,18.3,2026-11-27T13:55:00+05:30,True
+College Office,27,1,6.6,Friday,Afternoon,3,239.4,2026-10-16T14:54:00+05:30,True
+College Office,32,3,2.3,Sunday,Midday,0,27.1,2026-10-04T12:40:00+05:30,True
+Hospital,45,1,12.4,Friday,Afternoon,1,841.9,2026-10-16T15:22:00+05:30,True
+Hospital,23,3,14.9,Saturday,Midday,4,121.7,2026-10-24T13:42:00+05:30,True
+Canteen,5,2,8.9,Saturday,Afternoon,2,22.5,2026-11-28T14:30:00+05:30,True
+College Office,12,5,6.4,Tuesday,Morning,2,16.3,2026-11-03T09:42:00+05:30,True
+College Office,33,4,4.2,Monday,Midday,3,45.0,2026-09-28T12:03:00+05:30,True
+Hospital,31,5,12.1,Saturday,Midday,4,87.1,2026-10-03T11:03:00+05:30,True
+Canteen,36,5,12.8,Thursday,Midday,1,126.4,2026-10-22T11:00:00+05:30,True
+Canteen,7,1,4.5,Wednesday,Afternoon,1,36.0,2026-11-25T14:11:00+05:30,True
+Canteen,7,4,7.2,Sunday,Afternoon,3,11.7,2026-12-06T14:39:00+05:30,True
+College Office,25,4,3.3,Saturday,Morning,0,21.8,2026-10-31T09:28:00+05:30,True
+Bank,3,5,4.3,Sunday,Morning,2,2.3,2026-10-18T10:58:00+05:30,True
+College Office,10,2,4.0,Wednesday,Midday,2,19.8,2026-10-28T13:36:00+05:30,True
+Hospital,6,2,10.0,Wednesday,Midday,0,33.1,2026-11-25T13:59:00+05:30,True
+Bank,40,2,6.3,Friday,Morning,4,152.9,2026-10-09T09:38:00+05:30,True
+Hospital,21,3,9.8,Saturday,Midday,1,78.8,2026-10-17T12:05:00+05:30,True
+Bank,12,5,4.8,Wednesday,Afternoon,0,11.3,2026-11-25T15:17:00+05:30,True
+College Office,1,5,13.8,Thursday,Midday,1,3.0,2026-11-19T11:40:00+05:30,True
+Canteen,26,1,14.3,Saturday,Midday,4,491.9,2026-09-19T12:28:00+05:30,True
+Bank,9,5,13.7,Wednesday,Morning,0,24.9,2026-10-21T09:55:00+05:30,True
+Bank,33,6,13.4,Tuesday,Morning,4,79.7,2026-11-03T10:49:00+05:30,True
+College Office,33,6,2.8,Thursday,Morning,3,16.7,2026-10-22T09:57:00+05:30,True
+Bank,17,3,10.4,Sunday,Midday,0,65.3,2026-10-18T11:53:00+05:30,True
+Hospital,0,2,3.8,Monday,Midday,0,0.2,2026-09-14T13:53:00+05:30,True
+Bank,0,4,12.5,Friday,Midday,0,1.4,2026-09-18T12:08:00+05:30,True
+Bank,12,3,3.9,Tuesday,Midday,1,17.2,2026-09-29T11:17:00+05:30,True
+Hospital,8,2,14.4,Wednesday,Midday,4,55.1,2026-11-25T12:55:00+05:30,True
+College Office,36,3,13.1,Monday,Midday,2,210.3,2026-11-09T13:54:00+05:30,True
+Canteen,4,6,7.2,Thursday,Midday,2,5.3,2026-10-15T11:59:00+05:30,True
+Bank,13,1,12.1,Wednesday,Midday,1,179.9,2026-09-30T12:18:00+05:30,True
+College Office,31,4,8.4,Saturday,Morning,0,77.9,2026-12-05T09:35:00+05:30,True
+Hospital,5,1,8.5,Friday,Morning,3,39.0,2026-11-13T09:39:00+05:30,True
+Bank,35,4,12.2,Tuesday,Midday,0,133.0,2026-11-24T13:52:00+05:30,True
+College Office,9,3,3.6,Monday,Midday,2,11.7,2026-10-05T11:14:00+05:30,True
+Bank,8,1,13.7,Monday,Morning,0,124.5,2026-11-16T10:08:00+05:30,True
+Bank,32,2,7.3,Tuesday,Midday,0,139.0,2026-10-06T13:07:00+05:30,True
+Bank,16,2,10.1,Friday,Midday,2,89.9,2026-09-25T11:13:00+05:30,True
+Canteen,32,4,4.9,Monday,Midday,0,48.9,2026-09-28T12:29:00+05:30,True
+Hospital,34,2,6.5,Sunday,Midday,0,148.1,2026-09-20T13:03:00+05:30,True
+Hospital,33,6,6.9,Tuesday,Midday,3,49.0,2026-10-13T13:12:00+05:30,True
+College Office,6,4,12.5,Friday,Morning,4,17.5,2026-11-06T10:11:00+05:30,True
+College Office,27,3,14.1,Monday,Midday,3,163.0,2026-09-14T13:36:00+05:30,True
+Canteen,35,6,11.0,Wednesday,Afternoon,3,72.3,2026-11-25T14:23:00+05:30,True
+Canteen,20,1,5.8,Thursday,Midday,0,158.7,2026-09-17T11:04:00+05:30,True
+Hospital,21,5,10.8,Friday,Midday,1,55.8,2026-10-23T13:29:00+05:30,True
+Hospital,18,2,6.9,Sunday,Afternoon,1,62.3,2026-10-18T14:49:00+05:30,True
+College Office,7,6,6.2,Monday,Midday,2,7.5,2026-10-05T12:05:00+05:30,True
+Bank,39,3,12.8,Tuesday,Midday,4,208.5,2026-09-29T11:59:00+05:30,True
+College Office,1,2,11.3,Wednesday,Midday,1,4.2,2026-12-02T11:23:00+05:30,True
+Hospital,14,4,12.7,Monday,Midday,2,47.7,2026-09-28T11:36:00+05:30,True
+Bank,44,1,7.0,Thursday,Midday,0,507.1,2026-10-15T12:11:00+05:30,True
+College Office,36,3,7.6,Wednesday,Midday,4,117.6,2026-09-16T13:38:00+05:30,True
+College Office,44,5,13.4,Monday,Afternoon,3,144.4,2026-09-14T14:00:00+05:30,True
+College Office,30,1,11.2,Friday,Midday,4,525.7,2026-12-04T12:58:00+05:30,True
+Hospital,1,5,10.9,Friday,Morning,0,2.4,2026-11-27T09:46:00+05:30,True
+Bank,7,6,10.5,Wednesday,Afternoon,0,12.2,2026-12-02T14:14:00+05:30,True
+Hospital,13,2,13.8,Monday,Morning,4,99.4,2026-11-02T09:39:00+05:30,True
+Hospital,9,5,12.8,Thursday,Midday,4,21.5,2026-09-24T11:15:00+05:30,True
+Hospital,42,3,13.5,Saturday,Midday,1,246.9,2026-12-05T13:07:00+05:30,True
+Bank,15,4,6.7,Sunday,Midday,1,23.0,2026-11-29T13:54:00+05:30,True
+Hospital,16,5,6.0,Friday,Afternoon,3,18.5,2026-12-04T14:19:00+05:30,True
+Canteen,20,6,7.1,Monday,Afternoon,2,25.2,2026-10-26T14:22:00+05:30,True
+Hospital,36,2,14.1,Sunday,Afternoon,4,280.0,2026-11-29T14:32:00+05:30,True
+College Office,20,6,13.1,Thursday,Morning,2,44.8,2026-11-19T10:16:00+05:30,True
+Canteen,8,3,6.7,Wednesday,Midday,3,19.2,2026-09-16T13:40:00+05:30,True
+Canteen,29,2,6.2,Sunday,Midday,3,104.2,2026-10-04T11:19:00+05:30,True
+Hospital,5,3,10.9,Friday,Midday,4,15.5,2026-10-09T13:43:00+05:30,True
+Canteen,26,3,3.5,Tuesday,Midday,4,36.7,2026-09-15T12:40:00+05:30,True
+Hospital,12,4,8.8,Thursday,Afternoon,4,24.4,2026-11-19T15:22:00+05:30,True
+Hospital,17,1,4.9,Tuesday,Midday,0,117.0,2026-09-15T12:25:00+05:30,True
+College Office,17,2,14.6,Tuesday,Midday,2,142.3,2026-11-17T11:00:00+05:30,True
+Canteen,11,5,11.5,Thursday,Midday,4,28.5,2026-09-10T12:17:00+05:30,True
+Canteen,37,6,14.8,Saturday,Midday,1,119.1,2026-10-03T12:01:00+05:30,True
+Canteen,2,3,13.0,Friday,Midday,0,11.6,2026-10-02T12:40:00+05:30,True
+Bank,39,4,14.5,Tuesday,Morning,3,144.9,2026-11-24T09:50:00+05:30,True
+Bank,21,6,5.3,Thursday,Midday,1,20.8,2026-09-10T13:19:00+05:30,True
+College Office,4,1,7.5,Wednesday,Midday,3,26.1,2026-10-14T13:49:00+05:30,True
+Hospital,5,3,10.1,Friday,Afternoon,3,14.6,2026-12-04T15:03:00+05:30,True
+College Office,43,5,10.8,Monday,Midday,1,116.1,2026-11-09T12:01:00+05:30,True
+College Office,12,3,6.8,Thursday,Midday,1,29.5,2026-09-10T11:00:00+05:30,True
+Hospital,24,2,8.1,Friday,Midday,4,117.3,2026-11-27T13:06:00+05:30,True
+College Office,13,2,7.3,Thursday,Midday,0,61.1,2026-10-01T13:18:00+05:30,True
+Bank,26,3,7.2,Sunday,Afternoon,2,54.2,2026-11-08T14:47:00+05:30,True
+College Office,33,2,4.2,Friday,Afternoon,1,86.1,2026-10-30T14:33:00+05:30,True
+Canteen,41,6,8.3,Thursday,Afternoon,4,66.9,2026-10-08T14:18:00+05:30,True
+College Office,20,3,3.3,Saturday,Midday,3,22.6,2026-10-17T11:07:00+05:30,True
+College Office,45,3,9.9,Sunday,Midday,3,176.8,2026-11-01T13:42:00+05:30,True
+Canteen,5,2,8.8,Monday,Midday,3,19.7,2026-10-26T11:51:00+05:30,True
+Canteen,26,2,5.8,Saturday,Afternoon,1,79.3,2026-11-14T14:19:00+05:30,True
+Bank,34,3,6.6,Monday,Afternoon,0,91.1,2026-10-26T14:55:00+05:30,True
+Bank,19,2,11.7,Saturday,Morning,1,125.0,2026-12-05T09:50:00+05:30,True
+College Office,19,1,2.1,Tuesday,Midday,3,54.2,2026-09-29T12:45:00+05:30,True
+College Office,36,5,14.7,Friday,Morning,0,117.8,2026-10-02T09:28:00+05:30,True
+Hospital,17,1,12.7,Tuesday,Midday,4,266.0,2026-12-01T13:27:00+05:30,True
+Canteen,17,6,12.3,Wednesday,Morning,0,40.5,2026-09-09T10:41:00+05:30,True
+College Office,11,2,6.7,Tuesday,Morning,1,41.7,2026-09-29T09:42:00+05:30,True
+College Office,13,6,2.4,Wednesday,Midday,2,5.6,2026-10-07T11:30:00+05:30,True
+Hospital,21,3,6.7,Saturday,Midday,1,50.9,2026-09-12T13:16:00+05:30,True
+College Office,15,4,12.1,Monday,Afternoon,3,49.3,2026-10-12T14:13:00+05:30,True
+Hospital,9,6,7.1,Friday,Afternoon,3,13.2,2026-11-20T14:06:00+05:30,True
+Hospital,32,2,4.0,Friday,Midday,4,81.6,2026-10-30T13:21:00+05:30,True
+Bank,22,6,13.3,Wednesday,Midday,1,51.6,2026-11-18T12:43:00+05:30,True
+College Office,28,5,2.6,Wednesday,Morning,3,16.5,2026-12-02T09:32:00+05:30,True
+Canteen,45,6,14.3,Saturday,Afternoon,1,114.0,2026-11-21T15:03:00+05:30,True
+College Office,22,2,13.3,Wednesday,Afternoon,0,161.4,2026-09-09T15:17:00+05:30,True
+College Office,43,3,13.3,Saturday,Midday,4,223.1,2026-09-12T13:17:00+05:30,True
+Hospital,18,5,14.1,Monday,Afternoon,0,58.1,2026-10-05T14:18:00+05:30,True
+Bank,39,3,5.2,Friday,Afternoon,4,75.7,2026-10-23T15:10:00+05:30,True
+Hospital,38,4,6.5,Saturday,Midday,4,71.1,2026-10-17T11:00:00+05:30,True
+Hospital,4,2,9.4,Wednesday,Midday,3,15.4,2026-09-30T13:47:00+05:30,True
+Bank,15,6,3.2,Sunday,Midday,3,6.4,2026-11-22T12:34:00+05:30,True
+College Office,15,5,8.1,Wednesday,Afternoon,3,23.0,2026-11-25T14:01:00+05:30,True
+Hospital,2,6,10.1,Wednesday,Morning,1,3.4,2026-10-21T10:24:00+05:30,True
+Hospital,17,4,12.8,Thursday,Midday,2,64.0,2026-09-10T13:26:00+05:30,True
+Hospital,14,2,2.1,Saturday,Afternoon,0,16.3,2026-10-31T14:53:00+05:30,True
+Hospital,0,4,7.2,Friday,Midday,0,0.5,2026-11-06T13:45:00+05:30,True
+College Office,2,5,8.6,Friday,Morning,2,1.1,2026-09-11T10:43:00+05:30,True
+College Office,14,5,10.4,Friday,Midday,4,32.8,2026-11-06T13:46:00+05:30,True
+Canteen,7,3,10.2,Monday,Afternoon,2,24.8,2026-09-28T14:43:00+05:30,True
+Canteen,32,3,11.9,Thursday,Afternoon,4,149.0,2026-10-22T15:12:00+05:30,True
+College Office,4,5,14.6,Thursday,Morning,2,11.7,2026-11-19T09:29:00+05:30,True
+College Office,8,1,4.2,Saturday,Midday,1,36.1,2026-10-17T11:28:00+05:30,True
+Canteen,21,6,8.2,Thursday,Midday,3,33.7,2026-11-05T12:29:00+05:30,True
+College Office,11,6,10.2,Thursday,Midday,0,23.0,2026-10-22T12:38:00+05:30,True
+College Office,7,5,10.7,Sunday,Midday,1,16.4,2026-11-15T12:20:00+05:30,True
+Bank,30,2,10.6,Sunday,Afternoon,3,156.4,2026-10-18T14:40:00+05:30,True
+Hospital,13,4,8.4,Saturday,Midday,3,25.9,2026-10-10T12:41:00+05:30,True
+Hospital,15,5,5.2,Thursday,Morning,1,16.5,2026-11-26T09:49:00+05:30,True
+Hospital,29,4,14.7,Saturday,Midday,0,124.6,2026-09-26T13:01:00+05:30,True
+Canteen,9,2,12.2,Thursday,Midday,3,59.7,2026-12-03T12:53:00+05:30,True
+Hospital,16,6,8.5,Monday,Midday,3,24.2,2026-11-16T13:13:00+05:30,True
+Bank,35,2,5.6,Thursday,Midday,2,124.1,2026-11-19T12:00:00+05:30,True
+College Office,8,4,14.3,Friday,Midday,2,30.0,2026-11-13T11:54:00+05:30,True
+Canteen,12,1,8.8,Monday,Midday,2,149.2,2026-10-05T12:45:00+05:30,True
+Bank,15,2,12.4,Wednesday,Midday,2,99.2,2026-11-04T13:15:00+05:30,True
+Hospital,9,1,9.6,Thursday,Afternoon,0,104.2,2026-10-08T15:19:00+05:30,True
+College Office,5,2,4.0,Tuesday,Morning,1,12.9,2026-11-03T10:07:00+05:30,True
+Bank,28,6,4.9,Friday,Morning,2,23.7,2026-09-11T10:15:00+05:30,True
+College Office,36,1,6.7,Thursday,Afternoon,1,363.7,2026-09-10T15:18:00+05:30,True
+Hospital,14,6,14.6,Friday,Morning,3,34.2,2026-09-11T09:42:00+05:30,True
+Hospital,27,5,5.3,Sunday,Morning,4,28.7,2026-09-13T10:20:00+05:30,True
+Bank,41,4,14.3,Sunday,Afternoon,1,141.9,2026-10-11T14:30:00+05:30,True
+College Office,6,1,3.0,Saturday,Midday,3,17.2,2026-10-31T11:47:00+05:30,True
+Canteen,31,5,10.2,Saturday,Midday,3,70.0,2026-11-28T13:15:00+05:30,True
+Hospital,20,4,4.4,Tuesday,Midday,2,23.6,2026-09-15T11:36:00+05:30,True
+College Office,20,1,12.5,Saturday,Afternoon,1,284.4,2026-10-03T14:52:00+05:30,True
+Bank,18,3,6.0,Wednesday,Morning,4,34.1,2026-10-21T09:38:00+05:30,True
+Bank,1,5,3.1,Wednesday,Morning,1,0.0,2026-11-25T09:50:00+05:30,True
+College Office,24,5,5.4,Saturday,Midday,1,29.1,2026-11-28T12:25:00+05:30,True
+Canteen,22,1,6.6,Tuesday,Midday,4,206.4,2026-10-20T12:30:00+05:30,True
+Hospital,9,1,14.8,Wednesday,Afternoon,4,129.0,2026-11-11T14:13:00+05:30,True
+College Office,27,1,10.8,Sunday,Midday,1,379.7,2026-09-13T12:56:00+05:30,True
+College Office,44,6,3.5,Thursday,Midday,0,30.3,2026-10-29T11:57:00+05:30,True
+College Office,0,5,10.3,Monday,Midday,0,0.0,2026-10-12T12:19:00+05:30,True
+Hospital,31,2,2.7,Thursday,Midday,0,57.1,2026-11-05T12:47:00+05:30,True
+Hospital,20,2,12.5,Friday,Midday,1,162.3,2026-09-25T11:28:00+05:30,True
+College Office,30,3,11.3,Tuesday,Midday,2,140.4,2026-12-01T12:20:00+05:30,True
+College Office,7,5,3.6,Sunday,Midday,3,2.9,2026-11-29T11:51:00+05:30,True
+Bank,10,4,12.5,Tuesday,Afternoon,4,28.3,2026-12-01T14:24:00+05:30,True
+Hospital,41,5,3.8,Sunday,Afternoon,3,32.3,2026-12-06T14:16:00+05:30,True
+Canteen,29,6,8.3,Saturday,Afternoon,2,40.1,2026-10-03T14:33:00+05:30,True
+Hospital,25,4,8.9,Saturday,Midday,3,64.2,2026-09-26T12:46:00+05:30,True
+Bank,8,4,8.6,Friday,Morning,4,15.2,2026-11-20T10:04:00+05:30,True
+Canteen,29,6,11.0,Friday,Morning,4,69.0,2026-10-16T10:15:00+05:30,True
+College Office,20,1,2.9,Monday,Afternoon,0,73.9,2026-10-12T14:24:00+05:30,True
+College Office,34,5,14.3,Wednesday,Midday,4,109.0,2026-09-16T11:26:00+05:30,True
+Bank,10,1,14.3,Friday,Afternoon,1,156.8,2026-10-02T14:45:00+05:30,True
+Bank,31,2,6.2,Thursday,Morning,1,114.5,2026-09-10T10:43:00+05:30,True
+Hospital,37,4,5.8,Saturday,Morning,3,58.1,2026-10-10T09:53:00+05:30,True
+Bank,45,1,13.2,Saturday,Afternoon,3,791.1,2026-11-21T14:35:00+05:30,True
+College Office,9,1,13.0,Saturday,Afternoon,2,110.5,2026-10-24T14:57:00+05:30,True
+Hospital,0,6,12.7,Tuesday,Afternoon,0,0.6,2026-11-10T14:57:00+05:30,True
+Bank,24,3,6.7,Tuesday,Afternoon,1,55.5,2026-10-27T14:45:00+05:30,True
+Hospital,3,6,14.6,Wednesday,Midday,2,6.9,2026-09-30T12:37:00+05:30,True
+Canteen,10,6,14.1,Saturday,Morning,2,24.0,2026-09-26T09:55:00+05:30,True
+College Office,27,2,7.3,Tuesday,Midday,3,120.3,2026-10-20T12:21:00+05:30,True
+College Office,43,6,5.8,Tuesday,Midday,3,49.4,2026-10-20T12:11:00+05:30,True
+Hospital,39,3,4.0,Wednesday,Midday,0,62.9,2026-11-25T12:36:00+05:30,True
+Hospital,31,1,9.1,Thursday,Afternoon,1,424.3,2026-12-03T14:02:00+05:30,True
+College Office,7,2,2.8,Tuesday,Afternoon,1,11.9,2026-11-03T14:02:00+05:30,True
+Canteen,23,2,3.7,Wednesday,Morning,2,50.7,2026-11-18T10:27:00+05:30,True
+Canteen,28,4,7.3,Thursday,Morning,4,56.3,2026-10-01T10:40:00+05:30,True
+College Office,29,3,5.4,Thursday,Morning,3,62.5,2026-10-29T10:47:00+05:30,True
+College Office,33,6,8.3,Monday,Afternoon,4,44.9,2026-11-30T15:27:00+05:30,True
+Bank,2,2,5.3,Tuesday,Midday,1,4.6,2026-11-10T11:33:00+05:30,True
+College Office,17,5,4.3,Wednesday,Midday,4,14.4,2026-10-14T11:10:00+05:30,True
+College Office,20,2,10.1,Sunday,Midday,1,115.0,2026-10-11T11:49:00+05:30,True
+College Office,26,6,12.4,Friday,Midday,3,63.7,2026-10-09T13:04:00+05:30,True
+Bank,19,6,3.7,Monday,Midday,1,13.3,2026-11-16T11:28:00+05:30,True
+Bank,0,6,7.7,Saturday,Midday,0,0.0,2026-09-12T13:08:00+05:30,True
+Hospital,11,4,2.5,Wednesday,Morning,4,8.5,2026-10-14T10:23:00+05:30,True
+Canteen,2,4,5.3,Tuesday,Midday,2,1.6,2026-09-15T13:31:00+05:30,True
+Bank,17,4,11.4,Saturday,Midday,3,47.1,2026-10-10T13:22:00+05:30,True
+College Office,18,1,10.5,Tuesday,Midday,4,240.7,2026-10-27T11:16:00+05:30,True
+Bank,23,3,4.9,Tuesday,Midday,3,41.6,2026-10-06T13:17:00+05:30,True
+College Office,27,3,4.8,Thursday,Midday,3,46.9,2026-12-03T12:01:00+05:30,True
+Canteen,1,6,4.5,Thursday,Morning,0,0.0,2026-09-17T10:20:00+05:30,True
+Canteen,43,1,7.2,Saturday,Afternoon,1,513.7,2026-09-26T15:18:00+05:30,True
+College Office,33,2,13.3,Thursday,Midday,1,303.8,2026-12-03T13:46:00+05:30,True
+Canteen,15,5,6.0,Thursday,Afternoon,2,19.3,2026-11-19T15:25:00+05:30,True
+Canteen,44,3,2.3,Tuesday,Midday,0,46.5,2026-11-03T12:24:00+05:30,True
+Bank,34,5,13.9,Thursday,Midday,3,97.6,2026-10-15T13:22:00+05:30,True
+Canteen,2,6,8.5,Tuesday,Afternoon,2,3.3,2026-10-20T14:04:00+05:30,True
+Bank,8,2,11.2,Wednesday,Midday,4,42.6,2026-10-07T12:11:00+05:30,True
+Hospital,7,3,13.1,Monday,Midday,2,35.9,2026-10-05T13:27:00+05:30,True
+College Office,41,2,10.3,Tuesday,Midday,2,293.5,2026-10-27T11:39:00+05:30,True
+Canteen,17,3,2.5,Thursday,Morning,1,16.7,2026-11-19T09:37:00+05:30,True
+Canteen,34,1,3.4,Saturday,Morning,2,177.5,2026-10-31T10:51:00+05:30,True
+Canteen,23,2,4.0,Sunday,Midday,2,54.8,2026-11-29T13:51:00+05:30,True
+Bank,32,1,7.5,Wednesday,Afternoon,2,301.1,2026-11-11T15:02:00+05:30,True
+College Office,42,5,12.7,Monday,Afternoon,0,129.3,2026-12-07T14:18:00+05:30,True
+College Office,16,3,12.8,Saturday,Midday,3,74.1,2026-11-14T13:45:00+05:30,True
+Bank,10,5,10.4,Monday,Afternoon,0,22.4,2026-09-21T14:06:00+05:30,True
+Bank,11,5,12.1,Friday,Midday,3,26.9,2026-11-06T13:52:00+05:30,True
+Bank,23,1,13.7,Friday,Afternoon,0,394.3,2026-12-04T14:53:00+05:30,True
+Hospital,44,5,11.0,Monday,Morning,1,126.4,2026-09-14T10:55:00+05:30,True
+Hospital,32,6,9.8,Wednesday,Midday,2,64.0,2026-09-16T13:15:00+05:30,True
+Bank,23,2,13.2,Saturday,Midday,1,170.8,2026-12-05T11:28:00+05:30,True
+College Office,11,6,6.0,Saturday,Morning,1,9.9,2026-11-28T09:34:00+05:30,True
+College Office,36,6,4.7,Wednesday,Midday,3,33.6,2026-11-11T13:06:00+05:30,True
